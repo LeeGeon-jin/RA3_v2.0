@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xai="uri:ea.com:eala:asset:instance">
+	<Tags></Tags>
+	<Includes>
+		<Include type="instance" source="DATA:Civilian/Santa_Monica_SA/Buildings/SA_ObservatoryDefensiveGun.xml" />
+		<Include type="all" source="ART:SA_ObservatoryDefensiveGun.xml" />
+		<Include type="all" source="ART:SA_ObservatoryDefensiveGun_NRM.xml" />
+		<Include type="all" source="ART:SA_ObservatoryDefensiveGun_SPM.xml" />
+		<Include type="all" source="ART:SA_ObservatoryDefensiveGun_SKL.w3x" />
+	</Includes>
+
+	<!-- Buildable Allied Greffin Observatory weapon: Ukraine Cannon range/damage/splash/homing, 1 shot/s, friendly fire kept -->
+	<WeaponTemplate
+		id="AlliedObservatoryArtilleryDomeMissle"
+		AttackRange="800.0"
+		MinimumAttackRange="300.0"
+		PreAttackType="PER_SHOT"
+		WeaponSpeed="500"
+		ScatterRadius="50"
+		FireSound="J06_Observatory_WeaponFireMS"
+		FireFX="FX_Observatory_ArtilleryDomeBlast"
+		RadiusDamageAffects="ENEMIES NEUTRALS"
+		CanFireWhileMoving="false"
+		ClipSize="1"
+		ReAcquireDetailType="PER_CLIP"
+		Flags="RELOAD_WHEN_ATTACK_STOPS"
+		ShotsPerBarrel="1"
+		AcceptableAimDelta="25d"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS">
+		<FiringDuration
+			MinSeconds="1.0s"
+			MaxSeconds="1.0s"/>
+		<ClipReloadTime
+			MinSeconds="0.0s"
+			MaxSeconds="0.0s"/>
+		<Nuggets>
+			<ProjectileNugget
+				ProjectileTemplate="AlliedObservatoryArtilleryDomeMissleProjectile"
+				WarheadTemplate="AlliedObservatoryArtilleryDomeMissleWarhead">
+			</ProjectileNugget>
+			<SuppressionNugget
+				Radius="200.0"
+				Suppression="100"
+				DurationSeconds="5s"
+			/>
+		</Nuggets>
+	</WeaponTemplate>
+
+	<WeaponTemplate
+		id="AlliedObservatoryArtilleryDomeMissleWarhead"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		RequiredAntiMask="ANTI_STRUCTURE ANTI_WATER ANTI_GROUND"
+		Flags="">
+		<Nuggets>
+			<DamageNugget
+				Damage="1000.0"
+				DamageTaperOff="25"
+				Radius="200.0"
+				DamageType="EXPLOSIVE"
+				DeathType="NORMAL"
+			/>
+			<MetaImpactNugget
+				ShockWaveAmount="200.0"
+				ShockWaveRadius="200.0"
+				ShockWaveZMult="1.50" />
+		</Nuggets>
+	</WeaponTemplate>
+
+	<GameObject
+		id="AlliedObservatoryArtilleryDomeMissleProjectile"
+		Side="Allies"
+		EditorSorting="SYSTEM"
+		KindOf="PROJECTILE NO_COLLIDE HIDE_IF_FOGGED"
+		EditorName="AlliedObservatoryArtilleryDomeMissleProjectile">
+		<ArmorSet
+			Armor="NoArmor" />
+		<Draws>
+			<ScriptedModelDraw
+				id="ModuleTag_ScriptedModelDraw">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="EXSovietShell" />
+				</ModelConditionState>
+			</ScriptedModelDraw>
+		</Draws>
+		<Behaviors>
+			<DestroyDie
+				id="ModuleTag_Die">
+				<DieMuxData
+					DeathTypes="ALL" />
+			</DestroyDie>
+			<BezierProjectile
+				id="ModuleTag_BezierProjectileBehavior"
+				Flags="ORIENT_TO_FLIGHT_PATH DETONATE_CALLS_KILL"
+				FirstHeightMin="50"
+				FirstHeightMax="50"
+				SecondHeightMin="50"
+				SecondHeightMax="50"
+				FirstPercentIndent="33"
+				SecondPercentIndent="66"
+				FlightPathAdjustDistPerSecond="1000"
+				GroundHitFX="FX_ObservatoryArtilleryExplosion"/>
+		</Behaviors>
+		<Body>
+			<ActiveBody
+				id="ModuleTag_ActiveBody"
+				MaxHealth="100.0" />
+		</Body>
+		<Geometry
+			IsSmall="true">
+			<Shape
+				Type="SPHERE"
+				MajorRadius="0.8"></Shape>
+		</Geometry>
+		<VisionInfo
+			VisionRange="0" />
+	</GameObject>
+
+	<!-- Buildable Allied Greffin Observatory. Parent SA_ObservatoryDefensiveGun is unchanged. -->
+	<GameObject
+		id="AlliedGreffinObservatory"
+		inheritFrom="SA_ObservatoryDefensiveGun"
+		EditorName="AlliedGreffinObservatory"
+		Side="Allies"
+		EditorSorting="STRUCTURE"
+		BuildTime="15"
+		EnergyProduction="-75"
+		SelectPortrait="Portrait_ObservatoryDefenseGun"
+		ButtonImage="Button_ObservatoryDefenseGun"
+		Description="Desc:AlliedGreffinObservatory"
+		TypeDescription="Type:AlliedGreffinObservatory"
+		ProductionQueueType="OTHER_STRUCTURE"
+		BuildPlacementTypeFlag="OTHER_STRUCTURE">
+		<DisplayName xai:joinAction="Replace">Name:AlliedGreffinObservatory</DisplayName>
+		<GameDependency>
+			<RequiredObject>AlliedTechStructure</RequiredObject>
+		</GameDependency>
+		<ObjectResourceInfo>
+			<BuildCost Account="=$ACCOUNT_ORE" Amount="2000"/>
+		</ObjectResourceInfo>
+		<ArmorSet
+			Armor="AlliedAdvancedBaseDefenseArmor"
+			DamageFX="FactionStructureDamageFX" />
+		<Draws>
+			<ScriptedModelDraw
+				id="ModuleTag_Draw"
+				xai:joinAction="Replace"
+				OkToChangeModelColor="true"
+				InitialRecoilSpeed="0.1"
+				MaxRecoilDistance="0.1"
+				RecoilDamping="2.0"
+				RecoilSettleSpeed="3.0"
+				AffectedByStealth="false"
+				ExtraPublicBone="FX_Weapon01 Turret Turret_pitch BONE_Gun_01">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="SA_ObservatoryDefensiveGun_SKN" />
+					<WeaponLaunchBone
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_Weapon01" />
+					<WeaponFireFXBone
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_Weapon01" />
+					<Turret
+						TurretNameKey="Turret"
+						TurretPitch="turret_pitch"
+						TurretID="1" />
+				</ModelConditionState>
+				<!-- Hold the last frame of the deploy animation so the barrel stays out (campaign uses USER_1 + script). -->
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT"
+					StateName="STATE_Idle"
+					Flags="START_FRAME_LAST">
+					<Animation
+						AnimationName="SA_ObservatoryDefensiveGun_GAG"
+						AnimationBlendTime="0"
+						AnimationMode="MANUAL"/>
+				</AnimationState>
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="FIRING_OR_PREATTACK_A">
+					<Animation
+						AnimationName="SA_ObservatoryDefensiveGun_ATKA"
+						AnimationMode="ONCE"
+						AnimationSpeedFactorMin="1.667"
+						AnimationSpeedFactorMax="1.667"/>
+				</AnimationState>
+			</ScriptedModelDraw>
+		</Draws>
+		<Behaviors>
+			<WeaponSetUpdate
+				id="ModuleTag_WeaponSetUpdate"
+				xai:joinAction="Replace">
+				<WeaponSlotTurret
+					ID="1">
+					<Weapon
+						Ordering="PRIMARY_WEAPON"
+						Template="AlliedObservatoryArtilleryDomeMissle"/>
+					<TurretSettings
+						TurretTurnRate="60"
+						AllowsPitch="true"
+						TurretPitchRate="10"
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="5.0s"
+						MinIdleScanAngle="0.0"
+						MaxIdleScanAngle="90.0"
+						ComeToHaltJiggle="0d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true"
+							IdleScanDelay="=$FAST_IDLE_SCAN_DELAY"/>
+					</TurretSettings>
+				</WeaponSlotTurret>
+			</WeaponSetUpdate>
+		</Behaviors>
+		<AI>
+			<AIUpdate
+				id="ModuleTag_AI"
+				AutoAcquireEnemiesWhenIdle="YES"
+				xai:joinAction="Replace"
+				StateMachine="OffensiveStructureAIStateMachine">
+				<UnitAITargetChooserData
+					CanPickDynamicTargets="true"/>
+			</AIUpdate>
+		</AI>
+		<Body>
+			<ActiveBody
+				id="ModuleTag_Body"
+				xai:joinAction="Replace"
+				MaxHealth="5000" />
+		</Body>
+	</GameObject>
+</AssetDeclaration>

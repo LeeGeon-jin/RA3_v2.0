@@ -277,3 +277,15 @@ END
 Desc:SovietTerrorist
 "Cuban fanatic. Runs up to the target and blows himself up. Releases an invisible small time bomb with a 0-second countdown whenever he dies. Ability: 1.5x speed sprint for 5s (15s cooldown)."
 END
+
+Name:AlliedGreffinObservatory
+"Greffin Observatory"
+END
+
+Type:AlliedGreffinObservatory
+"Artillery Defense"
+END
+
+Desc:AlliedGreffinObservatory
+"A converted observatory dome cannon that bombards distant ground, naval and structure targets across the map. Requires a Defense Bureau."
+END

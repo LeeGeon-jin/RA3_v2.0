@@ -44,6 +44,12 @@
 	</LogicCommand>
 
 	<LogicCommand
+		id="Command_ConstructAlliedGreffinObservatory"
+		Type="CONSTRUCTION_YARD_CONSTRUCT">
+		<Object>AlliedGreffinObservatory</Object>
+	</LogicCommand>
+
+	<LogicCommand
 		id="Command_ConstructJapanMechaKingCore"
 		Type="UNIT_BUILD">
 		<Object>JapanMechaKingCore</Object>

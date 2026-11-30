@@ -25,6 +25,8 @@
 		<Include type="all" source="DATA:Allied/Structures/AlliedBaseDefenseAdvanced.xml" />
 		<Include type="all" source="DATA:Allied/Structures/AlliedSuperWeapon.xml" />
 		<Include type="all" source="DATA:Allied/Structures/AlliedSuperWeaponAdvanced.xml" />
+		<Include type="all" source="DATA:Civilian/Santa_Monica_SA/Buildings/SA_ObservatoryDefensiveGun.xml" />
+		<Include type="all" source="DATA:Allied/Structures/AlliedGreffinObservatory.xml" />
 		<Include type="all" source="DATA:Japan/Structures/JapanBaseDefense.xml" />
 		<Include type="all" source="DATA:Japan/Structures/JapanBaseDefenseAdvanced.xml" />
 		<Include type="all" source="DATA:Japan/Structures/JapanPowerPlant.xml" />
