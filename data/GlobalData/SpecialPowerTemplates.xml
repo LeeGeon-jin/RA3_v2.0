@@ -1737,4 +1737,12 @@
 		WaypointModeTerminal="false"
 	/>
 
+	<!-- r20q31: Crazy Ivan sprint, 15 s cooldown counted from the press -->
+	<SpecialPowerTemplate
+		id="SpecialPower_SovietCrazyIvanSprint"
+		ReloadTime="15s"
+		TargetType="NONE"
+		WaypointModeTerminal="false"
+	/>
+
 </AssetDeclaration>

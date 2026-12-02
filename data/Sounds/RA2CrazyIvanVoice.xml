@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- r20q31 (2026-12-02 user pt961u): RA2 Yuri's Revenge Crazy Ivan voices and bomb sounds for SovietCrazyIvan
+	     (same method as RA2TerroristVoice.xml / RA2DemoTruckVoice.xml). WAV files are decoded from the user's own RA2 install
+	     (langmd.mix > audiomd.mix > audio.bag; IMA ADPCM or 16-bit PCM, 22050 Hz mono) and live only on the build PC under
+	     RA3ModSDK\Audio\RA2CrazyIvan\ (not in the repository). Names verified against RA2 soundmd.ini / rulesmd.ini ([IVAN], [General]) and audio.idx.
+	     Event settings for voices copy RA2TerroristVoice.xml. Effects: RA2 CrazyIvanAttack/BombAttachSound = icraatta (vol 70),
+	     CrazyIvanBombTick = icraloop (loop, vol 45; here one clip per tick), ExplosionCrazyIvan = gexpcraa. -->
+	<Tags />
+	<Includes>
+		<Include type="instance" source="DATA:Sounds/BaseSoundEffect.xml" />
+	</Includes>
+
+	<AudioFile id="RA2CrazyIvan_icrasea" File="AUDIO:RA2CrazyIvan\icrasea.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_icraseb" File="AUDIO:RA2CrazyIvan\icraseb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_icrasec" File="AUDIO:RA2CrazyIvan\icrasec.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_icrased" File="AUDIO:RA2CrazyIvan\icrased.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_icrasee" File="AUDIO:RA2CrazyIvan\icrasee.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_icrasef" File="AUDIO:RA2CrazyIvan\icrasef.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_icraseg" File="AUDIO:RA2CrazyIvan\icraseg.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_icramoa" File="AUDIO:RA2CrazyIvan\icramoa.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_icramob" File="AUDIO:RA2CrazyIvan\icramob.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_icramoc" File="AUDIO:RA2CrazyIvan\icramoc.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_icramod" File="AUDIO:RA2CrazyIvan\icramod.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_icramof" File="AUDIO:RA2CrazyIvan\icramof.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_icraata" File="AUDIO:RA2CrazyIvan\icraata.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_icraatb" File="AUDIO:RA2CrazyIvan\icraatb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_icraatc" File="AUDIO:RA2CrazyIvan\icraatc.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_icraatd" File="AUDIO:RA2CrazyIvan\icraatd.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_icradia" File="AUDIO:RA2CrazyIvan\icradia.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_icradib" File="AUDIO:RA2CrazyIvan\icradib.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_icraatta" File="AUDIO:RA2CrazyIvan\icraatta.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_gexpcraa" File="AUDIO:RA2CrazyIvan\gexpcraa.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2CrazyIvan_icraloop" File="AUDIO:RA2CrazyIvan\icraloop.wav" PCSampleRate="22050" PCCompression="XAS" />
+
+	<!-- RA2 CrazyIvanSelect: icrasea-g -->
+	<AudioEvent id="RA2CrazyIvan_VoiceSelect" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2CrazyIvan_icrasea</Sound>
+		<Sound>RA2CrazyIvan_icraseb</Sound>
+		<Sound>RA2CrazyIvan_icrasec</Sound>
+		<Sound>RA2CrazyIvan_icrased</Sound>
+		<Sound>RA2CrazyIvan_icrasee</Sound>
+		<Sound>RA2CrazyIvan_icrasef</Sound>
+		<Sound>RA2CrazyIvan_icraseg</Sound>
+	</AudioEvent>
+
+	<!-- RA2 CrazyIvanMove: icramoa/b/c/d/f -->
+	<AudioEvent id="RA2CrazyIvan_VoiceMove" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2CrazyIvan_icramoa</Sound>
+		<Sound>RA2CrazyIvan_icramob</Sound>
+		<Sound>RA2CrazyIvan_icramoc</Sound>
+		<Sound>RA2CrazyIvan_icramod</Sound>
+		<Sound>RA2CrazyIvan_icramof</Sound>
+	</AudioEvent>
+
+	<!-- RA2 CrazyIvanAttackCommand: icraata-d -->
+	<AudioEvent id="RA2CrazyIvan_VoiceAttack" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2CrazyIvan_icraata</Sound>
+		<Sound>RA2CrazyIvan_icraatb</Sound>
+		<Sound>RA2CrazyIvan_icraatc</Sound>
+		<Sound>RA2CrazyIvan_icraatd</Sound>
+	</AudioEvent>
+
+	<!-- RA2 CrazyIvanFear ([IVAN] VoiceFeedback=): icraseg icrasea -->
+	<AudioEvent id="RA2CrazyIvan_VoiceUnderFire" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2CrazyIvan_icraseg</Sound>
+		<Sound>RA2CrazyIvan_icrasea</Sound>
+	</AudioEvent>
+
+	<!-- RA2 CrazyIvanDie ([IVAN] DieSound=): icradia icradib -->
+	<AudioEvent id="RA2CrazyIvan_VoiceDie" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2CrazyIvan_icradia</Sound>
+		<Sound>RA2CrazyIvan_icradib</Sound>
+	</AudioEvent>
+
+	<!-- RA2 CrazyIvanAttack (BombAttachSound=, vol 70 vs voices 85): bomb planted on the target -->
+	<AudioEvent id="RA2CrazyIvan_BombPlant" inheritFrom="AudioEvent:BaseSoundEffect"
+		Volume = "80"
+		Limit = "3"
+		Type = "WORLD SHROUDED EVERYONE"
+		SubmixSlider = "SOUNDFX" >
+		<Sound>RA2CrazyIvan_icraatta</Sound>
+	</AudioEvent>
+
+	<!-- RA2 CrazyIvanBombTick (BombTickingSound=, loop, vol 45 vs voices 85): one clip per second while the fuse burns -->
+	<AudioEvent id="RA2CrazyIvan_BombTick" inheritFrom="AudioEvent:BaseSoundEffect"
+		Volume = "60"
+		Limit = "4"
+		Type = "WORLD SHROUDED EVERYONE"
+		SubmixSlider = "SOUNDFX" >
+		<Sound>RA2CrazyIvan_icraloop</Sound>
+	</AudioEvent>
+
+	<!-- RA2 ExplosionCrazyIvan: bomb blast -->
+	<AudioEvent id="RA2CrazyIvan_BombExplosion" inheritFrom="AudioEvent:BaseSoundEffect"
+		Volume = "100"
+		Limit = "3"
+		Type = "WORLD SHROUDED EVERYONE"
+		SubmixSlider = "SOUNDFX" >
+		<Sound>RA2CrazyIvan_gexpcraa</Sound>
+	</AudioEvent>
+</AssetDeclaration>

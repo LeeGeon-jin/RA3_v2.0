@@ -93,6 +93,7 @@
 	<Include type="all" source="DATA:Sounds/RA2TerroristVoice.xml" />
 	<Include type="all" source="DATA:Soviet/Units/SovietTerrorist.xml" />
 	<Include type="all" source="DATA:Soviet/Props/SovietTerroristBomb.xml" />
+	<Include type="all" source="DATA:Sounds/RA2CrazyIvanVoice.xml" />
 	<Include type="all" source="DATA:Soviet/Units/SovietCrazyIvan.xml" />
 	<Include type="all" source="DATA:Soviet/Units/SovietAntiAirShip.xml" />
 		<Include type="all" source="DATA:Soviet/Units/SovietAntiNavyShipTech1.xml" />

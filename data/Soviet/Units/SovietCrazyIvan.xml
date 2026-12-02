@@ -4,7 +4,7 @@
 	     Built from the mod's SovietTerrorist file (itself a copy of the Conscript, permanently in the Conscript molotov look USER_5),
 	     so it plays the vanilla Conscript animations on the vanilla skeleton SUANTIINFANTRYINFANTRY_SKL.
 	     New model SUCrazyIvan_SKN (Blender 5.2.5 + io_mesh_w3d 0.7.4, skinned to the Conscript skeleton, 1 bone per vertex),
-	     hand-held bomb on the skeleton's 'molotov' bone. Conscript voices. No death bomb, no sprint.
+	     hand-held bomb on the skeleton's 'molotov' bone. RA2 Crazy Ivan voices and bomb sounds (r20q31). No death bomb. Sprint (r20q31) = Terrorist sprint.
 	     Attack: RA2-style timed bomb. Weapon SovietCrazyIvanBombWeapon (range 10, 1.0 s plant, 3.0 s re-plant cooldown)
 	     fires OCL_SovietCrazyIvanBomb at the target (WeaponOCLNugget TargetAsPrimaryObject, same pattern as vanilla
 	     PlayerPowerIrradiateTargetWeapon / PlayerPowerProductionKickbacksWeapon_Individual); the OCL attaches SovietCrazyIvanBomb
@@ -1788,7 +1788,7 @@
 				
 			<!-- r20q11 (2026-11-19 user t857): restore Conscript molotov-mode 7 SlowDeath types
 			     (same DieMux / SinkDelay / SinkRate / DestructionDelay). Corpse behaviour follows those vanilla deaths.
-			     r20q29 Crazy Ivan: Conscript death voices, no death bomb. -->
+			     r20q31 Crazy Ivan: RA2 Crazy Ivan death voices (RA2CrazyIvan_VoiceDie), no death bomb. -->
 			<SlowDeath
 				id="ModuleTag_Death"
 				SinkDelay="7s"
@@ -1799,7 +1799,7 @@
 					DeathTypesForbidden="BITTEN ELECTROCUTED LASERED BURNED STABBED IRRADIATED"/>
 				<Sound
 					Type="INITIAL"
-					List="SOV_Conscript_VoiceDie" />
+					List="RA2CrazyIvan_VoiceDie" />
 			</SlowDeath>
 			
 		<SlowDeath
@@ -1813,7 +1813,7 @@
 					DeathTypesForbidden="ELECTROCUTED LASERED BURNED STABBED IRRADIATED"/>
 				<Sound
 					Type="INITIAL"
-					List="SOV_Conscript_VoiceDie" />
+					List="RA2CrazyIvan_VoiceDie" />
 			</SlowDeath>  
 			
 			<SlowDeath
@@ -1825,7 +1825,7 @@
                 <DieMuxData
 					DeathTypes="ELECTROCUTED"
 					DeathTypesForbidden="BITTEN LASERED BURNED STABBED IRRADIATED"/>
-				<Sound Type="INITIAL" List="SOV_Conscript_VoiceDieShock" />
+				<Sound Type="INITIAL" List="RA2CrazyIvan_VoiceDie" />
 			</SlowDeath>
 			
 			<SlowDeath
@@ -1837,7 +1837,7 @@
 				<DieMuxData
 					DeathTypes="LASERED"
 					DeathTypesForbidden="BITTEN ELECTROCUTED BURNED STABBED IRRADIATED"/>
-				<Sound Type="INITIAL" List="SOV_Conscript_VoiceDie" />
+				<Sound Type="INITIAL" List="RA2CrazyIvan_VoiceDie" />
 			</SlowDeath>
 			
 			<SlowDeath
@@ -1849,7 +1849,7 @@
 				<DieMuxData
 					DeathTypes="BURNED"
 					DeathTypesForbidden="BITTEN ELECTROCUTED LASERED STABBED IRRADIATED"/>
-                <Sound Type="INITIAL" List="SOV_Conscript_VoiceDieFire" />
+                <Sound Type="INITIAL" List="RA2CrazyIvan_VoiceDie" />
             </SlowDeath>
             
             <SlowDeath
@@ -1861,7 +1861,7 @@
                 <DieMuxData
 					DeathTypes="STABBED"
 					DeathTypesForbidden="BITTEN ELECTROCUTED LASERED BURNED IRRADIATED"/>
-				<Sound Type="INITIAL" List="SOV_Conscript_VoiceDie" />
+				<Sound Type="INITIAL" List="RA2CrazyIvan_VoiceDie" />
 			</SlowDeath>
 			
 			<SlowDeath
@@ -1874,8 +1874,16 @@
 					DeathTypes="IRRADIATED"
 					DeathTypesForbidden="BITTEN ELECTROCUTED LASERED BURNED STABBED"
 					ExemptStatus="OVER_WATER"/>
-				<Sound Type="INITIAL" List="SOV_Conscript_VoiceDie" />
+				<Sound Type="INITIAL" List="RA2CrazyIvan_VoiceDie" />
 			</SlowDeath>
+			<!-- r20q31: sprint 1.5x for 5 s (AttributeModifier_JapanYariSprint = SPEED 150%, 5 s), cooldown 15 s from press; same as the Terrorist's and the truck's sprint -->
+			<MovementSpecialPower
+				id="ModuleTag_CrazyIvanSprint"
+				SpecialPowerTemplate="SpecialPower_SovietCrazyIvanSprint"
+				AttributeModifier="AttributeModifier_JapanYariSprint"
+				AttributeModifierAffectsSelf="true"
+				MovementType="NONE"
+				Duration="5s" />
 			<StatusBitsUpgrade
 				id="ModuleTag_VeterancyUpgrade"
 				StatusToSet="WEAPON_UPGRADED_01">
@@ -1999,19 +2007,18 @@
 					z = "0.0" />
 			</Shape>
 		</Geometry>
-		<!-- r20q29: vanilla Conscript voices (no new audio) -->
+		<!-- r20q31: RA2 Yuri's Revenge Crazy Ivan voices (rulesmd [IVAN]: VoiceSelect=CrazyIvanSelect, VoiceMove=CrazyIvanMove,
+		     VoiceAttack/VoiceSpecialAttack=CrazyIvanAttackCommand, VoiceFeedback=CrazyIvanFear, DieSound=CrazyIvanDie). RA2 has no created/garrison/battle lines. -->
 		<AudioArrayVoice>
-			<AudioEntry Sound="SOV_Conscript_VoiceAttack" AudioType="voiceAttack" />
-			<AudioEntry Sound="SOV_Conscript_VoiceAttack" AudioType="voiceAttackStructure" />
-			<AudioEntry Sound="SOV_Conscript_VoiceAttack" AudioType="voiceAttackMachine" />
-			<AudioEntry Sound="SOV_Conscript_VoiceAttackClear" AudioType="voiceAttackGarrisonedStructure" />
-			<AudioEntry Sound="SOV_Conscript_VoiceCreate" AudioType="voiceCreated" />
-			<AudioEntry Sound="SOV_Conscript_VoiceGarrison" AudioType="voiceGarrison" />
-			<AudioEntry Sound="SOV_Conscript_VoiceMove" AudioType="voiceMove" />
-			<AudioEntry Sound="SOV_Conscript_VoiceMoveAttack" AudioType="voiceAttackAfterMoving" />
-			<AudioEntry Sound="SOV_Conscript_VoiceSelectMS" AudioType="voiceSelect" />
-			<AudioEntry Sound="SOV_Conscript_VoiceSelectBattleMS" AudioType="voiceSelectBattle" />
-			<AudioEntry Sound="SOV_Conscript_VoiceSelectUnderFire" AudioType="voiceSelectUnderFire" />
+			<AudioEntry Sound="RA2CrazyIvan_VoiceSelect" AudioType="voiceSelect" />
+			<AudioEntry Sound="RA2CrazyIvan_VoiceMove" AudioType="voiceMove" />
+			<AudioEntry Sound="RA2CrazyIvan_VoiceAttack" AudioType="voiceAttack" />
+			<AudioEntry Sound="RA2CrazyIvan_VoiceAttack" AudioType="voiceAttackAfterMoving" />
+			<AudioEntry Sound="RA2CrazyIvan_VoiceAttack" AudioType="voiceAttackStructure" />
+			<AudioEntry Sound="RA2CrazyIvan_VoiceAttack" AudioType="voiceAttackGarrisonedStructure" />
+			<AudioEntry Sound="RA2CrazyIvan_VoiceAttack" AudioType="voiceAttackMachine" />
+			<AudioEntry Sound="RA2CrazyIvan_VoiceUnderFire" AudioType="voiceFear" />
+			<AudioEntry Sound="RA2CrazyIvan_VoiceUnderFire" AudioType="voiceSelectUnderFire" />
 		</AudioArrayVoice>
 <!--
 		<AudioArraySound>
@@ -2040,7 +2047,7 @@
 		ChaseWeapon="true"
 		CanFireWhileMoving="false"
 		AcceptableAimDelta="180d"
-		FireSound="ALL_Commando_C4MS"
+		FireSound="RA2CrazyIvan_BombPlant"
 		Flags="IGNORE_TARGET_AS_OBSTACLE NOT_ATTRACTED_BY_MAGNETS"
 		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER">
 		<PreAttackDelay
@@ -2078,6 +2085,7 @@
 	<WeaponTemplate
 		id="SovietCrazyIvanBombBlast"
 		ClipSize="1"
+		FireSound="RA2CrazyIvan_BombExplosion"
 		WeaponSpeed="999999.0"
 		FireFX="FX_TimeBombExplosionLvl1"
 		RadiusDamageAffects="ENEMIES NEUTRALS"
@@ -2140,9 +2148,8 @@
 				id="ModuleTag_Fuse"
 				MinLifetime="4.0s"
 				MaxLifetime="4.0s"
-				CountdownSound="ALL_TimeBombBeep1"
-				CountdownCompleteSound="ALL_TimeBombBeep2"
-				NumberOfCountdownSoundPlays="3"
+				CountdownSound="RA2CrazyIvan_BombTick"
+				NumberOfCountdownSoundPlays="4"
 				TimeBeforeDeathThatCountdownCompletes="960ms"
 				TimeBetweenCountdownSounds="1s" />
 			<FireWeaponWhenDead

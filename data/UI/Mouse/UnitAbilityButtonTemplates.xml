@@ -106,4 +106,22 @@
 		</Data>
 	</UnitAbilityButtonTemplate>
 
+	<UnitAbilityButtonTemplate
+		id="ButtonSovietCrazyIvanSprint"
+		LogicCommand="Command_SovietCrazyIvanSprint">
+		<Data>
+			<SpecialPower
+				StateData="ButtonStateAbilitySovietCrazyIvanSprint"/>
+		</Data>
+	</UnitAbilityButtonTemplate>
+
+	<!-- r20q31: own button state so the Crazy Ivan sprint has its own English name / description in mod.str (icon = vanilla engineer sprint icon) -->
+	<ButtonSingleStateData
+		id="ButtonStateAbilitySovietCrazyIvanSprint">
+		<State
+			Image="JUA_Engineer_Sprint"
+			Title="Name:AbilitySovietCrazyIvanSprint"
+			Description="Desc:AbilitySovietCrazyIvanSprint" />
+	</ButtonSingleStateData>
+
 </AssetDeclaration>

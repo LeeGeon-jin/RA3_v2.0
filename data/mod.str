@@ -301,3 +301,11 @@ END
 Desc:SovietCrazyIvan
 "Mad Soviet bomber. Walks up to an enemy unit or structure and straps a timed bomb to it that explodes 4 seconds later. Deadly against tanks and buildings, but very vulnerable on the way in."
 END
+
+Name:AbilitySovietCrazyIvanSprint
+"Mad Dash"
+END
+
+Desc:AbilitySovietCrazyIvanSprint
+"Ivan sprints at 1.5x speed for 5 seconds. Cooldown: 15 seconds."
+END

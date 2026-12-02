@@ -372,9 +372,10 @@
 		<Cmd>Command_AttackMove</Cmd>
 	</LogicCommandSet>
 
-	<!-- r20q29: Crazy Ivan: Attack Move only -->
+	<!-- r20q31: Crazy Ivan: sprint + Attack Move (same layout as the Terrorist) -->
 	<LogicCommandSet
 		id="SovietCrazyIvanCommandSet">
+		<Cmd>Command_SovietCrazyIvanSprint</Cmd>
 		<Cmd>Command_AttackMove</Cmd>
 	</LogicCommandSet>
 
