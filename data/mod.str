@@ -289,3 +289,15 @@ END
 Desc:AlliedGreffinObservatory
 "A converted observatory dome cannon that bombards distant ground, naval and structure targets across the map. Requires a Defense Bureau."
 END
+
+Name:SovietCrazyIvan
+"Crazy Ivan"
+END
+
+Type:SovietCrazyIvan
+"Demolition Infantry"
+END
+
+Desc:SovietCrazyIvan
+"Mad Soviet bomber. Walks up to an enemy unit or structure and straps a timed bomb to it that explodes 4 seconds later. Deadly against tanks and buildings, but very vulnerable on the way in."
+END

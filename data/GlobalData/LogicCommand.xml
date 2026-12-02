@@ -393,6 +393,12 @@
 		Type="SPECIAL_POWER">
 		<SpecialPower>SpecialPower_SovietTerroristSprint</SpecialPower>
 	</LogicCommand>
+	<!-- r20q29: Crazy Ivan (Soviet Barracks). No AI build entry. -->
+	<LogicCommand
+		Type="UNIT_BUILD"
+		id="Command_ConstructSovietCrazyIvan">
+		<Object>SovietCrazyIvan</Object>
+	</LogicCommand>
 
 	<!-- r18: Spy Satellite -->
 	<LogicCommand

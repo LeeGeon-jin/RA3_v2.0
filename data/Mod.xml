@@ -25,8 +25,6 @@
 		<Include type="all" source="DATA:Allied/Structures/AlliedBaseDefenseAdvanced.xml" />
 		<Include type="all" source="DATA:Allied/Structures/AlliedSuperWeapon.xml" />
 		<Include type="all" source="DATA:Allied/Structures/AlliedSuperWeaponAdvanced.xml" />
-		<Include type="all" source="DATA:Civilian/Santa_Monica_SA/Buildings/SA_ObservatoryDefensiveGun.xml" />
-		<Include type="all" source="DATA:Allied/Structures/AlliedGreffinObservatory.xml" />
 		<Include type="all" source="DATA:Japan/Structures/JapanBaseDefense.xml" />
 		<Include type="all" source="DATA:Japan/Structures/JapanBaseDefenseAdvanced.xml" />
 		<Include type="all" source="DATA:Japan/Structures/JapanPowerPlant.xml" />
@@ -95,6 +93,7 @@
 	<Include type="all" source="DATA:Sounds/RA2TerroristVoice.xml" />
 	<Include type="all" source="DATA:Soviet/Units/SovietTerrorist.xml" />
 	<Include type="all" source="DATA:Soviet/Props/SovietTerroristBomb.xml" />
+	<Include type="all" source="DATA:Soviet/Units/SovietCrazyIvan.xml" />
 	<Include type="all" source="DATA:Soviet/Units/SovietAntiAirShip.xml" />
 		<Include type="all" source="DATA:Soviet/Units/SovietAntiNavyShipTech1.xml" />
 		<Include type="all" source="DATA:Soviet/Units/SovietAntiNavyShipTech2.xml" />
@@ -131,10 +130,12 @@
 		<Include type="all" source="DATA:Civilian/Kremlin_KR/Buildings/KR_ArtilleryDome.xml" />
 		<Include type="all" source="DATA:Civilian/Mount_Rushmore_MR/Buildings/MR_LaserMtRushmore_Lincoln_Ready.xml" />
 		<Include type="all" source="DATA:Civilian/Brighton_Beach_BB/Buildings/BB_EuropeCoastalGun.xml" />
+		<Include type="all" source="DATA:Civilian/Santa_Monica_SA/Buildings/SA_ObservatoryDefensiveGun.xml" />
 		<Include type="all" source="DATA:Allied/Units/AlliedAntiNavalScout.xml" />
 		<Include type="all" source="DATA:Allied/Units/AlliedAntiGroundAircraft.xml" />
 		<Include type="all" source="DATA:Allied/Units/AlliedMCV.xml" />
 		<Include type="all" source="DATA:Allied/Structures/AlliedStatueOfLiberty.xml" />
+		<Include type="all" source="DATA:Allied/Structures/AlliedGreffinObservatory.xml" />
 		<Include type="all" source="DATA:Japan/Units/JapanMCV.xml" />
 		<Include type="all" source="DATA:Japan/Structures/JapanConstructionYard.xml" />
 		<Include type="all" source="DATA:Japan/Structures/JapanImperialAdminBuilding.xml" />

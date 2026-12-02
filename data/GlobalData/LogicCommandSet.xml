@@ -209,6 +209,7 @@
 		<Cmd>Command_ConstructSovietCommandoTech1</Cmd>
 		<Cmd>Command_ConstructSovietInfiltrationInfantry</Cmd>
 		<Cmd>Command_ConstructSovietTerrorist</Cmd>
+		<Cmd>Command_ConstructSovietCrazyIvan</Cmd>
 	</LogicCommandSet>
 
 	<LogicCommandSet
@@ -368,6 +369,12 @@
 	<LogicCommandSet
 		id="SovietTerroristCommandSet">
 		<Cmd>Command_SovietTerroristSprint</Cmd>
+		<Cmd>Command_AttackMove</Cmd>
+	</LogicCommandSet>
+
+	<!-- r20q29: Crazy Ivan: Attack Move only -->
+	<LogicCommandSet
+		id="SovietCrazyIvanCommandSet">
 		<Cmd>Command_AttackMove</Cmd>
 	</LogicCommandSet>
 
