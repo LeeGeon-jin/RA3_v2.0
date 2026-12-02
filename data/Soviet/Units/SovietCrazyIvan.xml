@@ -413,8 +413,8 @@
 	<GameObject
 		id="SovietCrazyIvan"
 		inheritFrom="BaseInfantry"
-		SelectPortrait="Portrait_SovietAntiInfantryInfantry_big"
-		ButtonImage="Button_SovietAntiInfantryInfantry_small"
+		SelectPortrait="Portrait_SovietCrazyIvan"
+		ButtonImage="Button_SovietCrazyIvan"
 		Side="Soviet"
 		SubGroupPriority="506"
 		EditorSorting="UNIT"		
