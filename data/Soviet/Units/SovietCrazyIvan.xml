@@ -16,7 +16,7 @@
 		<Include type="all" source="DATA:GlobalData/GlobalDefines.xml" /> 
 
 		<Include
-			type="reference"
+			type="all"
 			source="ART:SUCrazyIvan_SKN.w3x" />
 		<Include
 			type="reference"
