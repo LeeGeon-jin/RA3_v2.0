@@ -4,7 +4,7 @@
 	     Built from the mod's SovietTerrorist file (itself a copy of the Conscript, permanently in the Conscript molotov look USER_5),
 	     so it plays the vanilla Conscript animations on the vanilla skeleton SUANTIINFANTRYINFANTRY_SKL.
 	     New model SUCrazyIvan_SKN (Blender 5.2.5 + io_mesh_w3d 0.7.4, skinned to the Conscript skeleton, 1 bone per vertex),
-	     hand-held bomb on the skeleton's 'molotov' bone. RA2 Crazy Ivan voices and bomb sounds (r20q31). No death bomb. Sprint (r20q31) = Terrorist sprint.
+	     hand-held bomb on the skeleton's 'molotov' bone. RA2 Crazy Ivan voices and bomb sounds (r20q31). No death bomb until r20q34 (now: 1800 death blast, see CreateObjectDie). Sprint (r20q31) = Terrorist sprint.
 	     Attack: RA2-style timed bomb. Weapon SovietCrazyIvanBombWeapon (range 10, 1.0 s plant, 3.0 s re-plant cooldown)
 	     fires OCL_SovietCrazyIvanBomb at the target (WeaponOCLNugget TargetAsPrimaryObject, same pattern as vanilla
 	     PlayerPowerIrradiateTargetWeapon / PlayerPowerProductionKickbacksWeapon_Individual); the OCL attaches SovietCrazyIvanBomb
@@ -413,6 +413,7 @@
 	<GameObject
 		id="SovietCrazyIvan"
 		inheritFrom="BaseInfantry"
+		Scale="1.035"
 		SelectPortrait="Portrait_SovietCrazyIvan"
 		ButtonImage="Button_SovietCrazyIvan"
 		Side="Soviet"
@@ -1801,6 +1802,14 @@
 					Type="INITIAL"
 					List="RA2CrazyIvan_VoiceDie" />
 			</SlowDeath>
+			<!-- r20q34 (user 2026-12-04): Ivan explodes when he dies (any death type), power of three bombs = 1800 EXPLOSIVE, radius 25, enemies + neutrals only.
+			     Same pattern as the Terrorist (CreateObjectDie -> invisible 0 s bomb object whose death fires the blast). -->
+			<CreateObjectDie
+				id="ModuleTag_IvanDeathBomb"
+				CreationList="OCL_SovietCrazyIvanDeathBomb">
+				<DieMuxData
+					DeathTypes="ALL" />
+			</CreateObjectDie>
 			
 		<SlowDeath
 				id="ModuleTag_BittenDeath"
@@ -2182,4 +2191,96 @@
 		<VisionInfo
 			VisionRange="0" />
 	</GameObject>
-</AssetDeclaration>
+
+	<!-- r20q34: death blast = 3 x SovietCrazyIvanBombBlast (1800 EXPLOSIVE, radius 25, enemies + neutrals only), same FX / sound / shock wave as the bomb. -->
+	<WeaponTemplate
+		id="SovietCrazyIvanDeathBlast"
+		ClipSize="1"
+		FireSound="RA2CrazyIvan_BombExplosion"
+		WeaponSpeed="999999.0"
+		FireFX="FX_TimeBombExplosionLvl1"
+		RadiusDamageAffects="ENEMIES NEUTRALS"
+		AcceptableAimDelta="180d"
+		CanFireWhileMoving="true"
+		Flags="NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER ANTI_SUBMERGED">
+		<Nuggets>
+			<DamageNugget
+				Damage="1800.0"
+				Radius="25.0"
+				DamageType="EXPLOSIVE"
+				DeathType="EXPLODED"
+				RadiusAffectsBridges="true" />
+			<MetaImpactNugget
+				ShockWaveAmount="30.0"
+				ShockWaveRadius="30.0"
+				ShockWaveZMult="1.0" />
+		</Nuggets>
+	</WeaponTemplate>
+
+	<!-- r20q34: invisible 0 s bomb left where Ivan dies (pattern of SovietTerroristBomb; shared 0 s fuse weapon SovietDemolitionTruckBombFuse). -->
+	<GameObject
+		id="SovietCrazyIvanDeathBomb"
+		Side="Soviet"
+		EditorSorting="SYSTEM"
+		TransportSlotCount="0"
+		IsTrainable="false"
+		KindOf="UNATTACKABLE NOT_AUTOACQUIRABLE NO_COLLIDE INERT IGNORE_FOR_VICTORY CANNOT_BE_DETECTED"
+		EditorName="SovietCrazyIvanDeathBomb">
+		<DisplayName>SovietCrazyIvanDeathBomb</DisplayName>
+		<ArmorSet
+			Armor="AlliedTimeBombArmor" />
+		<Draws>
+			<ScriptedModelDraw
+				id="ModuleTag_Draw">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="" />
+				</ModelConditionState>
+			</ScriptedModelDraw>
+		</Draws>
+		<Behaviors>
+			<FireWeaponUpdate
+				id="ModuleTag_Fuse">
+				<FireWeaponNugget
+					WeaponName="SovietDemolitionTruckBombFuse"
+					OneShot="true" />
+			</FireWeaponUpdate>
+			<FireWeaponWhenDead
+				id="ModuleTag_Blast"
+				InitiallyActive="true"
+				DeathWeapon="SovietCrazyIvanDeathBlast">
+				<DieMuxData
+					DeathTypes="ALL" />
+			</FireWeaponWhenDead>
+			<DestroyDie
+				id="ModuleTag_Die">
+				<DieMuxData
+					DeathTypes="ALL" />
+			</DestroyDie>
+		</Behaviors>
+		<Body>
+			<ActiveBody
+				id="ModuleTag_Body"
+				MaxHealth="10000.0" />
+		</Body>
+		<Geometry
+			IsSmall="true">
+			<Shape
+				Type="CYLINDER"
+				MajorRadius="1.0"
+				Height="5.0" />
+		</Geometry>
+		<ShadowInfo
+			Type="NONE" />
+		<VisionInfo
+			VisionRange="0" />
+	</GameObject>
+
+	<ObjectCreationList
+		id="OCL_SovietCrazyIvanDeathBomb">
+		<CreateObject>
+			<CreateObject>SovietCrazyIvanDeathBomb</CreateObject>
+		</CreateObject>
+	</ObjectCreationList></AssetDeclaration>
