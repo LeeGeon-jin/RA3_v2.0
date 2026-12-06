@@ -2060,14 +2060,11 @@
 		Flags="IGNORE_TARGET_AS_OBSTACLE NOT_ATTRACTED_BY_MAGNETS"
 		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER">
 		<PreAttackDelay
-			MinSeconds="1.0s"
-			MaxSeconds="1.0s" />
+			MinSeconds="0.5s"
+			MaxSeconds="0.5s" />
 		<FiringDuration
 			MinSeconds="0.5s"
 			MaxSeconds="0.5s" />
-		<ClipReloadTime
-			MinSeconds="3.0s"
-			MaxSeconds="3.0s" />
 		<Nuggets>
 			<WeaponOCLNugget
 				WeaponOCL="OCL_SovietCrazyIvanBomb"
@@ -2104,7 +2101,7 @@
 		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER ANTI_SUBMERGED">
 		<Nuggets>
 			<DamageNugget
-				Damage="600.0"
+				Damage="1250.0"
 				Radius="25.0"
 				DamageType="EXPLOSIVE"
 				DeathType="EXPLODED"
@@ -2199,14 +2196,14 @@
 		FireSound="RA2CrazyIvan_BombExplosion"
 		WeaponSpeed="999999.0"
 		FireFX="FX_TimeBombExplosionLvl1"
-		RadiusDamageAffects="ENEMIES NEUTRALS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
 		AcceptableAimDelta="180d"
 		CanFireWhileMoving="true"
 		Flags="NOT_ATTRACTED_BY_MAGNETS"
 		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER ANTI_SUBMERGED">
 		<Nuggets>
 			<DamageNugget
-				Damage="1800.0"
+				Damage="2500.0"
 				Radius="25.0"
 				DamageType="EXPLOSIVE"
 				DeathType="EXPLODED"
