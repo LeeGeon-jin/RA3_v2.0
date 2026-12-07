@@ -2065,6 +2065,9 @@
 		<FiringDuration
 			MinSeconds="0.5s"
 			MaxSeconds="0.5s" />
+		<ClipReloadTime
+			MinSeconds="3.0s"
+			MaxSeconds="3.0s" />
 		<Nuggets>
 			<WeaponOCLNugget
 				WeaponOCL="OCL_SovietCrazyIvanBomb"
