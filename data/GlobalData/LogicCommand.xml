@@ -440,4 +440,19 @@
 		id="Command_ConstructAlliedMarine1_Buildable">
 		<Object>AlliedMarine1_Buildable</Object>
 	</LogicCommand>
+	<!-- r20q39 (T-29): Allied GI (Allied Barracks). No AI build entry. -->
+	<LogicCommand
+		Type="UNIT_BUILD"
+		id="Command_ConstructAlliedGI">
+		<Object>AlliedGI</Object>
+	</LogicCommand>
+	<!-- r20q39: GI Machine Gun Mode toggle (F). AI info = vanilla Command_ToggleRiotShieldSpecialPower minus UseToCounterGarrison. -->
+	<LogicCommand
+		Type="SPECIAL_POWER"
+		id="Command_ToggleGIMachineGunMode">
+		<SpecialPower>SpecialPower_ToggleGIMachineGunMode</SpecialPower>
+		<AISpecialPowerInfo
+			Heuristic="TOGGLE"
+			Manager="MICRO_MANAGER"/>
+	</LogicCommand>
 </AssetDeclaration>

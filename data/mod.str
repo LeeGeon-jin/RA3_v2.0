@@ -309,3 +309,19 @@ END
 Desc:AbilitySovietCrazyIvanSprint
 "Ivan sprints at 1.5x speed for 5 seconds. Cooldown: 15 seconds."
 END
+
+Name:AlliedGI
+"GI"
+END
+
+Desc:AlliedGI
+"Rugged Allied infantry armed with a burst-fire submachine gun. Can deploy into a shielded machine gun nest. Strong vs: Infantry / Weak vs: Vehicles, Aircraft"
+END
+
+Name:AbilityAlliedGIMachineGunMode
+"Machine Gun Mode"
+END
+
+Desc:AbilityAlliedGIMachineGunMode
+"Dig in behind four armor shields and open fire with a heavy machine gun. Cannot move while deployed."
+END

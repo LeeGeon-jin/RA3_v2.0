@@ -595,6 +595,11 @@
 						Template="AAAVT1_MachineGun"
 						Upgrade="Uprade_IFV_MachineGun"
 						Ordering="PRIMARY_WEAPON"/>
+          <!-- r20q39 (T-29): AlliedGI rider (one passenger, so only one of the upgrades in this slot is ever present) -->
+          <Weapon
+						Template="AAAVT1_GIMachineGun"
+						Upgrade="Uprade_IFV_GI"
+						Ordering="PRIMARY_WEAPON"/>
           <!-- r20q13 (user t868): SovietTerrorist rider. Same slot as the Conscript (no unit uses a weapon slot ID above 7,
                so no 8th slot). Reuses the r20q11 SovietTerroristSuicideWeapon (AttackRange 1, kills only the firer = this IFV,
                DeathType SUICIDED). Only one passenger fits, so only one of the two upgrades is ever present. -->
@@ -655,6 +660,8 @@
 				StatusToSet="ENABLE_TRACER_DRAW">
 				<TriggeredBy>Uprade_IFV_MachineGun</TriggeredBy>
 				<TriggeredBy>Uprade_IFV_JapanMachineGun</TriggeredBy>
+				<!-- r20q39: GI inside -> Conscript MG tracer too -->
+				<TriggeredBy>Uprade_IFV_GI</TriggeredBy>
 			</StatusBitsUpgrade>
 			
 			<!-- For the Allied Commando Tech 1 Tracers -->
@@ -679,6 +686,18 @@
         <TriggeredBy>Uprade_IFV_Terrorist</TriggeredBy>
         <Nugget
 					Upgrade="Uprade_IFV_Terrorist"
+					ShowSubObjects="Upgrade_MachineGun"
+					HideSubObjects="Upgrade_Default_Missile"
+					HideSubObjectsOnRemove="true"
+					UnHideSubObjectsOnRemove="true" />
+      </SubObjectsUpgrade>
+
+      <!-- r20q39 (T-29): GI inside = Conscript look (same subobjects as the vanilla Uprade_IFV_MachineGun nugget of IF_SubObjectsUpgrade) -->
+      <SubObjectsUpgrade
+				id="ModuleTag_GISubObjects">
+        <TriggeredBy>Uprade_IFV_GI</TriggeredBy>
+        <Nugget
+					Upgrade="Uprade_IFV_GI"
 					ShowSubObjects="Upgrade_MachineGun"
 					HideSubObjects="Upgrade_Default_Missile"
 					HideSubObjectsOnRemove="true"

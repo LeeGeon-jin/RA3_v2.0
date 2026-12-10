@@ -1004,6 +1004,16 @@
 		Category="NONE"
 		ObjectStatusToSet="GENERIC_TOGGLE_STATE" />
 
+	<!-- r20q39 (T-29): Allied GI Machine Gun Mode: cannot move (rotation stays allowed via IMMOBILE_ALLOW_ROTATE in the ToggleState) -->
+	<AttributeModifier
+		id="AttributeModifier_GIMachineGunMode"
+		Category="LEVEL"
+		Duration="0s"
+		ModelConditionsSet="USER_6"
+		ObjectStatusToSet="IMMOBILE_ALLOW_ROTATE" >
+		<Modifier Type="SPEED" Value="0"/>
+	</AttributeModifier>
+
 	<!-- please add new modifiers before these handicaps -->
 
 </AssetDeclaration>

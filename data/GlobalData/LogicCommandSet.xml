@@ -401,4 +401,24 @@
 		<Cmd>Command_MoveToPositionAndCollect</Cmd>
 	</LogicCommandSet>
 
+	<!-- r20q39 (T-29): vanilla AlliedBarracksCommandSet (SageXml GlobalData/LogicCommandSet.xml) + the Allied GI appended as the 7th button -->
+	<LogicCommandSet
+		id="AlliedBarracksCommandSet">
+		<Cmd>Command_ConstructAlliedScoutInfantry</Cmd>
+		<Cmd>Command_ConstructAlliedAntiInfantryInfantry</Cmd>
+		<Cmd>Command_ConstructAlliedAntiVehicleInfantry</Cmd>
+		<Cmd>Command_ConstructAlliedEngineer</Cmd>
+		<Cmd>Command_ConstructAlliedInfiltrationInfantry</Cmd>
+		<Cmd>Command_ConstructAlliedCommandoTech1</Cmd>
+		<Cmd>Command_ConstructAlliedGI</Cmd>
+	</LogicCommandSet>
+
+	<!-- r20q39: Allied GI = Peacekeeper layout (toggle + Attack Move + Move-To-Position-And-Collect) -->
+	<LogicCommandSet
+		id="AlliedGICommandSet">
+		<Cmd>Command_ToggleGIMachineGunMode</Cmd>
+		<Cmd>Command_AttackMove</Cmd>
+		<Cmd>Command_MoveToPositionAndCollect</Cmd>
+	</LogicCommandSet>
+
 </AssetDeclaration>

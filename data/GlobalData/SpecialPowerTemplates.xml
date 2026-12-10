@@ -1745,4 +1745,11 @@
 		WaypointModeTerminal="false"
 	/>
 
+	<!-- r20q39 (T-29): Allied GI Machine Gun Mode toggle (same settings as the vanilla SpecialPower_ToggleRiotShield) -->
+	<SpecialPowerTemplate
+		id="SpecialPower_ToggleGIMachineGunMode"
+		TargetType="NONE"
+		Flags="CAN_NOT_BE_SCRAMBLED"
+		WaypointModeTerminal="false" />
+
 </AssetDeclaration>

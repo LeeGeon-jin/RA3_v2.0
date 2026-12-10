@@ -97,6 +97,12 @@
 	<Include type="all" source="ART:su/Portrait_SovietCrazyIvan.xml" />
 	<Include type="all" source="ART:su/Button_SovietCrazyIvan.xml" />
 	<Include type="all" source="DATA:Soviet/Units/SovietCrazyIvan.xml" />
+	<!-- r20q39 (T-29): Allied GI -->
+	<Include type="all" source="DATA:Sounds/RA2GIVoice.xml" />
+	<Include type="all" source="ART:au/Portrait_AlliedGI.xml" />
+	<Include type="all" source="ART:au/Button_AlliedGI.xml" />
+	<Include type="all" source="ART:au/AUA_GI_MachineGunMode.xml" />
+	<Include type="all" source="DATA:Allied/Units/AlliedGI.xml" />
 	<Include type="all" source="DATA:Soviet/Units/SovietAntiAirShip.xml" />
 		<Include type="all" source="DATA:Soviet/Units/SovietAntiNavyShipTech1.xml" />
 		<Include type="all" source="DATA:Soviet/Units/SovietAntiNavyShipTech2.xml" />

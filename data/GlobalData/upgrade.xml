@@ -684,4 +684,10 @@
 		Type="OBJECT"
 		BuildCost="0"
 	/>
+
+	<!-- r20q39 (T-29): granted to the Multigunner IFV / Multigunner Turret by IF_SecondaryObjectListener while an AlliedGI is inside -->
+	<UpgradeTemplate id="Uprade_IFV_GI"
+		Type="OBJECT"
+		BuildCost="0"
+	/>
 </AssetDeclaration>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- r20q39 (T-29): RA2 Yuri's Revenge GI voices for AlliedGI (same method as RA2CrazyIvanVoice.xml). WAV files are decoded from the
+	     user's own RA2 install and live only on the build PC under RA3ModSDK\Audio\RA2GI\ (not in the repository).
+	     GISelect = igisea-f, GIMove = igimoa-f, GIAttackCommand = igiata-f, GIFear = igifea-b, GIDie = igidia-e, deploy = igidepa-b.
+	     Voice event settings copy RA2CrazyIvanVoice.xml. -->
+	<Tags />
+	<Includes>
+		<Include type="instance" source="DATA:Sounds/BaseSoundEffect.xml" />
+	</Includes>
+
+	<AudioFile id="RA2GI_igisea" File="AUDIO:RA2GI\igisea.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igiseb" File="AUDIO:RA2GI\igiseb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igisec" File="AUDIO:RA2GI\igisec.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igised" File="AUDIO:RA2GI\igised.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igisee" File="AUDIO:RA2GI\igisee.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igisef" File="AUDIO:RA2GI\igisef.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igimoa" File="AUDIO:RA2GI\igimoa.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igimob" File="AUDIO:RA2GI\igimob.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igimoc" File="AUDIO:RA2GI\igimoc.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igimod" File="AUDIO:RA2GI\igimod.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igimoe" File="AUDIO:RA2GI\igimoe.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igimof" File="AUDIO:RA2GI\igimof.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igiata" File="AUDIO:RA2GI\igiata.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igiatb" File="AUDIO:RA2GI\igiatb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igiatc" File="AUDIO:RA2GI\igiatc.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igiatd" File="AUDIO:RA2GI\igiatd.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igiate" File="AUDIO:RA2GI\igiate.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igiatf" File="AUDIO:RA2GI\igiatf.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igifea" File="AUDIO:RA2GI\igifea.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igifeb" File="AUDIO:RA2GI\igifeb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igidia" File="AUDIO:RA2GI\igidia.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igidib" File="AUDIO:RA2GI\igidib.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igidic" File="AUDIO:RA2GI\igidic.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igidid" File="AUDIO:RA2GI\igidid.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igidie" File="AUDIO:RA2GI\igidie.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igidepa" File="AUDIO:RA2GI\igidepa.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GI_igidepb" File="AUDIO:RA2GI\igidepb.wav" PCSampleRate="22050" PCCompression="XAS" />
+
+	<!-- RA2 GISelect: igisea-f -->
+	<AudioEvent id="RA2GI_VoiceSelect" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2GI_igisea</Sound>
+		<Sound>RA2GI_igiseb</Sound>
+		<Sound>RA2GI_igisec</Sound>
+		<Sound>RA2GI_igised</Sound>
+		<Sound>RA2GI_igisee</Sound>
+		<Sound>RA2GI_igisef</Sound>
+	</AudioEvent>
+
+	<!-- RA2 GIMove: igimoa-f -->
+	<AudioEvent id="RA2GI_VoiceMove" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2GI_igimoa</Sound>
+		<Sound>RA2GI_igimob</Sound>
+		<Sound>RA2GI_igimoc</Sound>
+		<Sound>RA2GI_igimod</Sound>
+		<Sound>RA2GI_igimoe</Sound>
+		<Sound>RA2GI_igimof</Sound>
+	</AudioEvent>
+
+	<!-- RA2 GIAttackCommand: igiata-f -->
+	<AudioEvent id="RA2GI_VoiceAttack" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2GI_igiata</Sound>
+		<Sound>RA2GI_igiatb</Sound>
+		<Sound>RA2GI_igiatc</Sound>
+		<Sound>RA2GI_igiatd</Sound>
+		<Sound>RA2GI_igiate</Sound>
+		<Sound>RA2GI_igiatf</Sound>
+	</AudioEvent>
+
+	<!-- RA2 GIFear ([E1] VoiceFeedback=): igifea-b -->
+	<AudioEvent id="RA2GI_VoiceFear" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2GI_igifea</Sound>
+		<Sound>RA2GI_igifeb</Sound>
+	</AudioEvent>
+
+	<!-- RA2 GIDie ([E1] DieSound=): igidia-e -->
+	<AudioEvent id="RA2GI_VoiceDie" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2GI_igidia</Sound>
+		<Sound>RA2GI_igidib</Sound>
+		<Sound>RA2GI_igidic</Sound>
+		<Sound>RA2GI_igidid</Sound>
+		<Sound>RA2GI_igidie</Sound>
+	</AudioEvent>
+
+	<!-- RA2 GI deploy sound: igidepa-b (played when Machine Gun Mode is switched on) -->
+	<AudioEvent id="RA2GI_Deploy" inheritFrom="AudioEvent:BaseSoundEffect"
+		Volume = "90"
+		Limit = "3"
+		Type = "WORLD SHROUDED EVERYONE"
+		SubmixSlider = "SOUNDFX" >
+		<Sound>RA2GI_igidepa</Sound>
+		<Sound>RA2GI_igidepb</Sound>
+	</AudioEvent>
+</AssetDeclaration>

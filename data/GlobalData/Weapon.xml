@@ -9527,5 +9527,118 @@ Flags="NOT_ATTRACTED_BY_MAGNETS"
 			</DamageNugget>
 		</Nuggets>
 	</WeaponTemplate>
+
+	<!-- r20q39 (T-29): Allied GI submachine gun = Soviet Combat Engineer pistol (SovietEngineerPistol) stats, fired as a fast
+	     3-round burst (ClipSize 3, 0.1s between rounds) with 0.5s between bursts (ClipReloadTime). -->
+	<WeaponTemplate
+		id="AlliedGISubMachineGun"
+		AttackRange="100.0"
+		WeaponSpeed="2.0"
+		RadiusDamageAffects="ENEMIES"
+		ClipSize="3"
+		AutoReloadsClip="AUTO"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		FireSound="SOV_Engineer_PistolFire"
+		FireFX="FX_SovietPistolFire"
+		FireVeteranFX="FX_SovietPistolFire_Vet"
+		AcceptableAimDelta="10d"
+		CanFireWhileMoving="true"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND"
+		ForbiddenAntiMask="ANTI_STRUCTURE">
+		<PreAttackDelay
+			MinSeconds="0.0s"
+			MaxSeconds="0.0s" />
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<ClipReloadTime
+			MinSeconds="0.5s"
+			MaxSeconds="0.5s" />
+		<Nuggets>
+			<DamageNugget
+				Damage="50.0"
+				Radius="0.0"
+				DamageType="GUN"
+				DamageFXType="SOVIET_AK47"
+				DeathType="NORMAL">
+			</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+
+	<!-- r20q39 (T-29): Allied GI garrisoned in the Multigunner IFV = Soviet Sentry Gun weapon (SovietBaseDefenseGroundSentryGun) at 1.5x damage (40 -> 60) -->
+	<WeaponTemplate
+		id="AAAVT1_GIMachineGun"
+		AttackRange="300.0"
+		WeaponSpeed="999999.0"
+		FiringLoopSound="SOV_SentryGun_WeaponFireLoop"
+		FiringLoopSoundContinuesDuringReload="false"
+		FireFX="FX_MuzzleSovietSentryGun"
+		RadiusDamageAffects="ENEMIES"
+		ClipSize="5"
+		AutoReloadsClip="AUTO"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE"
+		CanFireWhileMoving="true"
+		ReAcquireDetailType="PER_CLIP"
+		>
+		<FiringDuration
+			MinSeconds="0.25s"
+			MaxSeconds="0.25s" />
+		<ClipReloadTime
+			MinSeconds="0.25s"
+			MaxSeconds="0.25s" />
+		<Nuggets>
+			<DamageNugget
+				Damage="60.0"
+				DelayTimeSeconds="0.0s"
+				DamageType="AUTO_CANNON"
+				DamageFXType="SOVIET_AK47"
+				DeathType="NORMAL">
+				<DamageScalarDetails Scalar= "50%">
+					<Filter
+						Rule="NONE"
+						Include="INFANTRY" />
+				</DamageScalarDetails>
+			</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+
+	<!-- r20q39 (T-29): Allied GI garrisoned in the Multigunner Turret = Soviet Sentry Gun weapon (SovietBaseDefenseGroundSentryGun) at 1.5x damage (40 -> 60) -->
+	<WeaponTemplate
+		id="ABD_GIMachineGun"
+		AttackRange="300.0"
+		WeaponSpeed="999999.0"
+		FiringLoopSound="SOV_SentryGun_WeaponFireLoop"
+		FiringLoopSoundContinuesDuringReload="false"
+		FireFX="FX_MuzzleSovietSentryGun"
+		RadiusDamageAffects="ENEMIES"
+		ClipSize="5"
+		AutoReloadsClip="AUTO"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE"
+		CanFireWhileMoving="true"
+		ReAcquireDetailType="PER_CLIP"
+		>
+		<FiringDuration
+			MinSeconds="0.25s"
+			MaxSeconds="0.25s" />
+		<ClipReloadTime
+			MinSeconds="0.25s"
+			MaxSeconds="0.25s" />
+		<Nuggets>
+			<DamageNugget
+				Damage="60.0"
+				DelayTimeSeconds="0.0s"
+				DamageType="AUTO_CANNON"
+				DamageFXType="SOVIET_AK47"
+				DeathType="NORMAL">
+				<DamageScalarDetails Scalar= "50%">
+					<Filter
+						Rule="NONE"
+						Include="INFANTRY" />
+				</DamageScalarDetails>
+			</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
 </AssetDeclaration>
 

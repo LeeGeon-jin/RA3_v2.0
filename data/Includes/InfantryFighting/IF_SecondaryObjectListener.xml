@@ -30,6 +30,15 @@
 		<UpgradeSelf>Uprade_IFV_MachineGun</UpgradeSelf>
 	</ObjectEffectTuple>
 
+	<!-- r20q39 (T-29): AlliedGI. Own trigger upgrade: Conscript look + sentry-gun-class MG (x1.5 damage) on the Multigunner IFV / Turret.
+	     Other hosts that include this listener have no consumer for it (inert). -->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>AlliedGI</IncludeThing>
+		</ObjectFilter>
+		<UpgradeSelf>Uprade_IFV_GI</UpgradeSelf>
+	</ObjectEffectTuple>
+
 	<!-- r20q13 (user t868): SovietTerrorist. Own trigger upgrade so the IFV gets the Conscript look
 	     (SubObjectsUpgrade in AlliedAntiAirVehicleTech1.xml) + suicide weapon + reactor death blast,
 	     but NOT the Conscript machine gun / tracer. On the Battle Fortress and Multigunner Turret this upgrade has no consumer (inert). -->

@@ -124,4 +124,33 @@
 			Description="Desc:AbilitySovietCrazyIvanSprint" />
 	</ButtonSingleStateData>
 
+	<!-- r20q39 (T-29): GI Machine Gun Mode toggle. Same ToggleSpecialPower layout as the vanilla ButtonToggleRiotShield; both states use the
+	     GI deployed icon (AUA_GI_MachineGunMode) and the same English title / description. -->
+	<UnitAbilityButtonTemplate
+		id="ButtonToggleGIMachineGunMode"
+		LogicCommand="Command_ToggleGIMachineGunMode">
+		<Data>
+			<ToggleSpecialPower>
+				<StateData>ButtonStateToggleGIMachineGunMode</StateData>
+				<StateData>ButtonStateToggleGIMachineGunModeOff</StateData>
+			</ToggleSpecialPower>
+		</Data>
+	</UnitAbilityButtonTemplate>
+
+	<ButtonSingleStateData
+		id="ButtonStateToggleGIMachineGunMode">
+		<State
+			Image="AUA_GI_MachineGunMode"
+			Title="Name:AbilityAlliedGIMachineGunMode"
+			Description="Desc:AbilityAlliedGIMachineGunMode" />
+	</ButtonSingleStateData>
+
+	<ButtonSingleStateData
+		id="ButtonStateToggleGIMachineGunModeOff">
+		<State
+			Image="AUA_GI_MachineGunMode"
+			Title="Name:AbilityAlliedGIMachineGunMode"
+			Description="Desc:AbilityAlliedGIMachineGunMode" />
+	</ButtonSingleStateData>
+
 </AssetDeclaration>
