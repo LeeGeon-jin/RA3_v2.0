@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xai="uri:ea.com:eala:asset:instance" xmlns:xi="http://www.w3.org/2001/XInclude">
+	<Tags></Tags>
+	<Includes>
+		<Include type="all" source="DATA:GlobalData/GlobalDefines.xml" />
+		<Include type="all" source="ART:AUAegis_SKN.w3x" />
+		<Include type="instance" source="ART:EX_Headlights.w3x" />
+		<!-- Base Object -->
+		<Include type="instance" source="DATA:BaseObjects/BaseVehicle.xml" />
+	</Includes>
+	<!-- r20q40 (T-36): Allied Aegis Cruiser (RA2). Copy of the mod Naginata Cruiser (JapanAntiVehicleShip.xml): HP 1200 and armour JapanAntiVehicleShipArmor kept,
+	     speed 1.25 x 85 = 106.25. Allied Naval Yard, cost 1200, build 10 s, no prerequisites. Three 360-degree Striker-VX launchers (turret_C / turret_L / turret_R),
+	     weapon AlliedGGIRocketLauncher (= Striker-VX: 25 damage per missile, 2x range 600, half volley interval, air + ground, fires while moving).
+	     F = Speed Boost: SPEED 150% for 5 s, 15 s cooldown. -->
+	<GameObject
+		id="AlliedAegisCruiser"
+		inheritFrom="BaseVehicle"
+		SelectPortrait="Portrait_AlliedAegisCruiser"
+		ButtonImage="Button_AlliedAegisCruiser"
+		Side="Allies"
+	SubGroupPriority="475"
+	EditorSorting="UNIT"
+	TransportSlotCount="20"
+	BuildTime="10"
+	CommandSet="AlliedAegisCruiserCommandSet"
+		KindOf="SELECTABLE CAN_ATTACK CAN_CAST_REFLECTIONS SCORE VEHICLE SHIP CAN_BE_FAVORITE_UNIT T2_UNIT"
+		RadarPriority="UNIT"
+		ProductionQueueType="WATERCRAFT"
+		UnitCategory="VEHICLE"
+		WeaponCategory="CANNON"
+		VoicePriority="188"
+		EditorName="AlliedAegisCruiser"
+		Description="Desc:AlliedAegisCruiser"
+		TypeDescription="Type:JapanAntiVehicleShip"
+		HealthBoxHeightOffset="20"
+		>
+		<DisplayName
+			xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">Name:AlliedAegisCruiser</DisplayName>
+		<ObjectResourceInfo>
+			<BuildCost Account="=$ACCOUNT_ORE" Amount="1200"/>
+		</ObjectResourceInfo>
+		<ArmorSet
+			Armor="JapanAntiVehicleShipArmor"
+			DamageFX="VehicleDamageFX" />
+		<LocomotorSet
+			Locomotor="JapanAntiVehicleShipWaterLocomotor"
+			Condition="NORMAL"
+			Speed="106.25" />
+		<LocomotorSet
+			Locomotor="JapanAntiVehicleShipWaterLocomotor_LeavingFactory"
+			Condition="EXITING_PRODUCTION_STRUCTURE"
+			Speed="106.25" />
+		<SkirmishAIInformation
+			UnitBuilderStandardCombatUnit="true" />
+		<Draws>
+			<ScriptedModelDraw
+				id="ModuleTag_Draw"
+				OkToChangeModelColor="true"
+				ExtraPublicBone="muzzle_C_01 muzzle_C_02 muzzle_C_03 muzzle_C_04 muzzle_C_05 muzzle_C_06 muzzle_L_01 muzzle_L_02 muzzle_L_03 muzzle_L_04 muzzle_L_05 muzzle_L_06 muzzle_R_01 muzzle_R_02 muzzle_R_03 muzzle_R_04 muzzle_R_05 muzzle_R_06 wake_bow wake_stern">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT"
+					RetainSubObjects="true">
+					<Model
+						Name="AUAegis_SKN" />
+					<WeaponFireFXBone
+						WeaponSlotID="1"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="muzzle_C_" />
+					<WeaponLaunchBone
+						WeaponSlotID="1"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="muzzle_C_" />
+					<WeaponFireFXBone
+						WeaponSlotID="2"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="muzzle_L_" />
+					<WeaponLaunchBone
+						WeaponSlotID="2"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="muzzle_L_" />
+					<WeaponFireFXBone
+						WeaponSlotID="3"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="muzzle_R_" />
+					<WeaponLaunchBone
+						WeaponSlotID="3"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="muzzle_R_" />
+					<Turret
+						TurretNameKey="turret_C"
+						TurretPitch="turret_C_elev"
+						TurretID="1" />
+					<Turret
+						TurretNameKey="turret_L"
+						TurretPitch="turret_L_elev"
+						TurretID="2" />
+					<Turret
+						TurretNameKey="turret_R"
+						TurretPitch="turret_R_elev"
+						TurretID="3" />
+				</ModelConditionState>
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					RetainSubObjects="true"
+					ConditionsYes="REALLYDAMAGED">
+					<Model
+						Name="AUAegis_SKN" />
+					<ParticleSysBone
+						BoneName="hull"
+						FXParticleSystemTemplate="VehicleDamageSmoke"
+						FollowBone="true" />
+				</ModelConditionState>
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT">
+					<ParticleSysBone
+						BoneName="none"
+						FXParticleSystemTemplate="LargeShipWakeIdle"
+						FollowBone="false" />
+				</AnimationState>
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="MOVING">
+					<ParticleSysBone
+						BoneName="wake_stern"
+						FXParticleSystemTemplate="JapanCapitalShipWake"
+						FollowBone="true" />
+				</AnimationState>
+			</ScriptedModelDraw>
+		</Draws>
+    <Behaviors>
+		<WeaponSetUpdate
+			id="ModuleTag_WeaponSetUpdate">
+			<WeaponSlotTurret
+				ID="1">
+				<Weapon
+					Ordering="PRIMARY_WEAPON"
+					Template="AlliedGGIRocketLauncher" />
+				<TurretSettings
+					TurretTurnRate="180"
+					TurretPitchRate="90"
+					AllowsPitch="true"
+					MinimumPitch="0d"
+					MinIdleScanTime="1.0s"
+					MaxIdleScanTime="5.0s"
+					MinIdleScanAngle="0.0"
+					MaxIdleScanAngle="360.0">
+					<TurretAITargetChooserData
+						CanAcquireDynamicIfAssignedOutOfRange="true"
+						IdleScanDelay="=$FAST_IDLE_SCAN_DELAY"/>
+				</TurretSettings>
+			</WeaponSlotTurret>
+			<WeaponSlotTurret
+				ID="2">
+				<Weapon
+					Ordering="PRIMARY_WEAPON"
+					Template="AlliedGGIRocketLauncher" />
+				<TurretSettings
+					TurretTurnRate="180"
+					TurretPitchRate="90"
+					AllowsPitch="true"
+					MinimumPitch="0d"
+					MinIdleScanTime="1.0s"
+					MaxIdleScanTime="5.0s"
+					MinIdleScanAngle="0.0"
+					MaxIdleScanAngle="360.0">
+					<TurretAITargetChooserData
+						CanAcquireDynamicIfAssignedOutOfRange="true"
+						IdleScanDelay="=$FAST_IDLE_SCAN_DELAY"/>
+				</TurretSettings>
+			</WeaponSlotTurret>
+			<WeaponSlotTurret
+				ID="3">
+				<Weapon
+					Ordering="PRIMARY_WEAPON"
+					Template="AlliedGGIRocketLauncher" />
+				<TurretSettings
+					TurretTurnRate="180"
+					TurretPitchRate="90"
+					AllowsPitch="true"
+					MinimumPitch="0d"
+					MinIdleScanTime="1.0s"
+					MaxIdleScanTime="5.0s"
+					MinIdleScanAngle="0.0"
+					MaxIdleScanAngle="360.0">
+					<TurretAITargetChooserData
+						CanAcquireDynamicIfAssignedOutOfRange="true"
+						IdleScanDelay="=$FAST_IDLE_SCAN_DELAY"/>
+				</TurretSettings>
+			</WeaponSlotTurret>
+		</WeaponSetUpdate>
+
+
+			<Physics
+				id="ModuleTag_Physics" />
+			<CreateObjectDie
+				id="ModuleTag_CreateObjectDie"
+				CreationList="JUAntiVehicleShip_Die_OCL">
+				<DieMuxData
+					DeathTypes="ALL" />
+			</CreateObjectDie>
+			<DestroyDie
+				id="ModuleTag_Die">
+				<DieMuxData
+					DeathTypes="ALL" />
+			</DestroyDie>
+			<FXListBehavior
+				id="ModuleTag_FXList">
+				<DieMuxData
+					DeathTypes="ALL" />
+				<Event
+					Index="onDeath"
+					FX="FX_JapanBattleShipDie" />
+			</FXListBehavior>
+			
+		<DynamicsUpdate
+			id="ModuleTag_DefaultDynamicsUpdate"
+			xai:joinAction="Remove" />
+		<SpecialPower
+			id="ModuleTag_AegisSpeedBoost"
+			SpecialPowerTemplate="SpecialPower_AegisSpeedBoost"
+			AttributeModifier="AttributeModifier_AegisSpeedBoost"
+			AttributeModifierAffectsSelf="true" />
+		<LUAEventList
+			id="ModuleTag_LUAEventList"
+			EventListName="NODRaiderTankFunctions"
+		/>
+		
+
+
+		</Behaviors>
+		<AI>
+			<AIUpdate
+				id="ModuleTag_AI"
+				AutoAcquireEnemiesWhenIdle="YES"
+				StateMachine="UnitAIStateMachine">
+				<UnitAITargetChooserData
+					CanPickDynamicTargets="true"
+					IdleScanDelay="=$FAST_IDLE_SCAN_DELAY" />
+			</AIUpdate>
+		</AI>
+
+		<Body>
+			<ActiveBody
+				id="ModuleTag_Body"
+				MaxHealth="1200" />
+		</Body>
+		<ClientBehaviors>
+			<ModelConditionAudioLoopClientBehavior id="ModuleTag_ShrunkenVoice">
+				<ModelConditionSound Sound="JAP_Naginata_VoiceShrunken" RequiredFlags="SHRINK_EFFECT" />
+			</ModelConditionAudioLoopClientBehavior>
+			<ModelConditionAudioLoopClientBehavior xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance" id="ModuleTag_MagneticSatelliteSuckedAway">
+				<ModelConditionSound Sound="SOV_MagneticSatellite_SuckedAwayWater" RequiredFlags="SUCKED_UP_HIGH" />
+			</ModelConditionAudioLoopClientBehavior>
+		</ClientBehaviors>
+		<Geometry>
+			<Shape 
+				Type= "BOX"
+				MajorRadius = "48.319"
+				MinorRadius = "8.07535"
+				Height = "12.1645"
+				ContactPointGeneration = "VEHICLE" />
+			<Shape 
+				Type= "BOX"
+				MajorRadius = "8.2234"
+				MinorRadius = "22.7547"
+				Height = "10.8556"
+				ContactPointGeneration = "VEHICLE" >
+				<Offset
+					x = "-20.0" />
+			</Shape>
+		</Geometry>
+		<AudioArrayVoice>
+			<AudioEntry Sound="RA2Aegis_VoiceAttack" AudioType="voiceAttack" />
+			<AudioEntry Sound="RA2Aegis_VoiceAttack" AudioType="voiceAttackAfterMoving" />
+			<AudioEntry Sound="RA2Aegis_VoiceCreate" AudioType="voiceCreated" />
+			<AudioEntry Sound="RA2Aegis_VoiceMove" AudioType="voiceMove" />
+			<AudioEntry Sound="RA2Aegis_VoiceMove" AudioType="voiceRetreatToCastle" />
+			<AudioEntry Sound="RA2Aegis_VoiceSelect" AudioType="voiceSelect" />
+			<AudioEntry Sound="RA2Aegis_VoiceSelect" AudioType="voiceSelectBattle" />
+			<AudioEntry Sound="RA2Aegis_VoiceSelect" AudioType="voiceSelectUnderFire" />
+		</AudioArrayVoice>
+		<AudioArraySound>
+			<AudioEntry
+				Sound="JAP_NaginataCruiser_MoveStart"
+				AudioType="soundMoveStart" />
+			<AudioEntry
+				Sound="VehicleCrush"
+				AudioType="soundCrushing" />
+			<AudioEntry
+				Sound="Ship_Large_MoveLoopWater"
+				AudioType="soundMoveLoop" />	
+		</AudioArraySound>
+		<VisionInfo
+			VisionRange="400"
+			ShroudClearingRange="=$STANDARD_SHROUD_CLEAR" />
+		<CrusherInfo
+			CrusherLevel="1"
+			CrushableLevel="20" />
+
+	</GameObject>
+</AssetDeclaration>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- r20q40 (T-30): RA2 Yuri's Revenge Guardian GI voices for AlliedGuardianGI (same method as RA2CrazyIvanVoice.xml). WAV files are decoded from the
+	     user's own RA2 install and live only on the build PC under RA3ModSDK\Audio\RA2GGI\ (not in the repository).
+	     GGISelect = iggisea-f, GGIMove = iggimoa-e, GGIAttackCommand = iggiata-e, GGIFear = iggifea-f, GGIDie = iggidia-e, deploy = iggidepa.
+	     Voice event settings copy RA2CrazyIvanVoice.xml. -->
+	<Tags />
+	<Includes>
+		<Include type="instance" source="DATA:Sounds/BaseSoundEffect.xml" />
+	</Includes>
+
+		<AudioFile id="RA2GGI_iggisea" File="AUDIO:RA2GGI\iggisea.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggiseb" File="AUDIO:RA2GGI\iggiseb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggisec" File="AUDIO:RA2GGI\iggisec.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggised" File="AUDIO:RA2GGI\iggised.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggisee" File="AUDIO:RA2GGI\iggisee.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggisef" File="AUDIO:RA2GGI\iggisef.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggimoa" File="AUDIO:RA2GGI\iggimoa.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggimob" File="AUDIO:RA2GGI\iggimob.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggimoc" File="AUDIO:RA2GGI\iggimoc.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggimod" File="AUDIO:RA2GGI\iggimod.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggimoe" File="AUDIO:RA2GGI\iggimoe.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggiata" File="AUDIO:RA2GGI\iggiata.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggiatb" File="AUDIO:RA2GGI\iggiatb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggiatc" File="AUDIO:RA2GGI\iggiatc.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggiatd" File="AUDIO:RA2GGI\iggiatd.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggiate" File="AUDIO:RA2GGI\iggiate.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggifea" File="AUDIO:RA2GGI\iggifea.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggifeb" File="AUDIO:RA2GGI\iggifeb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggifec" File="AUDIO:RA2GGI\iggifec.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggifed" File="AUDIO:RA2GGI\iggifed.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggifee" File="AUDIO:RA2GGI\iggifee.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggifef" File="AUDIO:RA2GGI\iggifef.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggidia" File="AUDIO:RA2GGI\iggidia.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggidib" File="AUDIO:RA2GGI\iggidib.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggidic" File="AUDIO:RA2GGI\iggidic.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggidid" File="AUDIO:RA2GGI\iggidid.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggidie" File="AUDIO:RA2GGI\iggidie.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2GGI_iggidepa" File="AUDIO:RA2GGI\iggidepa.wav" PCSampleRate="22050" PCCompression="XAS" />
+
+	<!-- RA2 GGISelect:  -->
+	<AudioEvent id="RA2GGI_VoiceSelect" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2GGI_iggisea</Sound>
+		<Sound>RA2GGI_iggiseb</Sound>
+		<Sound>RA2GGI_iggisec</Sound>
+		<Sound>RA2GGI_iggised</Sound>
+		<Sound>RA2GGI_iggisee</Sound>
+		<Sound>RA2GGI_iggisef</Sound>
+	</AudioEvent>
+
+	<!-- RA2 GGIMove:  -->
+	<AudioEvent id="RA2GGI_VoiceMove" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2GGI_iggimoa</Sound>
+		<Sound>RA2GGI_iggimob</Sound>
+		<Sound>RA2GGI_iggimoc</Sound>
+		<Sound>RA2GGI_iggimod</Sound>
+		<Sound>RA2GGI_iggimoe</Sound>
+	</AudioEvent>
+
+	<!-- RA2 GGIAttackCommand:  -->
+	<AudioEvent id="RA2GGI_VoiceAttack" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2GGI_iggiata</Sound>
+		<Sound>RA2GGI_iggiatb</Sound>
+		<Sound>RA2GGI_iggiatc</Sound>
+		<Sound>RA2GGI_iggiatd</Sound>
+		<Sound>RA2GGI_iggiate</Sound>
+	</AudioEvent>
+
+	<!-- RA2 GGIFear ([E1] VoiceFeedback=):  -->
+	<AudioEvent id="RA2GGI_VoiceFear" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2GGI_iggifea</Sound>
+		<Sound>RA2GGI_iggifeb</Sound>
+		<Sound>RA2GGI_iggifec</Sound>
+		<Sound>RA2GGI_iggifed</Sound>
+		<Sound>RA2GGI_iggifee</Sound>
+		<Sound>RA2GGI_iggifef</Sound>
+	</AudioEvent>
+
+	<!-- RA2 GGIDie ([E1] DieSound=):  -->
+	<AudioEvent id="RA2GGI_VoiceDie" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2GGI_iggidia</Sound>
+		<Sound>RA2GGI_iggidib</Sound>
+		<Sound>RA2GGI_iggidic</Sound>
+		<Sound>RA2GGI_iggidid</Sound>
+		<Sound>RA2GGI_iggidie</Sound>
+	</AudioEvent>
+
+	<!-- RA2 GGI deploy sound:  (played when Machine Gun Mode is switched on) -->
+	<AudioEvent id="RA2GGI_Deploy" inheritFrom="AudioEvent:BaseSoundEffect"
+		Volume = "90"
+		Limit = "3"
+		Type = "WORLD SHROUDED EVERYONE"
+		SubmixSlider = "SOUNDFX" >
+		<Sound>RA2GGI_iggidepa</Sound>
+	</AudioEvent>
+</AssetDeclaration>

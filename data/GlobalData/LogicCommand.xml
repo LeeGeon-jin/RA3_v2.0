@@ -455,4 +455,52 @@
 			Heuristic="TOGGLE"
 			Manager="MICRO_MANAGER"/>
 	</LogicCommand>
+	<!-- r20q40 (T-30): Allied Guardian GI (Allied Barracks). No AI build entry. -->
+	<LogicCommand
+		Type="UNIT_BUILD"
+		id="Command_ConstructAlliedGuardianGI">
+		<Object>AlliedGuardianGI</Object>
+	</LogicCommand>
+	<!-- r20q40: Guardian GI Rocket Launcher Mode toggle (F). AI info = vanilla Command_ToggleRiotShieldSpecialPower minus UseToCounterGarrison. -->
+	<LogicCommand
+		Type="SPECIAL_POWER"
+		id="Command_ToggleGGIRocketMode">
+		<SpecialPower>SpecialPower_ToggleGGIRocketMode</SpecialPower>
+		<AISpecialPowerInfo
+			Heuristic="TOGGLE"
+			Manager="MICRO_MANAGER"/>
+	</LogicCommand>
+	<!-- r20q40 (T-34): Soviet Flak Track (Soviet Crusher Crane, no prerequisites) -->
+	<LogicCommand
+		Type="UNIT_BUILD"
+		id="Command_ConstructSovietFlakTrack">
+		<Object>SovietFlakTrack</Object>
+	</LogicCommand>
+	<!-- r20q40 (T-36): Allied Aegis Cruiser (Allied Naval Yard, no prerequisites) + Speed Boost (AI info = vanilla Command_JapanYariSprintSpecialPower) -->
+	<LogicCommand
+		Type="UNIT_BUILD"
+		id="Command_ConstructAlliedAegisCruiser">
+		<Object>AlliedAegisCruiser</Object>
+	</LogicCommand>
+	<LogicCommand
+		id="Command_AegisSpeedBoost"
+		Type="SPECIAL_POWER">
+		<SpecialPower>SpecialPower_AegisSpeedBoost</SpecialPower>
+		<AISpecialPowerInfo
+			Heuristic="SPEED_BOOST"
+			Manager="MICRO_MANAGER"
+			UseInMicroManagerState="RETREAT COMBAT CLEANUP"
+			UseNearTacticalTarget="true"/>
+	</LogicCommand>
+	<!-- r20q40 (T-37): Riko -->
+	<LogicCommand
+		Type="UNIT_BUILD"
+		id="Command_ConstructJapanRiko">
+		<Object>JapanRiko</Object>
+	</LogicCommand>
+	<LogicCommand
+		id="Command_RikoSeduction"
+		Type="SPECIAL_POWER">
+		<SpecialPower>SpecialPower_RikoSeduction</SpecialPower>
+	</LogicCommand>
 </AssetDeclaration>

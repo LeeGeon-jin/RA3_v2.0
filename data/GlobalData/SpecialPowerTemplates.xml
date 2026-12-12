@@ -810,6 +810,7 @@
 			StatusBitFlagsExclude="AIRBORNE_TARGET SUBMERGED NO_BRIBE">
 			
 			<ExcludeThing>AlliedCommandoTech1</ExcludeThing>
+			<ExcludeThing>JapanRiko</ExcludeThing>
 			<ExcludeThing>AlliedInfiltrationInfantry</ExcludeThing>
             <ExcludeThing>AlliedScoutInfantry</ExcludeThing>
             <ExcludeThing>AlliedAntiNavalScout</ExcludeThing>
@@ -1752,4 +1753,55 @@
 		Flags="CAN_NOT_BE_SCRAMBLED"
 		WaypointModeTerminal="false" />
 
+	<!-- r20q40 (T-30): Guardian GI Rocket Launcher Mode toggle (same settings as the vanilla SpecialPower_ToggleRiotShield) -->
+	<SpecialPowerTemplate
+		id="SpecialPower_ToggleGGIRocketMode"
+		TargetType="NONE"
+		Flags="CAN_NOT_BE_SCRAMBLED"
+		WaypointModeTerminal="false" />
+
+	<!-- r20q40 (T-36): Aegis Cruiser Speed Boost, 15 s cooldown (same layout as SpecialPower_JapanEngineerSprint) -->
+	<SpecialPowerTemplate
+		id="SpecialPower_AegisSpeedBoost"
+		ReloadTime="15s"
+		TargetType="NONE"
+		WaypointModeTerminal="false"
+	/>
+
+	<!-- r20q40 (T-37): Riko Seduction - copy of SpecialPower_Bribe, $0, 30 s cooldown -->
+	<SpecialPowerTemplate
+		id="SpecialPower_RikoSeduction"
+		ReloadTime="30s"
+		TargetType="NONE"
+		InitiateSound="ALL_Spy_Bribe"
+		NameOfVoiceNameToUseAsInitiateIntendToDoVoice="VoiceRikoSeduction"
+		Flags="NEEDS_OBJECT_FILTER" 
+		WaypointModeTerminal="false">
+		
+		<!-- Heroic units are excluded from bribes by setting the NO_BRIBE flag on them when they turn heroic -->
+		<ObjectFilter
+			Rule="ANY"
+			Relationship="ENEMIES NEUTRAL"
+			Include="INFANTRY AIRCRAFT VEHICLE SHIP"
+			Exclude="EGG MCV STRUCTURE HARVESTER"
+			StatusBitFlagsExclude="AIRBORNE_TARGET SUBMERGED NO_BRIBE">
+			
+			<ExcludeThing>AlliedCommandoTech1</ExcludeThing>
+			<ExcludeThing>JapanRiko</ExcludeThing>
+			<ExcludeThing>AlliedInfiltrationInfantry</ExcludeThing>
+            <ExcludeThing>AlliedScoutInfantry</ExcludeThing>
+            <ExcludeThing>AlliedAntiNavalScout</ExcludeThing>
+			
+			<ExcludeThing>SovietCommandoTech1</ExcludeThing>
+			<ExcludeThing>SovietInfiltrationInfantry</ExcludeThing>
+            <ExcludeThing>SovietSurveyor</ExcludeThing>	         		
+            <ExcludeThing>SovietScoutInfantry</ExcludeThing>	
+            <ExcludeThing>SovietScoutVehicle</ExcludeThing>   
+
+			<ExcludeThing>JapanCommandoTech1</ExcludeThing>
+			<ExcludeThing>JapanInfiltrationInfantry</ExcludeThing>
+			<ExcludeThing>JapanScoutInfantry</ExcludeThing>
+			
+		</ObjectFilter>
+	</SpecialPowerTemplate>
 </AssetDeclaration>

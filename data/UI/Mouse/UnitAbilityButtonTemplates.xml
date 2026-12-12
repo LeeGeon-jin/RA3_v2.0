@@ -153,4 +153,67 @@
 			Description="Desc:AbilityAlliedGIMachineGunMode" />
 	</ButtonSingleStateData>
 
+	<!-- r20q40 (T-30): Guardian GI Rocket Launcher Mode toggle. Same ToggleSpecialPower layout as the vanilla ButtonToggleRiotShield; both states use the
+	     Guardian GI deployed icon (AUA_GGI_RocketMode) and the same English title / description. -->
+	<UnitAbilityButtonTemplate
+		id="ButtonToggleGGIRocketMode"
+		LogicCommand="Command_ToggleGGIRocketMode">
+		<Data>
+			<ToggleSpecialPower>
+				<StateData>ButtonStateToggleGGIRocketMode</StateData>
+				<StateData>ButtonStateToggleGGIRocketModeOff</StateData>
+			</ToggleSpecialPower>
+		</Data>
+	</UnitAbilityButtonTemplate>
+
+	<ButtonSingleStateData
+		id="ButtonStateToggleGGIRocketMode">
+		<State
+			Image="AUA_GGI_RocketMode"
+			Title="Name:AbilityAlliedGGIRocketMode"
+			Description="Desc:AbilityAlliedGGIRocketMode" />
+	</ButtonSingleStateData>
+
+	<ButtonSingleStateData
+		id="ButtonStateToggleGGIRocketModeOff">
+		<State
+			Image="AUA_GGI_RocketMode"
+			Title="Name:AbilityAlliedGGIRocketMode"
+			Description="Desc:AbilityAlliedGGIRocketMode" />
+	</ButtonSingleStateData>
+
+	<!-- r20q40 (T-36): Aegis Cruiser Speed Boost (same SpecialPower layout as ButtonTanyaSprint); icon AUA_Aegis_SpeedBoost = ship render, no text -->
+	<UnitAbilityButtonTemplate
+		id="ButtonAegisSpeedBoost"
+		LogicCommand="Command_AegisSpeedBoost">
+		<Data>
+			<SpecialPower
+				StateData="ButtonStateAegisSpeedBoost"/>
+		</Data>
+	</UnitAbilityButtonTemplate>
+
+	<ButtonSingleStateData
+		id="ButtonStateAegisSpeedBoost">
+		<State
+			Image="AUA_Aegis_SpeedBoost"
+			Title="Name:AbilityAlliedAegisSpeedBoost"
+			Description="Desc:AbilityAlliedAegisSpeedBoost" />
+	</ButtonSingleStateData>
+
+	<!-- r20q40 (T-37): Riko Seduction (F) -->
+	<UnitAbilityButtonTemplate
+		id="ButtonRikoSeduction"
+		LogicCommand="Command_RikoSeduction">
+		<Data>
+			<SpecialPower
+				StateData="ButtonStateRikoSeduction"/>
+		</Data>
+	</UnitAbilityButtonTemplate>
+	<ButtonSingleStateData
+		id="ButtonStateRikoSeduction">
+		<State
+			Image="JUA_Riko_Seduction"
+			Title="Name:AbilityJapanRikoSeduction"
+			Description="Desc:AbilityJapanRikoSeduction" />
+	</ButtonSingleStateData>
 </AssetDeclaration>

@@ -39,6 +39,14 @@
 		<UpgradeSelf>Uprade_IFV_GI</UpgradeSelf>
 	</ObjectEffectTuple>
 
+	<!-- r20q40 (T-30): AlliedGuardianGI. Own trigger upgrade: Javelin look + Striker-VX missiles (air + ground, range 600, x1.5 damage) on the Multigunner IFV / Turret. -->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>AlliedGuardianGI</IncludeThing>
+		</ObjectFilter>
+		<UpgradeSelf>Uprade_IFV_GGI</UpgradeSelf>
+	</ObjectEffectTuple>
+
 	<!-- r20q13 (user t868): SovietTerrorist. Own trigger upgrade so the IFV gets the Conscript look
 	     (SubObjectsUpgrade in AlliedAntiAirVehicleTech1.xml) + suicide weapon + reactor death blast,
 	     but NOT the Conscript machine gun / tracer. On the Battle Fortress and Multigunner Turret this upgrade has no consumer (inert). -->

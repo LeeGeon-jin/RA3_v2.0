@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- r20q40 (T-36): RA2 Yuri's Revenge Aegis Cruiser voices for AlliedAegisCruiser (same method as RA2GIVoice.xml). WAV files are decoded from the
+	     user's own RA2 install and live only on the build PC under RA3ModSDK\Audio\RA2Aegis\ (not in the repository).
+	     Select = vaegse*, Move = vaegmo*, Attack = vaegat*, Created = vaegsta*. -->
+	<Tags />
+	<Includes>
+		<Include type="instance" source="DATA:Sounds/BaseSoundEffect.xml" />
+	</Includes>
+
+	<AudioFile id="RA2Aegis_vaegsea" File="AUDIO:RA2Aegis\vaegsea.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegseb" File="AUDIO:RA2Aegis\vaegseb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegsec" File="AUDIO:RA2Aegis\vaegsec.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegsed" File="AUDIO:RA2Aegis\vaegsed.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegsee" File="AUDIO:RA2Aegis\vaegsee.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegmoa" File="AUDIO:RA2Aegis\vaegmoa.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegmob" File="AUDIO:RA2Aegis\vaegmob.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegmoc" File="AUDIO:RA2Aegis\vaegmoc.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegmod" File="AUDIO:RA2Aegis\vaegmod.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegmoe" File="AUDIO:RA2Aegis\vaegmoe.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegata" File="AUDIO:RA2Aegis\vaegata.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegatb" File="AUDIO:RA2Aegis\vaegatb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegatc" File="AUDIO:RA2Aegis\vaegatc.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegatd" File="AUDIO:RA2Aegis\vaegatd.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegate" File="AUDIO:RA2Aegis\vaegate.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegatf" File="AUDIO:RA2Aegis\vaegatf.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegatg" File="AUDIO:RA2Aegis\vaegatg.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegath" File="AUDIO:RA2Aegis\vaegath.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegatta" File="AUDIO:RA2Aegis\vaegatta.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegattb" File="AUDIO:RA2Aegis\vaegattb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegstaa" File="AUDIO:RA2Aegis\vaegstaa.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Aegis_vaegstab" File="AUDIO:RA2Aegis\vaegstab.wav" PCSampleRate="22050" PCCompression="XAS" />
+
+	<AudioEvent id="RA2Aegis_VoiceSelect" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2Aegis_vaegsea</Sound>
+		<Sound>RA2Aegis_vaegseb</Sound>
+		<Sound>RA2Aegis_vaegsec</Sound>
+		<Sound>RA2Aegis_vaegsed</Sound>
+		<Sound>RA2Aegis_vaegsee</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="RA2Aegis_VoiceMove" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2Aegis_vaegmoa</Sound>
+		<Sound>RA2Aegis_vaegmob</Sound>
+		<Sound>RA2Aegis_vaegmoc</Sound>
+		<Sound>RA2Aegis_vaegmod</Sound>
+		<Sound>RA2Aegis_vaegmoe</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="RA2Aegis_VoiceAttack" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2Aegis_vaegata</Sound>
+		<Sound>RA2Aegis_vaegatb</Sound>
+		<Sound>RA2Aegis_vaegatc</Sound>
+		<Sound>RA2Aegis_vaegatd</Sound>
+		<Sound>RA2Aegis_vaegate</Sound>
+		<Sound>RA2Aegis_vaegatf</Sound>
+		<Sound>RA2Aegis_vaegatg</Sound>
+		<Sound>RA2Aegis_vaegath</Sound>
+		<Sound>RA2Aegis_vaegatta</Sound>
+		<Sound>RA2Aegis_vaegattb</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="RA2Aegis_VoiceCreate" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2Aegis_vaegstaa</Sound>
+		<Sound>RA2Aegis_vaegstab</Sound>
+	</AudioEvent>
+</AssetDeclaration>

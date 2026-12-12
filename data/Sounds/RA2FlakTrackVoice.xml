@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- r20q40 (T-34): RA2 Yuri's Revenge Flak Track voices for SovietFlakTrack (same method as RA2GIVoice.xml). WAV files are decoded from the
+	     user's own RA2 install and live only on the build PC under RA3ModSDK\Audio\RA2FlakTrack\ (not in the repository).
+	     Select = vflase*, Move = vflamo*, Attack = vflaat*, Created = vflasta*. -->
+	<Tags />
+	<Includes>
+		<Include type="instance" source="DATA:Sounds/BaseSoundEffect.xml" />
+	</Includes>
+
+	<AudioFile id="RA2FlakTrack_vflasea" File="AUDIO:RA2FlakTrack\vflasea.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflaseb" File="AUDIO:RA2FlakTrack\vflaseb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflasec" File="AUDIO:RA2FlakTrack\vflasec.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflased" File="AUDIO:RA2FlakTrack\vflased.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflasee" File="AUDIO:RA2FlakTrack\vflasee.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflamoa" File="AUDIO:RA2FlakTrack\vflamoa.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflamob" File="AUDIO:RA2FlakTrack\vflamob.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflamoc" File="AUDIO:RA2FlakTrack\vflamoc.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflamod" File="AUDIO:RA2FlakTrack\vflamod.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflamoe" File="AUDIO:RA2FlakTrack\vflamoe.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflaata" File="AUDIO:RA2FlakTrack\vflaata.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflaatb" File="AUDIO:RA2FlakTrack\vflaatb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflaatc" File="AUDIO:RA2FlakTrack\vflaatc.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflaatd" File="AUDIO:RA2FlakTrack\vflaatd.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflaate" File="AUDIO:RA2FlakTrack\vflaate.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflaat1a" File="AUDIO:RA2FlakTrack\vflaat1a.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflaat1b" File="AUDIO:RA2FlakTrack\vflaat1b.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflaat2a" File="AUDIO:RA2FlakTrack\vflaat2a.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflaat2b" File="AUDIO:RA2FlakTrack\vflaat2b.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflaat2c" File="AUDIO:RA2FlakTrack\vflaat2c.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflaat2d" File="AUDIO:RA2FlakTrack\vflaat2d.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflastaa" File="AUDIO:RA2FlakTrack\vflastaa.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflastab" File="AUDIO:RA2FlakTrack\vflastab.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflastac" File="AUDIO:RA2FlakTrack\vflastac.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2FlakTrack_vflastad" File="AUDIO:RA2FlakTrack\vflastad.wav" PCSampleRate="22050" PCCompression="XAS" />
+
+	<AudioEvent id="RA2FlakTrack_VoiceSelect" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2FlakTrack_vflasea</Sound>
+		<Sound>RA2FlakTrack_vflaseb</Sound>
+		<Sound>RA2FlakTrack_vflasec</Sound>
+		<Sound>RA2FlakTrack_vflased</Sound>
+		<Sound>RA2FlakTrack_vflasee</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="RA2FlakTrack_VoiceMove" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2FlakTrack_vflamoa</Sound>
+		<Sound>RA2FlakTrack_vflamob</Sound>
+		<Sound>RA2FlakTrack_vflamoc</Sound>
+		<Sound>RA2FlakTrack_vflamod</Sound>
+		<Sound>RA2FlakTrack_vflamoe</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="RA2FlakTrack_VoiceAttack" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2FlakTrack_vflaata</Sound>
+		<Sound>RA2FlakTrack_vflaatb</Sound>
+		<Sound>RA2FlakTrack_vflaatc</Sound>
+		<Sound>RA2FlakTrack_vflaatd</Sound>
+		<Sound>RA2FlakTrack_vflaate</Sound>
+		<Sound>RA2FlakTrack_vflaat1a</Sound>
+		<Sound>RA2FlakTrack_vflaat1b</Sound>
+		<Sound>RA2FlakTrack_vflaat2a</Sound>
+		<Sound>RA2FlakTrack_vflaat2b</Sound>
+		<Sound>RA2FlakTrack_vflaat2c</Sound>
+		<Sound>RA2FlakTrack_vflaat2d</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="RA2FlakTrack_VoiceCreate" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2FlakTrack_vflastaa</Sound>
+		<Sound>RA2FlakTrack_vflastab</Sound>
+		<Sound>RA2FlakTrack_vflastac</Sound>
+		<Sound>RA2FlakTrack_vflastad</Sound>
+	</AudioEvent>
+</AssetDeclaration>

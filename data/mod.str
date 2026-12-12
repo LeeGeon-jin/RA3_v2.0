@@ -325,3 +325,59 @@ END
 Desc:AbilityAlliedGIMachineGunMode
 "Dig in behind four armor shields and open fire with a heavy machine gun. Cannot move while deployed."
 END
+
+Name:AlliedGuardianGI
+"Guardian GI"
+END
+
+Desc:AlliedGuardianGI
+"Allied anti-air and anti-armor infantry armed with a burst-fire submachine gun. Deploys into a shielded rocket launcher nest that fires long-range Striker-VX missiles at air and ground targets. Strong vs: Aircraft, Vehicles"
+END
+
+Name:AbilityAlliedGGIRocketMode
+"Rocket Launcher Mode"
+END
+
+Desc:AbilityAlliedGGIRocketMode
+"Dig in behind four armor shields and fire long-range Striker-VX missiles at air and ground targets. Can rotate but cannot move while deployed."
+END
+
+Name:SovietFlakTrack
+"Flak Track"
+END
+
+Desc:SovietFlakTrack
+"Fast Soviet half-track that carries up to five infantry. Its quick-firing flak cannon hits both air and ground targets while on the move. Strong vs: Infantry, Aircraft / Weak vs: Vehicles, Structures"
+END
+
+Name:AlliedAegisCruiser
+"Aegis Cruiser"
+END
+
+Desc:AlliedAegisCruiser
+"Allied missile cruiser with three rotating Striker-VX launchers that fire long-range missiles at air, ground and naval targets, even on the move. Strong vs: Aircraft, Vehicles, Ships / Weak vs: Submarines"
+END
+
+Name:AbilityAlliedAegisSpeedBoost
+"Speed Boost"
+END
+
+Desc:AbilityAlliedAegisSpeedBoost
+"Increases movement speed by 50% for 5 seconds."
+END
+
+Name:JapanRiko
+"Riko"
+END
+
+Desc:JapanRiko
+"Japanese hero infantry trained at the Instant Dojo. Fast on land and water, immune to bribes, crushing and stuns. Seduction (F) turns nearby enemy infantry and vehicles to your side. Strong vs: Infantry, Vehicles / Weak vs: Aircraft"
+END
+
+Name:AbilityJapanRikoSeduction
+"Seduction"
+END
+
+Desc:AbilityJapanRikoSeduction
+"Riko blows a kiss all around her, instantly converting nearby enemy infantry and vehicles to your side. Free. 30 second cooldown."
+END

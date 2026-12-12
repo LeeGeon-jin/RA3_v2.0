@@ -170,6 +170,8 @@
 		<Cmd>Command_ConstructSovietArtilleryDome</Cmd>
 		<Cmd>Command_ConstructSovietAntiVehicleVehicleTech2</Cmd>
 		<Cmd>Command_ConstructSovietDemolitionTruck</Cmd>
+		<!-- r20q40 (T-34) -->
+		<Cmd>Command_ConstructSovietFlakTrack</Cmd>
 	</LogicCommandSet>
 
 	<LogicCommandSet
@@ -411,6 +413,8 @@
 		<Cmd>Command_ConstructAlliedInfiltrationInfantry</Cmd>
 		<Cmd>Command_ConstructAlliedCommandoTech1</Cmd>
 		<Cmd>Command_ConstructAlliedGI</Cmd>
+		<!-- r20q40 (T-30): Guardian GI = 8th button -->
+		<Cmd>Command_ConstructAlliedGuardianGI</Cmd>
 	</LogicCommandSet>
 
 	<!-- r20q39: Allied GI = Peacekeeper layout (toggle + Attack Move + Move-To-Position-And-Collect) -->
@@ -420,5 +424,55 @@
 		<Cmd>Command_AttackMove</Cmd>
 		<Cmd>Command_MoveToPositionAndCollect</Cmd>
 	</LogicCommandSet>
+	<!-- r20q40 (T-30): Guardian GI = Peacekeeper layout (toggle + Attack Move + Move-To-Position-And-Collect) -->
+	<LogicCommandSet
+		id="AlliedGuardianGICommandSet">
+		<Cmd>Command_ToggleGGIRocketMode</Cmd>
+		<Cmd>Command_AttackMove</Cmd>
+		<Cmd>Command_MoveToPositionAndCollect</Cmd>
+	</LogicCommandSet>
 
+	<!-- r20q40 (T-34): Soviet Flak Track = transport layout (Evacuate + Attack Move + Move-To-Position-And-Collect) -->
+	<LogicCommandSet
+		id="SovietFlakTrackCommandSet">
+		<Cmd>Command_Evacuate</Cmd>
+		<Cmd>Command_AttackMove</Cmd>
+		<Cmd>Command_MoveToPositionAndCollect</Cmd>
+	</LogicCommandSet>
+	<!-- r20q40 (T-36): vanilla AlliedNavalYardCommandSet (SageXml GlobalData/LogicCommandSet.xml) + the Aegis Cruiser appended -->
+	<LogicCommandSet
+		id="AlliedNavalYardCommandSet">
+		<Cmd>Command_ConstructAlliedMiner_Naval</Cmd>
+		<Cmd>Command_ConstructAlliedAntiNavalScout</Cmd>
+		<Cmd>Command_ConstructAlliedAntiInfantryVehicle</Cmd>
+		<Cmd>Command_ConstructAlliedAntiAirShip</Cmd>
+		<Cmd>Command_ConstructAlliedAntiNavyShipTech1</Cmd>
+		<Cmd>Command_ConstructAlliedAntiStructureShip</Cmd>
+		<Cmd>Command_ConstructAlliedMCV_Naval</Cmd>
+		<Cmd>Command_ConstructAlliedAegisCruiser</Cmd>
+	</LogicCommandSet>
+	<!-- r20q40 (T-36): Aegis Cruiser = Speed Boost + Attack Move -->
+	<LogicCommandSet
+		id="AlliedAegisCruiserCommandSet">
+		<Cmd>Command_AegisSpeedBoost</Cmd>
+		<Cmd>Command_AttackMove</Cmd>
+	</LogicCommandSet>
+	<!-- r20q40 (T-37): Instant Dojo base list (vanilla) + Riko -->
+	<LogicCommandSet
+		id="JapanBarracksCommandSetBase">
+		<Cmd>Command_ConstructJapanScoutInfantry</Cmd>
+		<Cmd>Command_ConstructJapanAntiInfantryInfantry</Cmd>
+		<Cmd>Command_ConstructJapanAntiVehicleInfantry</Cmd>
+		<Cmd>Command_ConstructJapanEngineer</Cmd>
+		<Cmd>Command_ConstructJapanInfiltrationInfantry</Cmd>
+		<Cmd>Command_ConstructJapanAntiVehicleInfantryTech3</Cmd>
+		<Cmd>Command_ConstructJapanCommandoTech1</Cmd>
+		<Cmd>Command_ConstructJapanRiko</Cmd>
+	</LogicCommandSet>
+	<LogicCommandSet
+		id="JapanRikoCommandSet">
+		<Cmd>Command_RikoSeduction</Cmd>
+		<Cmd>Command_AttackMove</Cmd>
+		<Cmd>Command_MoveToPositionAndCollect</Cmd>
+	</LogicCommandSet>
 </AssetDeclaration>

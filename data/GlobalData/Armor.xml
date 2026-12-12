@@ -2427,4 +2427,50 @@
 			Percent="10" />
   </ArmorTemplate>
   
+
+	<!-- r20q40 (T-34): Soviet Flak Track = 1.5x the Bullfrog armour (SovietAntiAirShipArmor = BaseSupportVehicleArmor): every percent x 2/3 -->
+	<ArmorTemplate
+		id="SovietFlakTrackArmor"
+		SideDamageScalar="100"
+		RearDamageScalar="100">
+		<Armor
+			Damage="MELEE"
+			Percent="0" />
+		<Armor
+			Damage="SNIPER"
+			Percent="0" />
+		<Armor
+			Damage="GUN"
+			Percent="33" />
+		<Armor
+			Damage="AUTO_CANNON"
+			Percent="67" />
+		<Armor
+			Damage="IMPACT"
+			Percent="67" />
+		<Armor
+			Damage="FLAK"
+			Percent="67" />
+		<Armor
+			Damage="ROCKET"
+			Percent="67" />
+		<Armor
+			Damage="CANNON"
+			Percent="83" />
+		<Armor
+			Damage="PRISM"
+			Percent="83" />
+		<Armor
+			Damage="TESLA"
+			Percent="83" />
+		<Armor
+			Damage="EXPLOSIVE"
+			Percent="67" />
+		<Armor
+			Damage="CONCUSSIVE"
+			Percent="67" />
+		<Armor
+			Damage="RADIATION"
+			Percent="3" />
+	</ArmorTemplate>
 </AssetDeclaration>

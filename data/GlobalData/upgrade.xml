@@ -690,4 +690,13 @@
 		Type="OBJECT"
 		BuildCost="0"
 	/>
+	<!-- r20q40 (T-30): granted to the Multigunner IFV / Multigunner Turret while an AlliedGuardianGI is inside -->
+	<UpgradeTemplate id="Uprade_IFV_GGI"
+		Type="OBJECT"
+		BuildCost="0"
+	/>
+	<!-- r20q40 (T-37): granted to JapanRiko on create; triggers NO_BRIBE + IMMUNE_TO_BARK -->
+	<UpgradeTemplate id="Upgrade_RikoHeroImmunity"
+		Type="OBJECT"
+	/>
 </AssetDeclaration>

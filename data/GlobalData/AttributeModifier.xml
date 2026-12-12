@@ -1016,4 +1016,12 @@
 
 	<!-- please add new modifiers before these handicaps -->
 
+
+	<!-- r20q40 (T-36): Aegis Cruiser Speed Boost (F): 1.5x speed for 5 s -->
+	<AttributeModifier
+		id="AttributeModifier_AegisSpeedBoost"
+		Category="BUFF"
+		Duration="5s">
+		<Modifier Type="SPEED" Value="150%"/>
+	</AttributeModifier>
 </AssetDeclaration>

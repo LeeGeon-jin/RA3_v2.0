@@ -103,6 +103,29 @@
 	<Include type="all" source="ART:au/Button_AlliedGI.xml" />
 	<Include type="all" source="ART:au/AUA_GI_MachineGunMode.xml" />
 	<Include type="all" source="DATA:Allied/Units/AlliedGI.xml" />
+	<!-- r20q40 (T-30): Allied Guardian GI -->
+	<Include type="all" source="DATA:Sounds/RA2GGIVoice.xml" />
+	<Include type="all" source="ART:au/Portrait_AlliedGuardianGI.xml" />
+	<Include type="all" source="ART:au/Button_AlliedGuardianGI.xml" />
+	<Include type="all" source="ART:au/AUA_GGI_RocketMode.xml" />
+	<Include type="all" source="DATA:Allied/Units/AlliedGuardianGI.xml" />
+	<!-- r20q40 (T-34): Soviet Flak Track -->
+	<Include type="all" source="DATA:Sounds/RA2FlakTrackVoice.xml" />
+	<Include type="all" source="ART:su/Portrait_SovietFlakTrack.xml" />
+	<Include type="all" source="ART:su/Button_SovietFlakTrack.xml" />
+	<Include type="all" source="DATA:Soviet/Units/SovietFlakTrack.xml" />
+	<!-- r20q40 (T-36): Allied Aegis Cruiser -->
+	<Include type="all" source="DATA:Sounds/RA2AegisVoice.xml" />
+	<Include type="all" source="ART:au/Portrait_AlliedAegisCruiser.xml" />
+	<Include type="all" source="ART:au/Button_AlliedAegisCruiser.xml" />
+	<Include type="all" source="ART:au/AUA_Aegis_SpeedBoost.xml" />
+	<Include type="all" source="DATA:Allied/Units/AlliedAegisCruiser.xml" />
+	<!-- r20q40 (T-37): Riko -->
+	<Include type="all" source="ART:ju/JURIKO.xml" />
+	<Include type="all" source="ART:ju/Portrait_JapanRiko.xml" />
+	<Include type="all" source="ART:ju/Button_JapanRiko.xml" />
+	<Include type="all" source="ART:ju/JUA_Riko_Seduction.xml" />
+	<Include type="all" source="DATA:Japan/Units/JapanRiko.xml" />
 	<Include type="all" source="DATA:Soviet/Units/SovietAntiAirShip.xml" />
 		<Include type="all" source="DATA:Soviet/Units/SovietAntiNavyShipTech1.xml" />
 		<Include type="all" source="DATA:Soviet/Units/SovietAntiNavyShipTech2.xml" />

@@ -4616,6 +4616,7 @@ Flags="NOT_ATTRACTED_BY_MAGNETS"
                     <ExcludeThing>AlliedCommandoTech1</ExcludeThing>
                     <ExcludeThing>SovietCommandoTech1</ExcludeThing>
                     <ExcludeThing>JapanCommandoTech1</ExcludeThing>
+                    <ExcludeThing>JapanRiko</ExcludeThing>
                 </SpecialObjectFilter>
                 <ForbiddenUpgrade>Upgrade_AlliedHighTechnology</ForbiddenUpgrade>
             </ParalyzeNugget>
@@ -4637,6 +4638,7 @@ Flags="NOT_ATTRACTED_BY_MAGNETS"
                     <ExcludeThing>AlliedCommandoTech1</ExcludeThing>
                     <ExcludeThing>SovietCommandoTech1</ExcludeThing>
                     <ExcludeThing>JapanCommandoTech1</ExcludeThing>
+                    <ExcludeThing>JapanRiko</ExcludeThing>
                 </SpecialObjectFilter>
                 <RequiredUpgrade>Upgrade_AlliedHighTechnology</RequiredUpgrade>
             </ParalyzeNugget>
@@ -4668,7 +4670,8 @@ Flags="NOT_ATTRACTED_BY_MAGNETS"
 					<ExcludeThing>SovietScoutVehicle</ExcludeThing>		
 					<ExcludeThing>AlliedCommandoTech1</ExcludeThing>		
 					<ExcludeThing>SovietCommandoTech1</ExcludeThing>		
-					<ExcludeThing>JapanCommandoTech1</ExcludeThing>					
+					<ExcludeThing>JapanCommandoTech1</ExcludeThing>
+					<ExcludeThing>JapanRiko</ExcludeThing>					
 				</SpecialObjectFilter>
 			</ParalyzeNugget>
 		</Nuggets>
@@ -5675,6 +5678,7 @@ Flags="NOT_ATTRACTED_BY_MAGNETS"
 					<ExcludeThing>AlliedCommandoTech1</ExcludeThing>
 					<ExcludeThing>SovietCommandoTech1</ExcludeThing>
 					<ExcludeThing>JapanCommandoTech1</ExcludeThing>
+					<ExcludeThing>JapanRiko</ExcludeThing>
 				</SpecialObjectFilter>
             </ParalyzeNugget>
         </Nuggets>
@@ -9638,6 +9642,143 @@ Flags="NOT_ATTRACTED_BY_MAGNETS"
 						Include="INFANTRY" />
 				</DamageScalarDetails>
 			</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+
+	<!-- r20q40 (T-30): Guardian GI Rocket Launcher Mode = Striker-VX land missile launcher (JapanAntiAirVehicleTech1_LandMissileLauncher: 3-missile clip,
+	     25 damage / missile, range 300, reload 0.5 s, firing duration 0.2 s) at 2x range (600) and half the volley interval (reload 0.25 s, firing duration 0.1 s).
+	     Hits air AND ground (own warhead with the ground anti-masks). -->
+	<WeaponTemplate
+		id="AlliedGGIRocketLauncherWarhead"
+		inheritFrom="JapanAntiAirVehicleTech1_LandMissileLauncherWarhead"
+		RequiredAntiMask="ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY ANTI_GROUND ANTI_STRUCTURE ANTI_WATER" />
+	<WeaponTemplate
+		id="AlliedGGIRocketLauncher"
+		inheritFrom="JapanAntiAirVehicleTech1_LandMissileLauncher"
+		AttackRange="600.0"
+		RequiredAntiMask="ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY ANTI_GROUND ANTI_STRUCTURE ANTI_WATER">
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<ClipReloadTime
+			MinSeconds="0.25s"
+			MaxSeconds="0.25s" />
+		<Nuggets>
+			<ProjectileNugget
+				ProjectileTemplate="JapanAntiAirVehicleTech1MissileProjectile"
+				WarheadTemplate="AlliedGGIRocketLauncherWarhead">
+				<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="JapanAntiAirVehicleTech1MissileProjectile_Veteran"/>
+			</ProjectileNugget>
+			<SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="1.0s"/>
+			<InformTargetNugget
+					 MaxTimeToImpactFudgeFactor="1.6" />
+		</Nuggets>
+	</WeaponTemplate>
+	<!-- r20q40 (T-30): Guardian GI garrisoned in the Multigunner IFV / Multigunner Turret: same Striker-VX missiles at the deployed range (600) with 1.5x damage (25 -> 37.5) -->
+	<WeaponTemplate
+		id="AlliedGGIRiderMissileWarhead"
+		inheritFrom="AlliedGGIRocketLauncherWarhead">
+		<Nuggets>
+			<DamageNugget
+				Damage="37.5"
+				Radius="20.0"
+				DamageType="ROCKET"
+				DamageFXType="JAPAN_MISSILE"
+				DeathType="EXPLODED"/>
+		</Nuggets>
+	</WeaponTemplate>
+	<WeaponTemplate
+		id="AAAVT1_GGIMissile"
+		inheritFrom="AlliedGGIRocketLauncher">
+		<Nuggets>
+			<ProjectileNugget
+				ProjectileTemplate="JapanAntiAirVehicleTech1MissileProjectile"
+				WarheadTemplate="AlliedGGIRiderMissileWarhead" />
+		</Nuggets>
+	</WeaponTemplate>
+	<WeaponTemplate
+		id="ABD_GGIMissile"
+		inheritFrom="AAAVT1_GGIMissile" />
+
+	<!-- r20q40 (T-34): Soviet Flak Track flak cannon = SovietAntiAirShipFlakCannon (Bullfrog: 15 FLAK, radius 15, FiringDuration 0.2 s, air + ground, fires while moving)
+	     with 0.5x range (300 -> 150) and the infantry / armour damage swapped. FLAK does 10% to BaseInfantryArmor and 100% to vehicle armour, so the Bullfrog
+	     does ~1.5 effective vs infantry and 15 vs armour. Here: infantry nugget 150 FLAK (= 15 effective), vehicles / structures 1.5 FLAK (= 1.5 effective);
+	     aircraft keep the Bullfrog 15. -->
+	<WeaponTemplate
+		id="SovietFlakTrackFlakCannon"
+		inheritFrom="SovietAntiAirShipFlakCannon"
+		AttackRange="150.0">
+		<Nuggets>
+			<DamageNugget
+				Damage="150.0"
+				Radius="15.0"
+				DamageTaperOff="0"
+				DamageType="FLAK"
+				DamageFXType="SOVIET_FLAK"
+				DeathType="NORMAL">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="INFANTRY" />
+			</DamageNugget>
+			<DamageNugget
+				Damage="15.0"
+				Radius="15.0"
+				DamageTaperOff="0"
+				DamageType="FLAK"
+				DamageFXType="SOVIET_FLAK"
+				DeathType="NORMAL">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="AIRCRAFT" />
+			</DamageNugget>
+			<DamageNugget
+				Damage="1.5"
+				Radius="15.0"
+				DamageTaperOff="0"
+				DamageType="FLAK"
+				DamageFXType="SOVIET_FLAK"
+				DeathType="NORMAL">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="VEHICLE HUGE_VEHICLE STRUCTURE"
+					Exclude="AIRCRAFT INFANTRY" />
+			</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+
+	<!-- r20q40 (T-32): Soviet Terrorist bomb x3 damage, radius unchanged. Copy of AlliedTimeBomb_Level1 (750 damage, taper-off 300, radius 150,
+	     EXPLOSIVE, miners 50%) with damage 2250 and taper-off 900 (same falloff shape). Only SovietTerroristBomb uses it; AlliedTimeBomb_Level1 is unchanged. -->
+	<WeaponTemplate
+		id="SovietTerroristBombWeapon"
+		inheritFrom="AlliedTimeBomb_Level1">
+		<Nuggets>
+			<DamageNugget
+				id="ModuleTag_DamageNugget"
+				Damage="2250.0"
+				DamageTaperOff="900"
+				Radius="150"
+				DamageType="EXPLOSIVE"
+				DamageFXType="ALLIED_BOMBLVL1"
+				DeathType="NORMAL"
+				RadiusAffectsBridges="true">
+				<DamageScalarDetails Scalar="50%">
+					<Filter
+						Rule="NONE">
+						<IncludeThing>SovietMiner</IncludeThing>
+						<IncludeThing>AlliedMiner</IncludeThing>
+						<IncludeThing>JapanMiner</IncludeThing>
+					</Filter>
+				</DamageScalarDetails>
+			</DamageNugget>
+			<MetaImpactNugget
+				ShockWaveAmount="80.0"
+				ShockWaveRadius="125.0"
+				ShockWaveZMult="1.50" />
 		</Nuggets>
 	</WeaponTemplate>
 </AssetDeclaration>

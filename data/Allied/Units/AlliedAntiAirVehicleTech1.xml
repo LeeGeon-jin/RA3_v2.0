@@ -600,6 +600,11 @@
 						Template="AAAVT1_GIMachineGun"
 						Upgrade="Uprade_IFV_GI"
 						Ordering="PRIMARY_WEAPON"/>
+          <!-- r20q40 (T-30): AlliedGuardianGI rider = Striker-VX missiles (air + ground, range 600, x1.5 damage) -->
+          <Weapon
+						Template="AAAVT1_GGIMissile"
+						Upgrade="Uprade_IFV_GGI"
+						Ordering="PRIMARY_WEAPON"/>
           <!-- r20q13 (user t868): SovietTerrorist rider. Same slot as the Conscript (no unit uses a weapon slot ID above 7,
                so no 8th slot). Reuses the r20q11 SovietTerroristSuicideWeapon (AttackRange 1, kills only the firer = this IFV,
                DeathType SUICIDED). Only one passenger fits, so only one of the two upgrades is ever present. -->
@@ -699,6 +704,18 @@
         <Nugget
 					Upgrade="Uprade_IFV_GI"
 					ShowSubObjects="Upgrade_MachineGun"
+					HideSubObjects="Upgrade_Default_Missile"
+					HideSubObjectsOnRemove="true"
+					UnHideSubObjectsOnRemove="true" />
+      </SubObjectsUpgrade>
+
+      <!-- r20q40 (T-30): Guardian GI inside = Javelin look (same subobjects as the vanilla Uprade_IFV_MissleTrooper nugget of IF_SubObjectsUpgrade) -->
+      <SubObjectsUpgrade
+				id="ModuleTag_GGISubObjects">
+        <TriggeredBy>Uprade_IFV_GGI</TriggeredBy>
+        <Nugget
+					Upgrade="Uprade_IFV_GGI"
+					ShowSubObjects="Upgrade_MissileLauncher"
 					HideSubObjects="Upgrade_Default_Missile"
 					HideSubObjectsOnRemove="true"
 					UnHideSubObjectsOnRemove="true" />

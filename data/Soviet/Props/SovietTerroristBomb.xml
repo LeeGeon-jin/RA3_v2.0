@@ -51,7 +51,7 @@
 			<FireWeaponWhenDead
 				id="ModuleTag_FinalWeapon"
 				InitiallyActive="true"
-				DeathWeapon="AlliedTimeBomb_Level1">
+				DeathWeapon="SovietTerroristBombWeapon"><!-- r20q40 (T-32): x3 damage copy of AlliedTimeBomb_Level1 -->
 				<DieMuxData
 					DeathTypes="ALL" />
 			</FireWeaponWhenDead>
