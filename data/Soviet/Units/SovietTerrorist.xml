@@ -404,8 +404,8 @@
 	<GameObject
 		id="SovietTerrorist"
 		inheritFrom="BaseInfantry"
-		SelectPortrait="Portrait_SovietAntiInfantryInfantry_big"
-		ButtonImage="Button_SovietAntiInfantryInfantry_small"
+		SelectPortrait="Portrait_SovietTerrorist"
+		ButtonImage="Button_SovietTerrorist"
 		Side="Soviet"
 		SubGroupPriority="505"
 		EditorSorting="UNIT"		

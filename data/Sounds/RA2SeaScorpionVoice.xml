@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- r50 (T-35 Sea Scorpion; rulesmd [HYD] SeaScorpionSelect/Move/AttackCommand): RA2 Yuri's Revenge voices (same method as RA2FlakTrackVoice.xml). WAV files are decoded from the user's own RA2 install and live only on
+	     the build PC under RA3ModSDK\Audio\RA2SeaScorpion\ (not in the repository). -->
+	<Tags />
+	<Includes>
+		<Include type="instance" source="DATA:Sounds/BaseSoundEffect.xml" />
+	</Includes>
+
+	<AudioFile id="RA2SeaScorpion_vscosea" File="AUDIO:RA2SeaScorpion\vscosea.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2SeaScorpion_vscoseb" File="AUDIO:RA2SeaScorpion\vscoseb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2SeaScorpion_vscosec" File="AUDIO:RA2SeaScorpion\vscosec.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2SeaScorpion_vscosed" File="AUDIO:RA2SeaScorpion\vscosed.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2SeaScorpion_vscosee" File="AUDIO:RA2SeaScorpion\vscosee.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2SeaScorpion_vscomoa" File="AUDIO:RA2SeaScorpion\vscomoa.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2SeaScorpion_vscomob" File="AUDIO:RA2SeaScorpion\vscomob.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2SeaScorpion_vscomoc" File="AUDIO:RA2SeaScorpion\vscomoc.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2SeaScorpion_vscomod" File="AUDIO:RA2SeaScorpion\vscomod.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2SeaScorpion_vscomoe" File="AUDIO:RA2SeaScorpion\vscomoe.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2SeaScorpion_vscoata" File="AUDIO:RA2SeaScorpion\vscoata.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2SeaScorpion_vscoatb" File="AUDIO:RA2SeaScorpion\vscoatb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2SeaScorpion_vscoatc" File="AUDIO:RA2SeaScorpion\vscoatc.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2SeaScorpion_vscoatd" File="AUDIO:RA2SeaScorpion\vscoatd.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2SeaScorpion_vscoate" File="AUDIO:RA2SeaScorpion\vscoate.wav" PCSampleRate="22050" PCCompression="XAS" />
+
+	<AudioEvent id="RA2SeaScorpion_VoiceSelect" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2SeaScorpion_vscosea</Sound>
+		<Sound>RA2SeaScorpion_vscoseb</Sound>
+		<Sound>RA2SeaScorpion_vscosec</Sound>
+		<Sound>RA2SeaScorpion_vscosed</Sound>
+		<Sound>RA2SeaScorpion_vscosee</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="RA2SeaScorpion_VoiceMove" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2SeaScorpion_vscomoa</Sound>
+		<Sound>RA2SeaScorpion_vscomob</Sound>
+		<Sound>RA2SeaScorpion_vscomoc</Sound>
+		<Sound>RA2SeaScorpion_vscomod</Sound>
+		<Sound>RA2SeaScorpion_vscomoe</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="RA2SeaScorpion_VoiceAttack" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2SeaScorpion_vscoata</Sound>
+		<Sound>RA2SeaScorpion_vscoatb</Sound>
+		<Sound>RA2SeaScorpion_vscoatc</Sound>
+		<Sound>RA2SeaScorpion_vscoatd</Sound>
+		<Sound>RA2SeaScorpion_vscoate</Sound>
+	</AudioEvent>
+
+</AssetDeclaration>

@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xi="http://www.w3.org/2001/XInclude">
+	<Tags></Tags>
+	<Includes>
+		<Include type="all" source="DATA:GlobalData/GlobalDefines.xml" /> 
+		<!-- r20q39: GI meshes (both include ART:AUGI.xml + the vanilla AUANTIINFANTRYINFANTRY_SKL) -->
+		<Include type="all" source="ART:AUSNP_SKN.w3x" />
+		<!-- Base Object -->
+		<Include type="instance" source="DATA:BaseObjects/BaseInfantry.xml" />
+	</Includes>
+	<!-- r50 (T-31): Allied Sniper (RA2 YR). Copy of the r20q40 AlliedGuardianGI layout (Peacekeeper skeleton/animations, gun rigid on SHOTGUN) with the Sniper model AUSNP_SKN.
+	     Allied Barracks 9th button (after Guardian GI), cost 600, build 4 s, speed 57, HP 150 + armour = AlliedGI (Peacekeeper armour).
+	     Weapon AlliedSniperRifle = the Spy-in-Multigunner-IFV rifle (AAAVT1_PistolWeapon: 30 SNIPER, x1000000% vs infantry, range 200, 0.25 s).
+	     F = Anti-Tank Grenade Mode toggle (stays mobile, same model): Javelin normal-mode missiles (AlliedAntiVehicleInfantryMissileLauncher + _Aircraft).
+	     In a Multigunner IFV / Multigunner Turret it uses the Spy weapon + look (IF_SecondaryObjectListener: Uprade_IFV_GoldenGun). -->
+	<GameObject
+		id="AlliedSniper"
+		inheritFrom="BaseInfantry"
+		SelectPortrait="Portrait_AlliedSniper"
+		ButtonImage="Button_AlliedSniper"
+		Side="Allies"
+	SubGroupPriority="361" 
+	EditorSorting="UNIT"	
+	BuildTime="4"
+	CommandSet="AlliedSniperCommandSet"
+	KindOf="SELECTABLE CAN_ATTACK CAN_CAST_REFLECTIONS INFANTRY SCORE"
+		ThreatLevel="10"
+		WeaponCategory="GUN"
+		VoicePriority="104"
+		EditorName="AlliedSniper"
+		Description="Desc:AlliedSniper"
+		TypeDescription="Type:AlliedAntiInfantryInfantry"
+		UnitTypeIcon="RiflemenIcon"
+		HealthBoxHeightOffset="33">
+
+		<DisplayName
+			xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">Name:AlliedSniper</DisplayName>
+		<ObjectResourceInfo>
+			<BuildCost Account="=$ACCOUNT_ORE" Amount="600"/>
+		</ObjectResourceInfo>
+		<ArmorSet
+			Armor="AlliedAntiInfantryInfantryArmor"
+			DamageFX="InfantryDamageFX" />
+		<LocomotorSet
+			Locomotor="TestReactiveLocomotorHUMAN"
+			Condition="NORMAL"
+			Speed="57" />
+		<SkirmishAIInformation
+			UnitBuilderStandardCombatUnit="true" />
+		<Draws>
+			<ScriptedModelDraw
+				id="ModuleTag_Draw"
+				OkToChangeModelColor="true"
+				InitialRecoilSpeed="0.1"
+				MaxRecoilDistance="0.1"
+				RecoilDamping="2.0"
+				RecoilSettleSpeed="3.0"
+				ExtraPublicBone="SHOTGUN">
+				<!-- r20q39: GI guns are rigid on the vanilla SHOTGUN bone (B_WEAPONA_FX sits at the tip of the long Peacekeeper shotgun,
+				     ~12.6 past the SMG muzzle). No WeaponMuzzleFlash / recoil bone: the GI meshes have no flash subobject. -->
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="AUSNP_SKN" />
+					<WeaponFireFXBone
+						WeaponSlotID="1"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="SHOTGUN" />
+					<WeaponLaunchBone
+						WeaponSlotID="1"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="SHOTGUN" />
+					<WeaponFireFXBone
+						WeaponSlotID="1"
+						WeaponSlotType="SECONDARY_WEAPON"
+						BoneName="SHOTGUN" />
+					<WeaponLaunchBone
+						WeaponSlotID="1"
+						WeaponSlotType="SECONDARY_WEAPON"
+						BoneName="SHOTGUN" />
+					<WeaponFireFXBone
+						WeaponSlotID="1"
+						WeaponSlotType="TERTIARY_WEAPON"
+						BoneName="SHOTGUN" />
+					<WeaponLaunchBone
+						WeaponSlotID="1"
+						WeaponSlotType="TERTIARY_WEAPON"
+						BoneName="SHOTGUN" />
+				</ModelConditionState>
+
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="INSIDE_GARRISON">
+					<Model
+						Name="" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING DEATH_1">
+					<Model
+						Name="NPSkeleton_SKN" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING DEATH_5">
+					<Model
+						Name="NPRadiation" />
+						<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="RadiationPuddle"
+						FollowBone="true" />
+          <ParticleSysBone
+            BoneName="None"
+            FXParticleSystemTemplate="RadiationSplash"
+            FollowBone="true" />
+          <ParticleSysBone
+            BoneName="None"
+            FXParticleSystemTemplate="RadiationLightSmall"
+            FollowBone="true" />          
+				</ModelConditionState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="INSIDE_GARRISON">
+				</AnimationState>
+				
+        <!-- Start RiotShield Mode -->
+
+                <!-- meta impact anims w/ riot shield -->
+
+                <!-- meta impact anims w/ shotgun -->
+                <AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STUNNED_FLAILING"
+					StateName="STATE_stunned_flailing">
+                    <Animation
+						AnimationName="AUAntiInfantryInfantry_FLYA"
+						AnimationMode="LOOP" />
+                </AnimationState>
+                <AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STUNNED_STANDING_UP">
+                    <Animation
+						AnimationName="AUAntiInfantryInfantry_GTPA"
+						AnimationMode="ONCE" />
+                </AnimationState>
+                <AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STUNNED">
+                    <Animation
+						AnimationName="AUAntiInfantryInfantry_LNDA"
+						AnimationMode="ONCE" />
+                </AnimationState>
+
+				
+				<!-- radiation death -->
+
+				<!-- radiation death -->
+
+				<!-- sword death -->
+						
+				<!-- burning death. -->
+				
+				<!-- prism/laser death -->
+
+				<!-- tesla death -->
+				
+				
+				<!-- default death -->
+
+				<!-- dying when running -->
+				
+												
+				<!-- parachuting anims shield-->
+				<AnimationState
+					ParseCondStateType="PARSE_TRANSITION"
+					StateName="TRANS_toParachutingShield" >
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_SMCNB"
+						AnimationMode="ONCE" />
+				</AnimationState>
+				<AnimationState
+					ParseCondStateType="PARSE_TRANSITION"
+					StateName="TRANS_fromParachutingShield" >
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_SMCND"
+						AnimationMode="ONCE" />
+				</AnimationState>
+				
+				<!-- parachuting anims -->
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="LAUNCHED"
+					StateName="STATE_ParachuteLaunch">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_MCNA"
+						AnimationMode="LOOP" />
+				</AnimationState>
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="PARACHUTING"
+					StateName="STATE_Parachuting">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_MCNC"
+						AnimationMode="LOOP" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_ParachuteLaunch" then
+						CurDrawableSetTransitionAnimState("TRANS_toParachuting")
+						end
+					</Script>
+				</AnimationState>
+				<AnimationState
+					ParseCondStateType="PARSE_TRANSITION"
+					StateName="TRANS_toParachuting" >
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_MCNB"
+						AnimationMode="ONCE" />
+				</AnimationState>
+				<AnimationState
+					ParseCondStateType="PARSE_TRANSITION"
+					StateName="TRANS_fromParachuting" >
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_MCND"
+						AnimationMode="ONCE" />
+				</AnimationState>
+				
+				
+
+
+				<!-- r20q39 GI Machine Gun Mode (USER_6, model AUGI_DEP_SKN): every non-death state holds the vanilla Peacekeeper crouch-aim AIDA
+				     loop the deployed mesh was aligned to (frame 95). Explicit FIRING/PREATTACK/RELOADING/SUPPRESSED + USER_6 states so the
+				     shotgun-mode states (1 bit) never win while deployed. Death / stun / EMP / parachute USER_6 states above = vanilla PK. -->
+				
+				
+				
+				<!-- End Riot Shield Mode -->
+				
+				<!-- Shotgun Mode -->		
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="FRONTCRUSHED">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_CDTA"
+						AnimationMode="ONCE" />
+				</AnimationState>
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="BACKCRUSHED">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_CDTB"
+						AnimationMode="ONCE" />
+				</AnimationState>
+				
+				<!-- radiation death -->
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING DEATH_5 OVER_WATER">
+					<Animation
+						AnimationName="NPRadiation_WDIEA"
+						AnimationMode="ONCE" />
+				</AnimationState>
+
+				<!-- radiation death -->
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING DEATH_5">
+					<Animation
+						AnimationName="NPRadiation_DIEA"
+						AnimationMode="ONCE" />
+				</AnimationState>
+				
+				<!-- sword death -->
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING DEATH_4">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_DTKA"
+						AnimationMode="ONCE" />
+						<Animation
+						AnimationName="AUAntiInfantryInfantry_DTKB"
+						AnimationMode="ONCE" />
+				</AnimationState>
+				
+				<!-- burning death. -->
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING DEATH_3">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_DTFA"
+						AnimationMode="ONCE" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_DTFB"
+						AnimationMode="ONCE" />
+					<ParticleSysBone
+						BoneName="HIPS"
+						FXParticleSystemTemplate="InfantryFireDeath"
+						FollowBone="true" />
+				</AnimationState>
+				
+				<!-- prism/laser death -->
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING DEATH_2">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_DTPA"
+						AnimationMode="ONCE" />
+						<Animation
+						AnimationName="AUAntiInfantryInfantry_DTPB"
+						AnimationMode="ONCE" />
+				</AnimationState>
+
+				<!-- tesla death -->
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING DEATH_1">
+					<Animation
+						AnimationName="NPSkeleton_DIEA"
+						AnimationMode="ONCE" />
+					<ParticleSysBone
+						BoneName="HIPS"
+						FXParticleSystemTemplate="Soviet_TeslaDeath_Spark"
+						FollowBone="true" />
+				</AnimationState>
+
+				<!-- dying when running -->
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING_WASMOVING">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_RNDA"
+						AnimationMode="ONCE" />
+						<Animation
+						AnimationName="AUAntiInfantryInfantry_RNDB"
+						AnimationMode="ONCE" />
+				</AnimationState>
+						
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT"
+					Flags="RESTART_ANIM_WHEN_COMPLETE"
+					AllowRepeatInRandomPick="true"
+					StateName="STATE_bored">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_BIDA"
+						AnimationMode="ONCE"
+						AnimationBlendTime="7"
+						AnimationPriority="100"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_BIDB"
+						AnimationMode="ONCE"
+						AnimationPriority="100"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_BIDC"
+						AnimationMode="ONCE"
+						AnimationPriority="100"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_BIFA"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="10"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_BIFB"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="10"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_BIFC"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="10"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_BIFD"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="10" 
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2"/>
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_BIDX"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="100" 
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2"/>
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_BIDZ"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="100" 
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2"/>
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_BIFZ"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="10" 
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2"/>
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_BIFW"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="10" 
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2"/>
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_BIFX"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="10" 
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2"/>
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_BIFY"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="10" 
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2"/>
+				
+						<Script>
+							Prev = CurDrawablePrevAnimationState()
+							if Prev == "STATE_Suppressed" then
+							CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
+							elseif Prev == "STATE_SelectedPose" then
+							CurDrawableSetTransitionAnimState("TRANS_SelectedToIdle")
+							elseif Prev == "STATE_stunned_flailing" then
+							CurDrawableSetTransitionAnimState("STATE_stunned_landing")
+							end
+							if Prev == "STATE_Parachuting" then
+							CurDrawableSetTransitionAnimState("TRANS_fromParachuting")
+							end
+						</Script>
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SUPPRESSED DYING"
+					StateName="STATE_Suppressed">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_SDIA"
+						AnimationMode="ONCE" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING SPLATTED">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_LNDA"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15" />
+				</AnimationState>
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_DTBA"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_DTBB"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15" />
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="AFFECTED_BY_EMP">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_CWRY"
+						AnimationMode="LOOP" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_CWRZ"
+						AnimationMode="LOOP" />
+					<ParticleSysBone
+							BoneName="NONE"
+							FXParticleSystemTemplate="Allied_DogStun01"
+							FollowBone="true" />
+					<ParticleSysBone
+							BoneName="NONE"
+							FXParticleSystemTemplate="Allied_DogStunGlows01"
+							FollowBone="true" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SUPPRESSED MOVING"
+					StateName="STATE_Suppressed"
+					Flags="RANDOMSTART">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_SMVA"
+						AnimationMode="LOOP" />
+				</AnimationState>
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SUPPRESSED USING_WEAPON_A"
+					StateName="STATE_Suppressed">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_SATA"
+						AnimationMode="LOOP" />
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SUPPRESSED"
+					Flags="RESTART_ANIM_WHEN_COMPLETE"
+					StateName="STATE_Suppressed">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_SIDA"
+						AnimationMode="ONCE" />
+				
+
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev ~= "STATE_Suppressed" and Prev ~= "TRANS_toSuppressed" then
+							CurDrawableSetTransitionAnimState("TRANS_toSuppressed")
+						end
+					</Script>
+				</AnimationState>
+				<AnimationState
+					ParseCondStateType="PARSE_TRANSITION"
+					StateName="TRANS_toSuppressed">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_SDVA"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+				</AnimationState>
+				<AnimationState
+					ParseCondStateType="PARSE_TRANSITION"
+					StateName="TRANS_fromSuppressed"
+					Flags="START_FRAME_LAST">
+					<!-- should this be AUAntiInfantryInfantry_GTA?-->
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_GTPA"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_GTPB"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="MOVING OVER_WATER"
+					StateName="STATE_OverWater">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_SWMB"
+						AnimationMode="LOOP" />
+          <ParticleSysBone
+            BoneName="None"
+            FXParticleSystemTemplate="InfantryWaterWake"
+            FollowBone="false" />          
+						<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev ~= "STATE_OverWater" and Prev ~= "TRANS_ToWater"  then
+						CurDrawableSetTransitionAnimState("TRANS_ToWater")
+						end
+					</Script>
+				</AnimationState>
+				
+				
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="ENGAGED OVER_WATER">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_WADA"
+						AnimationMode="LOOP" />
+          <ParticleSysBone
+            BoneName="None"
+            FXParticleSystemTemplate="SmallShipWakeIdle"
+            FollowBone="false" />          
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="OVER_WATER"
+					Flags="RESTART_ANIM_WHEN_COMPLETE"
+					StateName="STATE_OverWater">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_WADA"
+						AnimationMode="LOOP" />
+          <ParticleSysBone
+            BoneName="None"
+            FXParticleSystemTemplate="SmallShipWakeIdle"
+            FollowBone="false" />          
+					<!--Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_WaterBored" then
+						CurDrawableSetTransitionAnimState("TRANS_WaterBoredToSelected")
+						end
+					</Script-->
+				</AnimationState>
+				
+			  <AnimationState
+					  ParseCondStateType="PARSE_NORMAL"
+					  ConditionsYes="MOVING FIRING_A"
+					  Flags="RANDOMSTART">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_ATRA"
+						AnimationMode="LOOP"
+						Distance="75" />
+				</AnimationState>
+			
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="MOVING"
+					Flags="RANDOMSTART">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_RUNA"
+						AnimationMode="LOOP"
+						AnimationBlendTime="10"
+						Distance="40" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_RUNB"
+						AnimationMode="LOOP"
+						AnimationBlendTime="10"
+						Distance="40" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_RUNC"
+						AnimationMode="LOOP"
+						AnimationBlendTime="10"
+						Distance="40" />
+						<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_OverWater" or Prev == "TRANS_ToWater" then
+						CurDrawableSetTransitionAnimState("TRANS_FromWater")
+						end
+					</Script>
+				</AnimationState>
+				<!-- r20q39: Peacekeeper RELOADING_A / PREATTACK_A (shotgun pump RLDA) removed: the GI SMG reloads its 3-round clip every 0.5s -->
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="FIRING_A"
+					Flags="RESTART_ANIM_WHEN_COMPLETE">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_ATKA"
+						AnimationMode="ONCE"
+						AnimationBlendTime="5" />
+<!--
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_ATKB"
+						AnimationMode="ONCE" 
+						AnimationBlendTime="5"/>
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_ATKC"
+						AnimationMode="ONCE"
+						AnimationBlendTime="5" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_ATKD"
+						AnimationMode="ONCE"
+						AnimationBlendTime="5" />
+-->
+				</AnimationState>
+				<AnimationState
+        			ParseCondStateType="PARSE_NORMAL"
+        			ConditionsYes="ATTACKING"
+        			StateName="STATE_SelectedPose">
+					<Animation
+          				AnimationName="AUAntiInfantryInfantry_ATKA"
+						AnimationMode="MANUAL" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="EMOTION_CELEBRATING"
+					Flags="RESTART_ANIM_WHEN_COMPLETE" >
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_CHRA"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_CHRB"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_CHRC"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SELECTED"
+					StateName="STATE_SelectedPose"
+					Flags="RESTART_ANIM_WHEN_COMPLETE" >
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="100"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_AIFA"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="10"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_AIFB"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15" 
+						AnimationPriority="10"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_AIFC"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="10"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_AIFD"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="10"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_AIDX"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="100"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_AIDZ"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="100"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_AIFW"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="10"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_AIFX"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="10"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_AIFY"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="10"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_AIFZ"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationPriority="10"
+						AnimationSpeedFactorMin="0.8"
+						AnimationSpeedFactorMax="1.2" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_bored" then
+						CurDrawableSetTransitionAnimState("TRANS_IdleToSelected")
+						elseif Prev == "STATE_ShieldSelectedPose" then
+						CurDrawableSetTransitionAnimState("TRANS_ShieldSelectedToSelected")
+						end
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_Parachuting" then
+						CurDrawableSetTransitionAnimState("TRANS_fromParachuting")
+						end
+					</Script>
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_TRANSITION"
+					StateName="TRANS_IdleToSelected">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_BATA"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="0.9"
+						AnimationSpeedFactorMax="1.1" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_BATB"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="0.9"
+						AnimationSpeedFactorMax="1.1" />
+				</AnimationState>
+				<AnimationState
+					ParseCondStateType="PARSE_TRANSITION"
+					StateName="TRANS_SelectedToIdle">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_ABTA"
+						AnimationMode="ONCE"
+						AnimationPriority="80"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="0.9"
+						AnimationSpeedFactorMax="1.1" />
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_ABTB"
+						AnimationMode="ONCE"
+						AnimationPriority="80"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="0.9"
+						AnimationSpeedFactorMax="1.1" />
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_TRANSITION"
+					StateName="TRANS_ToWater">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_SWMA"
+						AnimationMode="ONCE" />
+					<Script>
+						CurDrawablePlaySound("SOV_Commando_WaterSplash")
+					</Script>
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_TRANSITION"
+					StateName="TRANS_FromWater">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_SWMC"
+						AnimationMode="ONCE" />
+				</AnimationState>
+				
+				<!-- swapping to shield -->
+				<AnimationState
+					ParseCondStateType="PARSE_TRANSITION"
+					StateName="TRANS_SelectedToShieldSelected">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_SWPB"
+						AnimationMode="ONCE"
+						AnimationBlendTime="0" />
+				</AnimationState>
+				<!-- swapping to gun -->
+				<AnimationState
+					ParseCondStateType="PARSE_TRANSITION"
+					StateName="TRANS_ShieldSelectedToSelected">
+					<Animation
+						AnimationName="AUAntiInfantryInfantry_SWPA"
+						AnimationMode="ONCE"
+						AnimationBlendTime="0" />
+				</AnimationState>
+
+			</ScriptedModelDraw>
+
+			<!-- include parachute draw module. -->
+			<xi:include
+				href="DATA:Includes/ParachuteDrawAllied.xml"
+				xpointer="xmlns(n=uri:ea.com:eala:asset) xpointer(/n:ParachuteDraws/child::*)" />
+			
+		</Draws>
+		<Behaviors>
+			<!-- r20q39: same slot pattern as the vanilla Javelin radar lock (PRIMARY forbidden / SECONDARY required GENERIC_TOGGLE_STATE).
+			     Normal = AlliedGISubMachineGun (Combat Engineer pistol stats, 3-round burst); Machine Gun Mode = the Soviet Sentry Gun weapon (range 300). -->
+			<WeaponSetUpdate
+				id="ModuleTag_WeaponSetUpdate">
+				<WeaponSlotHardpoint
+					ID="1">
+					<Weapon
+						Ordering="PRIMARY_WEAPON"
+						Template="AlliedSniperRifle"
+						ForbiddenObjectStatus="GENERIC_TOGGLE_STATE"/>
+					<Weapon
+						Ordering="SECONDARY_WEAPON"
+						Template="AlliedAntiVehicleInfantryMissileLauncher"
+						ObjectStatus="GENERIC_TOGGLE_STATE"/>
+					<Weapon
+						Ordering="TERTIARY_WEAPON"
+						Template="AlliedAntiVehicleInfantryMissileLauncher_Aircraft"
+						ObjectStatus="GENERIC_TOGGLE_STATE"/>
+				</WeaponSlotHardpoint>
+			</WeaponSetUpdate>
+			<Physics
+				id="ModuleTag_Physics" />
+
+			<SlowDeath
+				id="ModuleTag_Death"
+				SinkDelay="7s"
+				SinkRate="2.4"
+				DestructionDelay="8.5s">
+				<DieMuxData
+					DeathTypes="ALL"
+					DeathTypesForbidden="ELECTROCUTED LASERED BURNED STABBED IRRADIATED"/>
+                <Sound Type="INITIAL" List="RA2Sniper_VoiceDie" />
+            </SlowDeath>
+     
+            <SlowDeath
+				id="ModuleTag_TeslaDeath"
+				DeathFlags="DEATH_1"
+				SinkDelay="7s"
+				SinkRate="2.4"
+				DestructionDelay="8.5s">
+                <DieMuxData
+					DeathTypes="ELECTROCUTED"
+					DeathTypesForbidden="LASERED BURNED STABBED IRRADIATED"/>
+				<Sound Type="INITIAL" List="RA2Sniper_VoiceDie" />
+			</SlowDeath>
+			
+			<SlowDeath
+				id="ModuleTag_LaserDeath"
+				DeathFlags="DEATH_2"
+				SinkDelay="7s"
+				SinkRate="2.4"
+				DestructionDelay="8.5s">
+				<DieMuxData
+					DeathTypes="LASERED"
+					DeathTypesForbidden="ELECTROCUTED BURNED STABBED IRRADIATED"/>
+				<Sound Type="INITIAL" List="RA2Sniper_VoiceDie" />
+			</SlowDeath>
+			
+			<SlowDeath
+				id="ModuleTag_FireDeath"
+				DeathFlags="DEATH_3"
+				SinkDelay="7s"
+				SinkRate="2.4"
+				DestructionDelay="8.5s">
+				<DieMuxData
+					DeathTypes="BURNED"
+					DeathTypesForbidden="ELECTROCUTED LASERED STABBED IRRADIATED"/>
+                <Sound Type="INITIAL" List="RA2Sniper_VoiceDie" />
+            </SlowDeath>
+            
+            <SlowDeath
+				id="ModuleTag_SwordDeath"
+				DeathFlags="DEATH_4"
+				SinkDelay="7s"
+				SinkRate="2.4"
+				DestructionDelay="8.5s">
+                <DieMuxData
+					DeathTypes="STABBED"
+					DeathTypesForbidden="ELECTROCUTED LASERED BURNED IRRADIATED"/>
+				<Sound Type="INITIAL" List="RA2Sniper_VoiceDie" />
+			</SlowDeath>
+
+			<SlowDeath
+				id="ModuleTag_RadiationDeath"
+				DeathFlags="DEATH_5"
+				SinkDelay="7s"
+				SinkRate="2.4"
+				DestructionDelay="8.5s">
+				<DieMuxData
+					DeathTypes="IRRADIATED"
+					DeathTypesForbidden="ELECTROCUTED LASERED BURNED STABBED"/>
+				<Sound Type="INITIAL" List="RA2Sniper_VoiceDie" />
+			</SlowDeath>
+
+			<HitReactionBehavior
+				id="ModuleTag_HitReaction"
+				HeavyDamageHitReactionLifeTimer="2s"
+				RotateToSourceWhenDamaged="true">
+				<ObjectStatusValidation
+					RequiredStatus="GENERIC_TOGGLE_STATE"/>
+			</HitReactionBehavior>
+		
+<!--				
+			<LargeGroupAudioUpdate
+				id="LGAU">
+				<Key>GDI_RifleSoldier</Key>
+			</LargeGroupAudioUpdate>
+-->
+			<!-- r50 (T-31): F = Anti-Tank Grenade Mode toggle. Same model, still mobile; GENERIC_TOGGLE_STATE switches the rifle off and the Javelin missiles on. -->
+			<SpecialPower
+					id="ModuleTag_SniperATGrenadeTrigger"
+					SpecialPowerTemplate="SpecialPower_ToggleSniperATGrenade"
+					UpdateModuleStartsAttack="true" />
+			<ToggleStatusSpecialAbilityUpdate
+				id="ModuleTag_SniperATGrenadeTriggerUpdate"
+				Options="RECONSTITUTE_STORED_COMMAND"
+				SpecialPowerTemplate="SpecialPower_ToggleSniperATGrenade"
+				PackTime="0s">
+				<ToggleState>
+					<SkirmishAiInfo
+						ToggleHint="TOGGLE_DEFAULT"/>
+				</ToggleState>
+				<ToggleState
+					ObjectStatus="GENERIC_TOGGLE_STATE">
+					<SkirmishAiInfo
+						ToggleHint="TOGGLE_DEFENSE_SELF_ONLY"
+						DontUseIfInRange="true"/>
+				</ToggleState>
+			</ToggleStatusSpecialAbilityUpdate>
+			
+			<!-- Allied Parachute Behaviors -->
+			<ModelConditionUpgrade
+				id="ModuleTag_JapanFaction"
+				AddConditionFlags="USER_8">
+				<TriggeredBy>Upgrade_JapanFaction</TriggeredBy>
+			</ModelConditionUpgrade>
+			<ModelConditionUpgrade
+				id="ModuleTag_SovietFaction"
+				AddConditionFlags="USER_9">
+				<TriggeredBy>Upgrade_SovietFaction</TriggeredBy>
+		</ModelConditionUpgrade>
+
+		<ObjectCreationUpgrade
+			id="ModuleTag_Clone"
+			ThingToSpawn="AlliedSniper">
+			<TriggeredBy>Upgrade_CloneMe</TriggeredBy>
+		</ObjectCreationUpgrade>	
+	</Behaviors>
+	<AI>
+			<AIUpdate
+				id="ModuleTag_AI"
+				AutoAcquireEnemiesWhenIdle="YES"
+				StateMachine="UnitAIStateMachine">
+				<UnitAITargetChooserData
+					RotateToTargetWhenAiming="true"/>
+			</AIUpdate>
+		</AI>
+		<Body>
+			<ActiveBody
+				id="ModuleTag_Body"
+				MaxHealth="150.0" />
+		</Body>
+		<ClientBehaviors>
+			<ModelConditionAudioLoopClientBehavior id="ModuleTag_YurikoVoiceDieFall">
+				<ModelConditionSound Sound="RA2Sniper_VoiceDie" RequiredFlags="IMPENDING_DOOM" />
+			</ModelConditionAudioLoopClientBehavior>
+			<ModelConditionAudioLoopClientBehavior id="ModuleTag_YurikoVoiceUp">
+				<ModelConditionSound Sound="RA2Sniper_VoiceFear" RequiredFlags="STUNNED_FLAILING" />
+			</ModelConditionAudioLoopClientBehavior>
+			<AnimationSoundClientBehavior
+				id="ModuleTag_ASCB">
+				<Sound Sound="SOV_Bear_ParachuteOpen" Animation="AUAntiInfantryInfantry_SMCNB" Frame="3" />
+				<Sound Sound="SOV_Bear_ParachuteOpen" Animation="AUAntiInfantryInfantry_MCNB" Frame="3" />
+
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_CDTA" Frame="2" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_CDTB" Frame="1" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTBA" Frame="2" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTBB" Frame="0" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTFA" Frame="11" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTFB" Frame="27" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTKA" Frame="4" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTKB" Frame="3" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTPA" Frame="2" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTPB" Frame="1" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_LNDA" Frame="6" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_MCND" Frame="5" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_RNDA" Frame="3" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_RNDB" Frame="0" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SCDTA" Frame="0" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SCDTB" Frame="3" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SDTBA" Frame="6" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SDTFA" Frame="5" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SDTKA" Frame="8" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SDTPA" Frame="7" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SLNDA" Frame="9" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SMCND" Frame="5" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SRNDA" Frame="4" />
+			</AnimationSoundClientBehavior>
+		</ClientBehaviors>
+		<Geometry
+			IsSmall="true">
+			<Shape
+				Type="CYLINDER"
+				MajorRadius="7.0"
+				Height="13.0"
+				ContactPointGeneration="SQUAD_MEMBER"/>
+		</Geometry>
+		<!-- r20q39: RA2 Yuri's Revenge GI voices (RA2GIVoice.xml; rulesmd [E1] VoiceSelect=GISelect, VoiceMove=GIMove,
+		     VoiceAttack=GIAttackCommand, VoiceFeedback=GIFear, DieSound=GIDie). RA2 has no created/garrison/battle lines. -->
+		<AudioArrayVoice>
+			<AudioEntry Sound="RA2Sniper_VoiceSelect" AudioType="voiceSelect" />
+			<AudioEntry Sound="RA2Sniper_VoiceMove" AudioType="voiceMove" />
+			<AudioEntry Sound="RA2Sniper_VoiceAttack" AudioType="voiceAttack" />
+			<AudioEntry Sound="RA2Sniper_VoiceAttack" AudioType="voiceAttackAfterMoving" />
+			<AudioEntry Sound="RA2Sniper_VoiceAttack" AudioType="voiceAttackStructure" />
+			<AudioEntry Sound="RA2Sniper_VoiceAttack" AudioType="voiceAttackGarrisonedStructure" />
+			<AudioEntry Sound="RA2Sniper_VoiceAttack" AudioType="voiceAttackMachine" />
+			<AudioEntry Sound="RA2Sniper_VoiceFear" AudioType="voiceFear" />
+			<AudioEntry Sound="RA2Sniper_VoiceFear" AudioType="voiceSelectUnderFire" />
+		</AudioArrayVoice>
+<!--
+		<AudioArraySound>
+			<AudioEntry Sound="AudioEvent:TEMP_PredatorMoveStart" AudioType="soundMoveStart" />
+			<AudioEntry Sound="AudioEvent:PredatorAmbientLoop" AudioType="soundAmbient" />
+		</AudioArraySound>
+-->
+		<ShadowInfo
+			Type="DECAL"
+			SizeX="14"
+			SizeY="14"
+			Texture="ShadowI" />
+		<VisionInfo
+			VisionRange="200"
+			ShroudClearingRange="=$STANDARD_SHROUD_CLEAR"/>
+	</GameObject>
+</AssetDeclaration>

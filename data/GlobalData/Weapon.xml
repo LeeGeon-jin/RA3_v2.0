@@ -9781,5 +9781,76 @@ Flags="NOT_ATTRACTED_BY_MAGNETS"
 				ShockWaveZMult="1.50" />
 		</Nuggets>
 	</WeaponTemplate>
+
+	<!-- r50 (T-31): Allied Sniper rifle = the Spy-in-Multigunner-IFV weapon (AAAVT1_PistolWeapon: AAGA_PistolWeapon 30 SNIPER, x1000000% vs infantry, range 200, 0.25 s fire / reload) -->
+	<WeaponTemplate
+		id="AlliedSniperRifle"
+		inheritFrom="AAAVT1_PistolWeapon">
+	</WeaponTemplate>
+
+	<!-- r50 (T-33): Rhino Tank cannon = Hammer Tank cannon (SovietAntiVehicleVehicleTech1CannonWeapon: range 150, fire 0.2 s, reload 0.4-0.667 s, fires while moving)
+	     firing a warhead with the Guardian Tank shell damage (AlliedAntiVehicleVehicleTech1Warhead: 60 CANNON + suppression) -->
+	<WeaponTemplate
+		id="SovietRhinoTankCannon"
+		inheritFrom="SovietAntiVehicleVehicleTech1CannonWeapon">
+		<Nuggets>
+			<ProjectileNugget
+				WarheadTemplate="SovietRhinoTankCannonWarhead"
+				ProjectileTemplate="SovietAntiVehicleVehicleTech1TankProjectile">
+				<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="SovietAntiVehicleVehicleTech1TankProjectile"/>
+			</ProjectileNugget>
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+	<WeaponTemplate
+		id="SovietRhinoTankCannonWarhead"
+		inheritFrom="SovietAntiVehicleVehicleTech1CannonWarhead">
+		<Nuggets>
+			<DamageNugget
+				Damage="60.0"
+				DamageType="CANNON"
+				DamageFXType="SOVIET_CANNON"
+				DeathType="EXPLODED" />
+			<SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="3s" />
+		</Nuggets>
+	</WeaponTemplate>
+
+	<!-- r50 (T-35): Sea Scorpion flak cannon = Bullfrog flak cannon (SovietAntiAirShipFlakCannon: air + ground, range 300, 0.2 s, fires while moving, 15 FLAK)
+	     with the Flak Track damage vs infantry (150 FLAK = 15 effective); everything else keeps the Bullfrog 15 FLAK. -->
+	<WeaponTemplate
+		id="SovietSeaScorpionFlakCannon"
+		inheritFrom="SovietAntiAirShipFlakCannon">
+		<Nuggets>
+			<DamageNugget
+				Damage="150.0"
+				Radius="15.0"
+				DamageTaperOff="0"
+				DamageType="FLAK"
+				DamageFXType="SOVIET_FLAK"
+				DeathType="NORMAL">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="INFANTRY" />
+			</DamageNugget>
+			<DamageNugget
+				Damage="15.0"
+				Radius="15.0"
+				DamageTaperOff="0"
+				DamageType="FLAK"
+				DamageFXType="SOVIET_FLAK"
+				DeathType="NORMAL">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="AIRCRAFT VEHICLE HUGE_VEHICLE STRUCTURE SHIP"
+					Exclude="INFANTRY" />
+			</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+
 </AssetDeclaration>
 

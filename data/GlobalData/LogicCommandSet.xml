@@ -172,6 +172,8 @@
 		<Cmd>Command_ConstructSovietDemolitionTruck</Cmd>
 		<!-- r20q40 (T-34) -->
 		<Cmd>Command_ConstructSovietFlakTrack</Cmd>
+		<!-- r50 (T-33) -->
+		<Cmd>Command_ConstructSovietRhinoTank</Cmd>
 	</LogicCommandSet>
 
 	<LogicCommandSet
@@ -415,6 +417,8 @@
 		<Cmd>Command_ConstructAlliedGI</Cmd>
 		<!-- r20q40 (T-30): Guardian GI = 8th button -->
 		<Cmd>Command_ConstructAlliedGuardianGI</Cmd>
+		<!-- r50 (T-31): Sniper = 9th button -->
+		<Cmd>Command_ConstructAlliedSniper</Cmd>
 	</LogicCommandSet>
 
 	<!-- r20q39: Allied GI = Peacekeeper layout (toggle + Attack Move + Move-To-Position-And-Collect) -->
@@ -474,5 +478,35 @@
 		<Cmd>Command_RikoSeduction</Cmd>
 		<Cmd>Command_AttackMove</Cmd>
 		<Cmd>Command_MoveToPositionAndCollect</Cmd>
+	</LogicCommandSet>
+	<!-- r50 (T-35): vanilla SovietNavalYardCommandSet (SageXml GlobalData/LogicCommandSet.xml) + the Sea Scorpion appended -->
+	<LogicCommandSet
+		id="SovietNavalYardCommandSet">
+		<Cmd>Command_ConstructSovietMiner_Naval</Cmd>
+		<Cmd>Command_ConstructSovietSurveyor_Naval</Cmd>
+		<Cmd>Command_ConstructSovietAntiNavyShipTech1</Cmd>
+		<Cmd>Command_ConstructSovietAntiAirShip</Cmd>
+		<Cmd>Command_ConstructSovietAntiNavyShipTech2</Cmd>
+		<Cmd>Command_ConstructSovietAntiStructureShip</Cmd>
+		<Cmd>Command_ConstructSovietMCV_Naval</Cmd>
+		<Cmd>Command_RepairVehicle</Cmd>
+		<Cmd>Command_ConstructSovietSeaScorpion</Cmd>
+	</LogicCommandSet>
+	<!-- r50 (T-31): Sniper = Anti-Tank Grenade Mode toggle + Attack Move + Move-To-Position-And-Collect (GI layout) -->
+	<LogicCommandSet
+		id="AlliedSniperCommandSet">
+		<Cmd>Command_ToggleSniperATGrenade</Cmd>
+		<Cmd>Command_AttackMove</Cmd>
+		<Cmd>Command_MoveToPositionAndCollect</Cmd>
+	</LogicCommandSet>
+	<!-- r50 (T-33 / T-35) -->
+	<LogicCommandSet
+		id="SovietRhinoTankCommandSet">
+		<Cmd>Command_AttackMove</Cmd>
+		<Cmd>Command_MoveToPositionAndCollect</Cmd>
+	</LogicCommandSet>
+	<LogicCommandSet
+		id="SovietSeaScorpionCommandSet">
+		<Cmd>Command_AttackMove</Cmd>
 	</LogicCommandSet>
 </AssetDeclaration>

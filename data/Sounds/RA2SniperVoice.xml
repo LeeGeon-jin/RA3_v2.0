@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- r50 (T-31 Allied Sniper; rulesmd [SNIPE] SniperSelect/Move/AttackCommand/Fear/Die): RA2 Yuri's Revenge voices (same method as RA2FlakTrackVoice.xml). WAV files are decoded from the user's own RA2 install and live only on
+	     the build PC under RA3ModSDK\Audio\RA2Sniper\ (not in the repository). -->
+	<Tags />
+	<Includes>
+		<Include type="instance" source="DATA:Sounds/BaseSoundEffect.xml" />
+	</Includes>
+
+	<AudioFile id="RA2Sniper_isnisea" File="AUDIO:RA2Sniper\isnisea.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Sniper_isniseb" File="AUDIO:RA2Sniper\isniseb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Sniper_isnisec" File="AUDIO:RA2Sniper\isnisec.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Sniper_isnised" File="AUDIO:RA2Sniper\isnised.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Sniper_isnimoa" File="AUDIO:RA2Sniper\isnimoa.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Sniper_isnimob" File="AUDIO:RA2Sniper\isnimob.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Sniper_isnimoc" File="AUDIO:RA2Sniper\isnimoc.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Sniper_isnimod" File="AUDIO:RA2Sniper\isnimod.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Sniper_isnimoe" File="AUDIO:RA2Sniper\isnimoe.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Sniper_isniata" File="AUDIO:RA2Sniper\isniata.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Sniper_isniatb" File="AUDIO:RA2Sniper\isniatb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Sniper_isniatc" File="AUDIO:RA2Sniper\isniatc.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Sniper_isnifea" File="AUDIO:RA2Sniper\isnifea.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Sniper_isnifeb" File="AUDIO:RA2Sniper\isnifeb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Sniper_isnifec" File="AUDIO:RA2Sniper\isnifec.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Sniper_isnidia" File="AUDIO:RA2Sniper\isnidia.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Sniper_isnidib" File="AUDIO:RA2Sniper\isnidib.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Sniper_isnidic" File="AUDIO:RA2Sniper\isnidic.wav" PCSampleRate="22050" PCCompression="XAS" />
+
+	<AudioEvent id="RA2Sniper_VoiceSelect" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2Sniper_isnisea</Sound>
+		<Sound>RA2Sniper_isniseb</Sound>
+		<Sound>RA2Sniper_isnisec</Sound>
+		<Sound>RA2Sniper_isnised</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="RA2Sniper_VoiceMove" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2Sniper_isnimoa</Sound>
+		<Sound>RA2Sniper_isnimob</Sound>
+		<Sound>RA2Sniper_isnimoc</Sound>
+		<Sound>RA2Sniper_isnimod</Sound>
+		<Sound>RA2Sniper_isnimoe</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="RA2Sniper_VoiceAttack" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2Sniper_isniata</Sound>
+		<Sound>RA2Sniper_isniatb</Sound>
+		<Sound>RA2Sniper_isniatc</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="RA2Sniper_VoiceFear" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2Sniper_isnifea</Sound>
+		<Sound>RA2Sniper_isnifeb</Sound>
+		<Sound>RA2Sniper_isnifec</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="RA2Sniper_VoiceDie" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2Sniper_isnidia</Sound>
+		<Sound>RA2Sniper_isnidib</Sound>
+		<Sound>RA2Sniper_isnidic</Sound>
+	</AudioEvent>
+
+</AssetDeclaration>

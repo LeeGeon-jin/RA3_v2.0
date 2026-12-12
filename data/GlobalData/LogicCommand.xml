@@ -503,4 +503,28 @@
 		Type="SPECIAL_POWER">
 		<SpecialPower>SpecialPower_RikoSeduction</SpecialPower>
 	</LogicCommand>
+	<!-- r50 (T-31/33/35) -->
+	<LogicCommand
+		Type="UNIT_BUILD"
+		id="Command_ConstructAlliedSniper">
+		<Object>AlliedSniper</Object>
+	</LogicCommand>
+	<LogicCommand
+		Type="UNIT_BUILD"
+		id="Command_ConstructSovietRhinoTank">
+		<Object>SovietRhinoTank</Object>
+	</LogicCommand>
+	<LogicCommand
+		Type="UNIT_BUILD"
+		id="Command_ConstructSovietSeaScorpion">
+		<Object>SovietSeaScorpion</Object>
+	</LogicCommand>
+	<LogicCommand
+		Type="SPECIAL_POWER"
+		id="Command_ToggleSniperATGrenade">
+		<SpecialPower>SpecialPower_ToggleSniperATGrenade</SpecialPower>
+		<AISpecialPowerInfo
+			Heuristic="TOGGLE"
+			Manager="MICRO_MANAGER"/>
+	</LogicCommand>
 </AssetDeclaration>

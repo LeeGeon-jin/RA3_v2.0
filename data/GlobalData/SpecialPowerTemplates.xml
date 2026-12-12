@@ -1804,4 +1804,10 @@
 			
 		</ObjectFilter>
 	</SpecialPowerTemplate>
+	<!-- r50 (T-31): Sniper Anti-Tank Grenade Mode toggle (same layout as SpecialPower_ToggleGGIRocketMode) -->
+	<SpecialPowerTemplate
+		id="SpecialPower_ToggleSniperATGrenade"
+		TargetType="NONE"
+		Flags="CAN_NOT_BE_SCRAMBLED"
+		WaypointModeTerminal="false" />
 </AssetDeclaration>

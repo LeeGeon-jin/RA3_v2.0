@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- r50 (T-33 Rhino Tank; rulesmd [HTNK] uses GenSovVehicleSelect/Move/AttackCommand (YR has no Rhino-only lines)): RA2 Yuri's Revenge voices (same method as RA2FlakTrackVoice.xml). WAV files are decoded from the user's own RA2 install and live only on
+	     the build PC under RA3ModSDK\Audio\RA2Rhino\ (not in the repository). -->
+	<Tags />
+	<Includes>
+		<Include type="instance" source="DATA:Sounds/BaseSoundEffect.xml" />
+	</Includes>
+
+	<AudioFile id="RA2Rhino_vgrssea" File="AUDIO:RA2Rhino\vgrssea.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Rhino_vgrsseb" File="AUDIO:RA2Rhino\vgrsseb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Rhino_vgrssec" File="AUDIO:RA2Rhino\vgrssec.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Rhino_vgrsmoa" File="AUDIO:RA2Rhino\vgrsmoa.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Rhino_vgrsmob" File="AUDIO:RA2Rhino\vgrsmob.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Rhino_vgrsmoc" File="AUDIO:RA2Rhino\vgrsmoc.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Rhino_vgrsata" File="AUDIO:RA2Rhino\vgrsata.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Rhino_vgrsatb" File="AUDIO:RA2Rhino\vgrsatb.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Rhino_vgrsatc" File="AUDIO:RA2Rhino\vgrsatc.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="RA2Rhino_vgrsatd" File="AUDIO:RA2Rhino\vgrsatd.wav" PCSampleRate="22050" PCCompression="XAS" />
+
+	<AudioEvent id="RA2Rhino_VoiceSelect" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2Rhino_vgrssea</Sound>
+		<Sound>RA2Rhino_vgrsseb</Sound>
+		<Sound>RA2Rhino_vgrssec</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="RA2Rhino_VoiceMove" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2Rhino_vgrsmoa</Sound>
+		<Sound>RA2Rhino_vgrsmob</Sound>
+		<Sound>RA2Rhino_vgrsmoc</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="RA2Rhino_VoiceAttack" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>RA2Rhino_vgrsata</Sound>
+		<Sound>RA2Rhino_vgrsatb</Sound>
+		<Sound>RA2Rhino_vgrsatc</Sound>
+		<Sound>RA2Rhino_vgrsatd</Sound>
+	</AudioEvent>
+
+</AssetDeclaration>

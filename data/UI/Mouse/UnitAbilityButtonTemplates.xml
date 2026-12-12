@@ -216,4 +216,29 @@
 			Title="Name:AbilityJapanRikoSeduction"
 			Description="Desc:AbilityJapanRikoSeduction" />
 	</ButtonSingleStateData>
+	<!-- r50 (T-31): Sniper Anti-Tank Grenade Mode (toggle; icon AUA_Sniper_ATGrenade = grenade render, no text) -->
+	<UnitAbilityButtonTemplate
+		id="ButtonToggleSniperATGrenade"
+		LogicCommand="Command_ToggleSniperATGrenade">
+		<Data>
+			<ToggleSpecialPower>
+				<StateData>ButtonStateToggleSniperATGrenade</StateData>
+				<StateData>ButtonStateToggleSniperATGrenadeOff</StateData>
+			</ToggleSpecialPower>
+		</Data>
+	</UnitAbilityButtonTemplate>
+	<ButtonSingleStateData
+		id="ButtonStateToggleSniperATGrenade">
+		<State
+			Image="AUA_Sniper_ATGrenade"
+			Title="Name:AbilityAlliedSniperATGrenade"
+			Description="Desc:AbilityAlliedSniperATGrenade" />
+	</ButtonSingleStateData>
+	<ButtonSingleStateData
+		id="ButtonStateToggleSniperATGrenadeOff">
+		<State
+			Image="AUA_Sniper_ATGrenade"
+			Title="Name:AbilityAlliedSniperATGrenade"
+			Description="Desc:AbilityAlliedSniperATGrenade" />
+	</ButtonSingleStateData>
 </AssetDeclaration>

@@ -91,6 +91,9 @@
 	<Include type="all" source="DATA:Soviet/Units/SovietDemolitionTruck.xml" />
 	<Include type="all" source="DATA:Soviet/Props/SovietDemolitionTruckBomb.xml" />
 	<Include type="all" source="DATA:Sounds/RA2TerroristVoice.xml" />
+	<!-- r50 (T-32): Terrorist build / portrait icons -->
+	<Include type="all" source="ART:su/Portrait_SovietTerrorist.xml" />
+	<Include type="all" source="ART:su/Button_SovietTerrorist.xml" />
 	<Include type="all" source="DATA:Soviet/Units/SovietTerrorist.xml" />
 	<Include type="all" source="DATA:Soviet/Props/SovietTerroristBomb.xml" />
 	<Include type="all" source="DATA:Sounds/RA2CrazyIvanVoice.xml" />
@@ -120,6 +123,23 @@
 	<Include type="all" source="ART:au/Button_AlliedAegisCruiser.xml" />
 	<Include type="all" source="ART:au/AUA_Aegis_SpeedBoost.xml" />
 	<Include type="all" source="DATA:Allied/Units/AlliedAegisCruiser.xml" />
+	<!-- r50 (T-31): Allied Sniper -->
+	<Include type="all" source="DATA:Sounds/RA2SniperVoice.xml" />
+	<Include type="all" source="ART:au/AUSNP.xml" />
+	<Include type="all" source="ART:au/Portrait_AlliedSniper.xml" />
+	<Include type="all" source="ART:au/Button_AlliedSniper.xml" />
+	<Include type="all" source="ART:au/AUA_Sniper_ATGrenade.xml" />
+	<Include type="all" source="DATA:Allied/Units/AlliedSniper.xml" />
+	<!-- r50 (T-33): Soviet Rhino Tank -->
+	<Include type="all" source="DATA:Sounds/RA2RhinoVoice.xml" />
+	<Include type="all" source="ART:su/Portrait_SovietRhinoTank.xml" />
+	<Include type="all" source="ART:su/Button_SovietRhinoTank.xml" />
+	<Include type="all" source="DATA:Soviet/Units/SovietRhinoTank.xml" />
+	<!-- r50 (T-35): Soviet Sea Scorpion -->
+	<Include type="all" source="DATA:Sounds/RA2SeaScorpionVoice.xml" />
+	<Include type="all" source="ART:su/Portrait_SovietSeaScorpion.xml" />
+	<Include type="all" source="ART:su/Button_SovietSeaScorpion.xml" />
+	<Include type="all" source="DATA:Soviet/Units/SovietSeaScorpion.xml" />
 	<!-- r20q40 (T-37): Riko -->
 	<Include type="all" source="ART:ju/JURIKO.xml" />
 	<Include type="all" source="ART:ju/Portrait_JapanRiko.xml" />

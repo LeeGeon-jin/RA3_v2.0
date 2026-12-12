@@ -381,3 +381,35 @@ END
 Desc:AbilityJapanRikoSeduction
 "Riko blows a kiss all around her, instantly converting nearby enemy infantry and vehicles to your side. Free. 30 second cooldown."
 END
+
+Name:AlliedSniper
+"Sniper"
+END
+
+Desc:AlliedSniper
+"Long-range Allied marksman. His rifle kills infantry with a single shot. Anti-Tank Grenade Mode (F) switches to anti-armour missiles. Strong vs: Infantry / Weak vs: Vehicles, Aircraft"
+END
+
+Name:AbilityAlliedSniperATGrenade
+"Anti-Tank Grenade Mode"
+END
+
+Desc:AbilityAlliedSniperATGrenade
+"Toggle. Switches the Sniper from his rifle to anti-tank missiles that hit vehicles, structures and aircraft. Toggle again to return to the rifle."
+END
+
+Name:SovietRhinoTank
+"Rhino Tank"
+END
+
+Desc:SovietRhinoTank
+"Soviet main battle tank built by the Crusher Crane. Heavy armour and a hard-hitting cannon that fires on the move. Strong vs: Vehicles, Structures / Weak vs: Aircraft, Infantry"
+END
+
+Name:SovietSeaScorpion
+"Sea Scorpion"
+END
+
+Desc:SovietSeaScorpion
+"Fast Soviet escort boat. Its flak cannon hits aircraft and surface targets and shreds infantry on the shore. Strong vs: Aircraft, Infantry / Weak vs: Ships, Submarines"
+END
