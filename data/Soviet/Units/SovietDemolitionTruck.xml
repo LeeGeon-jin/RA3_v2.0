@@ -1,27 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xi="http://www.w3.org/2001/XInclude">
-	<!-- r16: Soviet Demolition Truck. r20: model / textures / portrait / button = vanilla Soviet Ore Collector (SovietMiner, SUHarvester).
-	     It is NOT a harvester: inherits BaseVehicle (not BaseMiner), no HARVESTER KindOf, no OreMinerBehavior / dock AI, own command set (attack + sprint only). -->
+	<!-- Soviet Demolition Truck: custom HD model (SUDemoTruck_SKN), independent skeleton (SUDemoTruck_SKL) & animations,
+	     custom damaged texture (SUDemoTruck_D), no wreck on detonation (vaporizes cleanly), and custom icons.
+	     All gameplay parameters remain strictly unchanged from r20q11. -->
 	<Tags></Tags>
 	<Includes>
 		<Include type="all" source="DATA:GlobalData/GlobalDefines.xml" />
-		<!-- r20: model = vanilla Soviet Ore Collector (SUHarvester). Art is already in the vanilla streams -> reference only, nothing compiled into the mod. -->
-		<Include type="reference" source="ART:SUHarvester_SKN.w3x" />
-		<Include type="reference" source="ART:SUHarvester_D.xml" />
-		<Include type="reference" source="ART:SUHarvester_IDLA.w3x" />
-		<Include type="reference" source="ART:SUHarvester_MOVA.w3x" />
-		<Include type="reference" source="ART:SUHarvester_WIDL.w3x" />
-		<Include type="reference" source="ART:SUHarvester_WMOV.w3x" />
-		<Include type="reference" source="ART:SUHarvester_WTRA.w3x" />
+		<Include type="all" source="ART:su/SUDemoTruck.xml" />
+		<Include type="all" source="ART:su/SUDemoTruck_SKL.w3x" />
+		<Include type="all" source="ART:su/SUDemoTruck_SKN.w3x" />
+		<Include type="all" source="ART:su/SUDemoTruck_IDLA.w3x" />
+		<Include type="all" source="ART:su/SUDemoTruck_MOVA.w3x" />
+		<Include type="all" source="ART:su/SUDemoTruck_WIDL.w3x" />
+		<Include type="all" source="ART:su/SUDemoTruck_WMOV.w3x" />
 		<Include
 			type="instance"
 			source="DATA:BaseObjects/BaseVehicle.xml" />
 	</Includes>
 	<GameObject
 		id="SovietDemolitionTruck"
+		Scale="1.25"
 		inheritFrom="BaseVehicle"
-		SelectPortrait="Portrait_SovietHarvester_big"
-		ButtonImage="Button_SovietHarvester_small"
+		SelectPortrait="Portrait_SovietDemolitionTruck_big"
+		ButtonImage="Button_SovietDemolitionTruck"
 		Side="Soviet"
 		SubGroupPriority="20"
 		EditorSorting="UNIT"
@@ -48,7 +49,6 @@
 		<ArmorSet
 			Armor="JapanLightTransportVehicleArmor"
 			DamageFX="VehicleDamageFX" />
-		<!-- r20: same locomotors and speed as the mod Ore Collector (SovietMiner 75 on land and water); F sprint = x1.5 (AttributeModifier_JapanYariSprint SPEED 150%) -->
 		<LocomotorSet
 			Locomotor="TestReactiveLocomotorTANK"
 			Condition="NORMAL"
@@ -60,7 +60,6 @@
 		<SkirmishAIInformation
 			UnitBuilderStandardCombatUnit="true" />
 		<Draws>
-			<!-- r20: Ore Collector truck draw (vanilla SovietMiner ModuleTag_Draw), without the ore / armour sub-draws -->
 			<TruckDraw
 				id="ModuleTag_Draw"
 				OkToChangeModelColor="true"
@@ -80,7 +79,7 @@
 				<ModelConditionState
 					ParseCondStateType="PARSE_DEFAULT">
 					<Model
-						Name="SUHarvester_SKN" />
+						Name="SUDemoTruck_SKN" />
 					<WeaponFireFXBone
 						WeaponSlotID="1"
 						WeaponSlotType="PRIMARY_WEAPON"
@@ -94,10 +93,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DAMAGED">
 					<Model
-						Name="SUHarvester_SKN" />
+						Name="SUDemoTruck_SKN" />
 					<Texture
-						Original="SUHarvester"
-						New="SUHarvester_D" />
+						Original="SUDemoTruck"
+						New="SUDemoTruck_D" />
 					<ParticleSysBone
 						BoneName="Bone_Tire_R_03"
 						FXParticleSystemTemplate="VehicleDamageSmoke"
@@ -108,10 +107,10 @@
 					RetainSubObjects="true"
 					ConditionsYes="REALLYDAMAGED">
 					<Model
-						Name="SUHarvester_SKN" />
+						Name="SUDemoTruck_SKN" />
 					<Texture
-						Original="SUHarvester"
-						New="SUHarvester_D" />
+						Original="SUDemoTruck"
+						New="SUDemoTruck_D" />
 					<ParticleSysBone
 						BoneName="Bone_Tire_R_03"
 						FXParticleSystemTemplate="VehicleDamageSmoke"
@@ -125,32 +124,24 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="FORMATION_PREVIEW">
 					<Model
-						Name="SUHarvester_SKN" />
+						Name="SUDemoTruck_SKN" />
 				</ModelConditionState>
 				<AnimationState
 					ParseCondStateType="PARSE_DEFAULT"
 					StateName="STATE_OnLAND">
 					<Animation
-						AnimationName="SUHarvester_IDLA"
+						AnimationName="SUDemoTruck_IDLA"
 						AnimationMode="LOOP"
-						AnimationBlendTime="15" />
-					<Script>
-						Prev = CurDrawablePrevAnimationState()
-						if Prev == "STATE_OnWater" and Prev ~= "TRANS_toLand" then CurDrawableSetTransitionAnimState("TRANS_toLand")	end
-					</Script>
+						AnimationBlendTime="10" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="MOVING OVER_WATER"
 					StateName="STATE_OnWater">
 					<Animation
-						AnimationName="SUHarvester_WMOV"
+						AnimationName="SUDemoTruck_WMOV"
 						AnimationMode="LOOP"
-						AnimationBlendTime="15" />
-					<Script>
-						Prev = CurDrawablePrevAnimationState()
-						if Prev == "STATE_OnLAND" and Prev ~= "TRANS_" then CurDrawableSetTransitionAnimState("TRANS_toWater")	end
-					</Script>
+						AnimationBlendTime="10" />
 					<ParticleSysBone
 						BoneName="None"
 						FXParticleSystemTemplate="StingrayWaterWake"
@@ -161,40 +152,18 @@
 					ConditionsYes="MOVING"
 					StateName="STATE_OnLAND">
 					<Animation
-						AnimationName="SUHarvester_MOVA"
-						AnimationMode="LOOP" />
-					<Script>
-						Prev = CurDrawablePrevAnimationState()
-						if Prev == "STATE_OnWater" and Prev ~= "TRANS_toLand" then CurDrawableSetTransitionAnimState("TRANS_toLand")	end
-					</Script>
+						AnimationName="SUDemoTruck_MOVA"
+						AnimationMode="LOOP"
+						AnimationBlendTime="10" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="OVER_WATER"
 					StateName="STATE_OnWater">
 					<Animation
-						AnimationName="SUHarvester_WIDL"
+						AnimationName="SUDemoTruck_WIDL"
 						AnimationMode="LOOP"
-						AnimationBlendTime="15" />
-					<Script>
-						Prev = CurDrawablePrevAnimationState()
-						if Prev == "STATE_OnLAND" and Prev ~= "TRANS_toWater" then CurDrawableSetTransitionAnimState("TRANS_toWater")	end
-					</Script>
-				</AnimationState>
-				<AnimationState
-					ParseCondStateType="PARSE_TRANSITION"
-					StateName="TRANS_toWater">
-					<Animation
-						AnimationName="SUHarvester_WTRA"
-						AnimationMode="ONCE"/>
-				</AnimationState>
-				<AnimationState
-					ParseCondStateType="PARSE_TRANSITION"
-					Flags="START_FRAME_LAST"
-					StateName="TRANS_toLand">
-					<Animation
-						AnimationName="SUHarvester_WTRA"
-						AnimationMode="ONCE_BACKWARDS" />
+						AnimationBlendTime="10" />
 				</AnimationState>
 			</TruckDraw>
 		</Draws>
@@ -203,7 +172,6 @@
 				id="ModuleTag_WeaponSetUpdate">
 				<WeaponSlotHardpoint
 					ID="1">
-					<!-- r20q11: range 1; the attack sets the hasBomb=false marker on the truck and spawns the invisible 0 s medium time bomb in place -->
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
 						Template="SovietDemolitionTruckDetonateWeapon" />
@@ -211,7 +179,6 @@
 			</WeaponSetUpdate>
 			<Physics
 				id="ModuleTag_Physics" />
-			<!-- speed boost: x1.5 for 5s (AttributeModifier_JapanYariSprint), 10s cooldown -->
 			<MovementSpecialPower
 				id="ModuleTag_DemolitionTruckSprint"
 				SpecialPowerTemplate="SpecialPower_SovietDemolitionTruckSprint"
@@ -219,20 +186,12 @@
 				AttributeModifierAffectsSelf="true"
 				MovementType="NONE"
 				Duration="5s" />
-			<!-- r20q11 (hasBomb): no GENERIC_TOGGLE_STATE = still has the bomb -> spawn the invisible 0 s medium time bomb where the truck dies.
-			     After the attack the truck has GENERIC_TOGGLE_STATE (= hasBomb false) -> nothing extra (vanilla AlliedBomberAircraft CreateObjectDie ExemptStatus). -->
 			<CreateObjectDie
 				id="ModuleTag_DemolitionTruckDeathBomb"
 				CreationList="OCL_SovietDemolitionTruckBomb">
 				<DieMuxData
 					DeathTypes="ALL"
 					ExemptStatus="GENERIC_TOGGLE_STATE" />
-			</CreateObjectDie>
-			<CreateObjectDie
-				id="ModuleTag_CreateObjectDie"
-				CreationList="SBMiner_Die_OCL">
-				<DieMuxData
-					DeathTypes="ALL" />
 			</CreateObjectDie>
 			<DestroyDie
 				id="ModuleTag_Die">

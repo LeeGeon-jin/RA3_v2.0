@@ -18,6 +18,7 @@
 	<GameObject
 		id="SovietRhinoTank"
 		inheritFrom="BaseVehicle"
+		Scale="0.71"
 		SelectPortrait="Portrait_SovietRhinoTank"
 		ButtonImage="Button_SovietRhinoTank"
 		Side="Soviet"
@@ -34,7 +35,7 @@
 		EditorName="SovietRhinoTank"
 		Description="Desc:SovietRhinoTank"
 		TypeDescription="Type:SovietAntiVehicleVehicleTech1"
-		HealthBoxHeightOffset="20"
+		HealthBoxHeightOffset="10"
 		>
 		<DisplayName
 			xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">Name:SovietRhinoTank</DisplayName>
@@ -63,7 +64,7 @@
 				TireRotationMultiplier="0.2"
 				TireRotationMultiplierFront="0.2"
 				InitialRecoilSpeed="0.5"
-				MaxRecoilDistance="3"
+				MaxRecoilDistance="1.5"
 				RecoilDamping="2.0"
 				RecoilSettleSpeed="3.0"
 				OkToChangeModelColor="true"
@@ -211,12 +212,15 @@
 			</ModelConditionAudioLoopClientBehavior>
 		</ClientBehaviors>
 		<Geometry>
-			<Shape 
+			<Shape
 				Type="BOX"
-				MajorRadius="30.0"
-				MinorRadius="16.0"
-				Height="26.0"
-				ContactPointGeneration="VEHICLE" />
+				MajorRadius="27.7"
+				MinorRadius="13.1"
+				Height="24.1"
+				ContactPointGeneration="VEHICLE">
+				<Offset
+					x="0.475" />
+			</Shape>
 		</Geometry>
 		<AudioArrayVoice>
 			<AudioEntry Sound="RA2Rhino_VoiceAttack" AudioType="voiceAttack" />

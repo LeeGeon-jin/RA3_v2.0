@@ -695,8 +695,17 @@
 		Type="OBJECT"
 		BuildCost="0"
 	/>
+	<!-- Allied Sniper: granted to the Multigunner IFV / Multigunner Turret / Battle Fortress by IF_SecondaryObjectListener while an AlliedSniper is inside -->
+	<UpgradeTemplate id="Uprade_IFV_Sniper"
+		Type="OBJECT"
+		BuildCost="0"
+	/>
 	<!-- r20q40 (T-37): granted to JapanRiko on create; triggers NO_BRIBE + IMMUNE_TO_BARK -->
 	<UpgradeTemplate id="Upgrade_RikoHeroImmunity"
+		Type="OBJECT"
+	/>
+	<!-- T-38: granted to JapanMei on create; triggers NO_BRIBE + IMMUNE_TO_BARK -->
+	<UpgradeTemplate id="Upgrade_MeiHeroImmunity"
 		Type="OBJECT"
 	/>
 </AssetDeclaration>

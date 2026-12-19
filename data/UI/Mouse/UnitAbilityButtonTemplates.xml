@@ -216,6 +216,22 @@
 			Title="Name:AbilityJapanRikoSeduction"
 			Description="Desc:AbilityJapanRikoSeduction" />
 	</ButtonSingleStateData>
+	<!-- T-38: Mei Seduction (F), reuses the Riko icon -->
+	<UnitAbilityButtonTemplate
+		id="ButtonMeiSeduction"
+		LogicCommand="Command_MeiSeduction">
+		<Data>
+			<SpecialPower
+				StateData="ButtonStateMeiSeduction"/>
+		</Data>
+	</UnitAbilityButtonTemplate>
+	<ButtonSingleStateData
+		id="ButtonStateMeiSeduction">
+		<State
+			Image="JUA_Riko_Seduction"
+			Title="Name:AbilityJapanMeiSeduction"
+			Description="Desc:AbilityJapanMeiSeduction" />
+	</ButtonSingleStateData>
 	<!-- r50 (T-31): Sniper Anti-Tank Grenade Mode (toggle; icon AUA_Sniper_ATGrenade = grenade render, no text) -->
 	<UnitAbilityButtonTemplate
 		id="ButtonToggleSniperATGrenade"

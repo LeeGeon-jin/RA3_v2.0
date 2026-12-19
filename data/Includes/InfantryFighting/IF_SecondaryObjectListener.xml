@@ -18,10 +18,16 @@
 		<ObjectFilter Rule="NONE">
 			<IncludeThing>AlliedInfiltrationInfantry</IncludeThing>
 			<IncludeThing>SovietInfiltrationInfantry</IncludeThing>
-			<!-- r50 (T-31): Allied Sniper = Spy rifle + look in the Multigunner IFV / Turret -->
-			<IncludeThing>AlliedSniper</IncludeThing>
 		</ObjectFilter>
 		<UpgradeSelf>Uprade_IFV_GoldenGun</UpgradeSelf>
+	</ObjectEffectTuple>
+
+	<!-- Allied Sniper: own upgrade (spy look, sniper range 360) in the Multigunner IFV / Turret / Battle Fortress -->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>AlliedSniper</IncludeThing>
+		</ObjectFilter>
+		<UpgradeSelf>Uprade_IFV_Sniper</UpgradeSelf>
 	</ObjectEffectTuple>
 
 	<!-- SovietAntiInfantryInfantry -->

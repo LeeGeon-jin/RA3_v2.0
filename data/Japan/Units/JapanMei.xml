@@ -1,0 +1,814 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xai="uri:ea.com:eala:asset:instance">
+	<Tags></Tags>
+	<Includes>
+		<Include type="all" source="DATA:GlobalData/GlobalDefines.xml" /> 
+		<Include type="all" source="ART:JUMEI_SKN.w3x" />
+		<Include type="all" source="ART:JUMEI_ABTA.w3x" />
+		<Include type="all" source="ART:JUMEI_ABTB.w3x" />
+		<Include type="all" source="ART:JUMEI_AIDA.w3x" />
+		<Include type="all" source="ART:JUMEI_ATKA.w3x" />
+		<Include type="all" source="ART:JUMEI_ATKI.w3x" />
+		<Include type="all" source="ART:JUMEI_ATKS.w3x" />
+		<Include type="all" source="ART:JUMEI_ATKV.w3x" />
+		<Include type="all" source="ART:JUMEI_BATA.w3x" />
+		<Include type="all" source="ART:JUMEI_BIDA.w3x" />
+		<Include type="all" source="ART:JUMEI_BIFA.w3x" />
+		<Include type="all" source="ART:JUMEI_BIFB.w3x" />
+		<Include type="all" source="ART:JUMEI_BIFC.w3x" />
+		<Include type="all" source="ART:JUMEI_DTBA.w3x" />
+		<Include type="all" source="ART:JUMEI_DTBW.w3x" />
+		<Include type="all" source="ART:JUMEI_DTFA.w3x" />
+		<Include type="all" source="ART:JUMEI_DTPA.w3x" />
+		<Include type="all" source="ART:JUMEI_FLYA.w3x" />
+		<Include type="all" source="ART:JUMEI_IDLA.w3x" />
+		<Include type="all" source="ART:JUMEI_LNDA.w3x" />
+		<Include type="all" source="ART:JUMEI_MCNA.w3x" />
+		<Include type="all" source="ART:JUMEI_MCNB.w3x" />
+		<Include type="all" source="ART:JUMEI_MCNC.w3x" />
+		<Include type="all" source="ART:JUMEI_MCND.w3x" />
+		<Include type="all" source="ART:JUMEI_RNDA.w3x" />
+		<Include type="all" source="ART:JUMEI_RUNA.w3x" />
+		<Include type="all" source="ART:JUMEI_RUNB.w3x" />
+		<Include type="all" source="ART:JUMEI_SPCA.w3x" />
+		<Include type="all" source="ART:JUMEI_SPCB.w3x" />
+		<Include type="all" source="ART:JUMEI_WLNDA.w3x" />
+		<!-- Base Object -->
+		<Include type="instance" source="DATA:BaseObjects/BaseInfantry.xml" />
+	</Includes>
+  
+	<!-- T-38: Mei - Japan Instant Dojo hero (Yuriko-based: HP/armour/voice = Yuriko), speed 75 land+water, unlimited count, never auto-targeted (NOT_AUTOACQUIRABLE), blow-kiss conversion attack, engineer-style building capture -->
+	<GameObject
+		id="JapanMei"
+		inheritFrom="BaseInfantry" Scale="1.2034"
+		SelectPortrait="Portrait_JapanMei"
+		ButtonImage="Button_JapanMei"
+		Side="Japan"
+	SubGroupPriority="230"
+	EditorSorting="UNIT"		
+	BuildTime="20"
+	CommandSet="JapanMeiCommandSet"
+		KindOf="SELECTABLE CAN_ATTACK CAN_CAST_REFLECTIONS AMPHIBIOUS INFANTRY COMMANDO CAN_CAPTURE NOT_AUTOACQUIRABLE SCORE SKIRMISH_AI_DONT_GARRISON IGNORE_FORCE_MOVE SNIPER CAN_BE_FAVORITE_UNIT"
+		ThreatLevel="10"
+		WeaponCategory="GUN"
+		VoicePriority="120"
+		EditorName="JapanMei"
+	Description="Desc:JapanMei"
+	TypeDescription="Type:JapanCommandoTech1"
+	UnitTypeIcon="CommandoIcon"
+	HealthBoxHeightOffset="25"
+	>
+		<DisplayName
+			xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">Name:JapanMei</DisplayName>
+		<GameDependency>
+			<RequiredObject>JapanTechStructure</RequiredObject>
+		</GameDependency>		
+		<ObjectResourceInfo>
+			<BuildCost Account="=$ACCOUNT_ORE" Amount="2000"/>
+		</ObjectResourceInfo>
+		<ArmorSet
+			Armor="JapanCommandoTech1Armor"
+			DamageFX="InfantryDamageFX" />
+		<LocomotorSet
+			Locomotor="JapanCommandoTech1Locomotor"
+			Condition="NORMAL"
+			Speed="75" />
+		<LocomotorSet
+			Locomotor="HumanWaterLocomotor"
+			Condition="NORMAL"
+			Speed="75" />
+		<SkirmishAIInformation
+			UnitBuilderStandardCombatUnit="true"
+  		ConquerMetricsOverrideDPS="100"
+  		ConquerMetricsOverrideDamageType="EXPLOSIVE"
+  		ConquerMetricsOverrideAntiMask="ANTI_GROUND ANTI_AIRBORNE_VEHICLE ANTI_STRUCTURE ANTI_WATER"
+      OutOfRangePenalty="30.0"/>
+		<Draws>
+			<ScriptedModelDraw
+				id="ModuleTag_Draw"
+				OkToChangeModelColor="true"
+				InitialRecoilSpeed="0.1"
+				MaxRecoilDistance="0.1"
+				RecoilDamping="2.0"
+				RecoilSettleSpeed="3.0">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="JUMEI_SKN" />
+					<WeaponFireFXBone
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="BONE_HAND_L" />
+					<WeaponRecoilBone
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="BONE_HAND_L" />
+					<WeaponLaunchBone
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="BONE_HAND_L" />
+					<WeaponFireFXBone
+						WeaponSlotType="TERTIARY_WEAPON"
+						BoneName="BONE_HEAD" />
+					<WeaponRecoilBone
+						WeaponSlotType="TERTIARY_WEAPON"
+						BoneName="BONE_HEAD" />
+					<WeaponLaunchBone
+						WeaponSlotType="TERTIARY_WEAPON"
+						BoneName="BONE_HEAD" />
+				</ModelConditionState>
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="INSIDE_GARRISON">
+					<Model
+						Name="" />
+				</ModelConditionState>	
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING DEATH_1">
+					<Model
+						Name="NPSkeleton_SKN" />
+				</ModelConditionState>			
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING DEATH_5">
+					<Model
+						Name="NPRadiation" />
+						<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="RadiationPuddle"
+						FollowBone="true" />
+          <ParticleSysBone
+            BoneName="None"
+            FXParticleSystemTemplate="RadiationSplash"
+            FollowBone="true" />
+          <ParticleSysBone
+            BoneName="None"
+            FXParticleSystemTemplate="RadiationLightSmall"
+            FollowBone="true" />          
+				</ModelConditionState>
+	
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT"
+					Flags="RESTART_ANIM_WHEN_COMPLETE"
+					StateName="STATE_bored">
+					<Animation
+						AnimationName="JUMEI_IDLA"
+						AnimationMode="ONCE"
+						AnimationBlendTime="10"
+						AnimationPriority="150" />
+					<Animation
+						AnimationName="JUMEI_BIDA"
+						AnimationMode="ONCE"
+						AnimationBlendTime="10"
+						AnimationPriority="75" />
+						<Animation
+						AnimationName="JUMEI_BIFA"
+						AnimationMode="ONCE"
+						AnimationBlendTime="10"
+						AnimationPriority="20" />
+						<Animation
+						AnimationName="JUMEI_BIFB"
+						AnimationMode="ONCE"
+						AnimationBlendTime="10"
+						AnimationPriority="20" />
+						<Animation
+						AnimationName="JUMEI_BIFC"
+						AnimationMode="ONCE"
+						AnimationBlendTime="10"
+						AnimationPriority="5" />
+					
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_SelectedPose" then
+						CurDrawableSetTransitionAnimState("TRANS_SelectedToIdle")
+						end
+						if Prev == "STATE_Parachuting" then 
+						CurDrawableSetTransitionAnimState("TRANS_fromParachuting") 
+						end
+					</Script>
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING SPLATTED OVER_WATER">
+					<Animation
+						AnimationName="JUMEI_WLNDA"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15" />
+						<ParticleSysBone
+            BoneName="NONE"
+            FXParticleSystemTemplate="FXDebrisWaterWaveMedium"
+            FollowBone="true" 
+            OnlyIfOnWater="true"/>  
+            <ParticleSysBone
+            BoneName="NONE"
+            FXParticleSystemTemplate="FXDebrisWaterSplashMedium"
+            FollowBone="true" 
+            OnlyIfOnWater="true"/>  
+            <ParticleSysBone
+            BoneName="NONE"
+            FXParticleSystemTemplate="FXDebrisWaterFrothMedium"
+            FollowBone="true" 
+            OnlyIfOnWater="true"/>  
+            <ParticleSysBone
+            BoneName="NONE"
+            FXParticleSystemTemplate="FXDebrisWaterMistMedium"
+            FollowBone="true" 
+            OnlyIfOnWater="true"/>  
+				</AnimationState>
+				
+					<!-- meta impact anims -->
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STUNNED_FLAILING"
+					StateName="STATE_stunned_flailing">
+					<Animation
+						AnimationName="JUMEI_FLYA"
+						AnimationMode="LOOP" />
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING SPLATTED">
+					<Animation
+						AnimationName="JUMEI_LNDA"
+						AnimationMode="ONCE"
+						AnimationBlendTime="15" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STUNNED">
+					<Animation
+						AnimationName="JUMEI_LNDA"
+						AnimationMode="ONCE" />
+				</AnimationState>
+				
+				<!-- parachuting anims -->
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="LAUNCHED"
+					StateName="STATE_ParachuteLaunch">
+					<Animation
+						AnimationName="JUMEI_MCNA"
+						AnimationMode="LOOP" />
+				</AnimationState>
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="PARACHUTING"
+					StateName="STATE_Parachuting">
+					<Animation
+						AnimationName="JUMEI_MCNC"
+						AnimationMode="LOOP" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_ParachuteLaunch" then
+						CurDrawableSetTransitionAnimState("TRANS_toParachuting")
+						end
+					</Script>
+				</AnimationState>
+				<AnimationState
+					ParseCondStateType="PARSE_TRANSITION"
+					StateName="TRANS_toParachuting" >
+					<Animation
+						AnimationName="JUMEI_MCNB"
+						AnimationMode="ONCE" />
+				</AnimationState>
+				<AnimationState
+					ParseCondStateType="PARSE_TRANSITION"
+					StateName="TRANS_fromParachuting" >
+					<Animation
+						AnimationName="JUMEI_MCND"
+						AnimationMode="ONCE" />
+				</AnimationState>
+				
+                <AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="PACKING">
+                    <Animation
+						AnimationName="JUMEI_SPCA"
+						AnimationMode="ONCE"
+                        AnimationAbsoluteTime="2.87s"/>
+                </AnimationState>
+                <!--AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="PACKING">
+                    <Animation
+						AnimationName="JUMEI_SPCB"
+						AnimationMode="ONCE"
+						AnimationAbsoluteTime="8s"/>
+                </AnimationState-->
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING OVER_WATER DYING_WASMOVING">
+					<Animation
+						AnimationName="JUMEI_DTBW"
+						AnimationMode="ONCE" />
+					<ParticleSysBone
+            			BoneName="None"
+            			FXParticleSystemTemplate="SmallShipWakeIdle"
+            			FollowBone="false" />
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="COMING_OUT_OF_FACTORY">
+					<Animation
+						AnimationName="JUMEI_RUNA"
+						AnimationMode="LOOP"
+						AnimationBlendTime="0"
+						Distance="45" />
+				</AnimationState>
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="MOVING"
+					Flags="RANDOMSTART">
+					<Animation
+						AnimationName="JUMEI_RUNA"
+						AnimationMode="LOOP"
+						Distance="45" />
+				</AnimationState>
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="FIRING_A REACT_1">					
+					<Animation
+						AnimationName="JUMEI_ATKA"
+						AnimationMode="LOOP" />
+				</AnimationState>
+                <AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="FIRING_A REACT_2">
+                    <Animation
+						AnimationName="JUMEI_ATKA"
+						AnimationMode="LOOP" />
+                </AnimationState>
+                <AnimationState
+                   ParseCondStateType="PARSE_NORMAL"
+                   ConditionsYes="FIRING_A REACT_3">
+                    <Animation
+						AnimationName="JUMEI_ATKA"
+						AnimationMode="LOOP" />
+                </AnimationState>
+                <AnimationState
+                   ParseCondStateType="PARSE_NORMAL"
+                   ConditionsYes="FIRING_A">
+                    <Animation
+						AnimationName="JUMEI_ATKA"
+						AnimationMode="LOOP" />
+                </AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SELECTED"
+					Flags="RESTART_ANIM_WHEN_COMPLETE"
+					StateName="STATE_SelectedPose">
+					<Animation
+						AnimationName="JUMEI_AIDA"
+						AnimationMode="ONCE"
+						AnimationBlendTime="10" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_bored" then
+						CurDrawableSetTransitionAnimState("TRANS_IdleToSelected")
+						end
+						if Prev == "STATE_Parachuting" then 
+						CurDrawableSetTransitionAnimState("TRANS_fromParachuting") 
+						end
+					</Script>
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_TRANSITION"
+					StateName="TRANS_IdleToSelected">
+					<Animation
+						AnimationName="JUMEI_BATA"
+						AnimationMode="ONCE"
+						AnimationSpeedFactorMin="0.9"
+						AnimationSpeedFactorMax="1.1" />
+				</AnimationState>
+				
+				<!-- radiation death -->
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING DEATH_5">
+					<Animation
+						AnimationName="NPRadiation_DIEA"
+						AnimationMode="ONCE" />
+				</AnimationState>
+				
+					<!-- tesla death -->
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING DEATH_1 OVER_WATER">
+					<Animation
+						AnimationName="NPSkeleton_WDIEA"
+						AnimationMode="ONCE" />
+					<ParticleSysBone
+						BoneName="HIPS"
+						FXParticleSystemTemplate="Soviet_TeslaDeath_Spark"
+						FollowBone="true" />
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING OVER_WATER">
+					<Animation
+						AnimationName="JUMEI_DTBW"
+						AnimationMode="ONCE" />
+				</AnimationState>
+				
+				<!-- tesla death -->
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING DEATH_1">
+					<Animation
+						AnimationName="NPSkeleton_DIEA"
+						AnimationMode="ONCE" />
+					<ParticleSysBone
+						BoneName="HIPS"
+						FXParticleSystemTemplate="Soviet_TeslaDeath_Spark"
+						FollowBone="true" />
+				</AnimationState>
+				
+				<!-- prism/laser death -->
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING DEATH_2">
+					<Animation
+						AnimationName="JUMEI_DTPA"
+						AnimationMode="ONCE" />
+				</AnimationState>
+				
+				<!-- fire death -->
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING DEATH_3">
+					<Animation
+						AnimationName="JUMEI_DTFA"
+						AnimationMode="ONCE" />
+					<ParticleSysBone
+						BoneName="Spine1"
+						FXParticleSystemTemplate="InfantryFireDeath"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="Bone_Hand_R"
+						FXParticleSystemTemplate="InfantryFireDeath"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="Bone_Hand_L"
+						FXParticleSystemTemplate="InfantryFireDeath"
+						FollowBone="true" />
+				</AnimationState>
+				
+				<!-- dying when running--> 
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING_WASMOVING">
+					<Animation
+						AnimationName="JUMEI_RNDA"
+						AnimationMode="ONCE" />
+				</AnimationState>
+
+				
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING">
+					<Animation
+						AnimationName="JUMEI_DTBA"
+						AnimationMode="ONCE" />
+				</AnimationState>
+			
+				<AnimationState
+					ParseCondStateType="PARSE_TRANSITION"
+					StateName="TRANS_SelectedToIdle">
+					<Animation
+						AnimationName="JUMEI_ABTB"
+						AnimationMode="ONCE"
+						AnimationSpeedFactorMin="0.9"
+						AnimationSpeedFactorMax="1.1"
+						AnimationPriority="80" />
+					<Animation
+						AnimationName="JUMEI_ABTA"
+						AnimationMode="ONCE"
+						AnimationSpeedFactorMin="0.9"
+						AnimationSpeedFactorMax="1.1"
+						AnimationPriority="20" />
+				</AnimationState>			
+			</ScriptedModelDraw>
+
+			<ScriptedModelDraw
+				id="ModuleTag_FXDraw">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="" />
+					<ParticleSysBone
+            			FXParticleSystemTemplate="JapSchoolgirl_Idle" />
+					<ParticleSysBone
+            			FXParticleSystemTemplate="JapSchoolgirl_IdleDistortion" />
+				</ModelConditionState>
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="INSIDE_GARRISON">
+					<Model
+						Name="" />
+				</ModelConditionState>
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="FORMATION_PREVIEW">
+					<Model
+						Name="" />
+				</ModelConditionState>								
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DYING">
+					<Model
+						Name="" />
+				</ModelConditionState>
+
+        <AnimationState
+          ParseCondStateType="PARSE_DEFAULT">
+        </AnimationState>
+        
+        <AnimationState
+          ParseCondStateType="PARSE_NORMAL"
+          ConditionsYes="OVER_WATER">
+          <ParticleSysBone
+            BoneName="None"
+            FXParticleSystemTemplate="HelicopterMovingWaterWake"
+            FollowBone="false" />
+        </AnimationState>        
+			</ScriptedModelDraw>
+
+			<!-- include parachute draw module. -->
+			<xi:include
+				href="DATA:Includes/ParachuteDrawJapan.xml"
+				xpointer="xmlns(n=uri:ea.com:eala:asset) xpointer(/n:ParachuteDraws/child::*)" />
+							
+		</Draws>
+		<Behaviors>
+			<WeaponSetUpdate
+				id="ModuleTag_WeaponSetUpdate">
+				<WeaponSlotHardpoint
+					ID="1">
+					<Weapon
+						Ordering="PRIMARY_WEAPON"
+						Template="JapanMeiBlowKiss" />
+				</WeaponSlotHardpoint>
+			</WeaponSetUpdate>
+			<!-- T-38: Mei "Seduction" (F) - instant (0 s unpack), $0, 20 s cooldown, radius 195, permanent conversion of enemy/neutral non-hero infantry, vehicles, aircraft and ships; PACKING plays JUMEI_SPCA -->
+			<SpecialPower
+				id="ModuleTag_MeiSeduction"
+				SpecialPowerTemplate="SpecialPower_MeiSeduction"
+				UpdateModuleStartsAttack="true"/>
+			<DominateEnemySpecialPower
+				id="ModuleTag_MeiSeductionUpdate"
+				Options="BUSY_DURING_PACK"
+				SpecialPowerTemplate="SpecialPower_MeiSeduction"
+				UnpackTime="0s"
+				PackTime="4.2s"
+				StartAbilityRange="0.0"
+				DominateRadius="195"
+				TriggerFX="FX_AlliedBribe"
+				DominatedFX="FX_AlliedBribeHit"
+				PermanentlyConvert="true">
+				<AttributeModifierAffects
+					Rule="ANY"
+					Relationship="ENEMIES NEUTRAL"
+					Include="INFANTRY VEHICLE AIRCRAFT SHIP"
+					Exclude="STRUCTURE COMMANDO"/>
+			</DominateEnemySpecialPower>
+			<!-- T-38: Mei blow kiss (normal attack) - the JapanMeiBlowKiss weapon fires SpecialPower_MeiBlowKiss (SpecialPowerNugget) at its target: small-radius permanent conversion of non-hero infantry/vehicles/aircraft/ships -->
+			<SpecialPower
+				id="ModuleTag_MeiBlowKiss"
+				SpecialPowerTemplate="SpecialPower_MeiBlowKiss"
+				UpdateModuleStartsAttack="true"/>
+			<DominateEnemySpecialPower
+				id="ModuleTag_MeiBlowKissUpdate"
+				SpecialPowerTemplate="SpecialPower_MeiBlowKiss"
+				UnpackTime="0s"
+				PackTime="0s"
+				StartAbilityRange="150.0"
+				DominateRadius="15"
+				DominatedFX="FX_AlliedBribeHit"
+				PermanentlyConvert="true">
+				<AttributeModifierAffects
+					Rule="ANY"
+					Relationship="ENEMIES NEUTRAL"
+					Include="INFANTRY VEHICLE AIRCRAFT SHIP"
+					Exclude="STRUCTURE COMMANDO"/>
+			</DominateEnemySpecialPower>
+			<!-- T-38: engineer-style capture of enemy/neutral buildings (Command_CaptureBuilding, as JapanEngineer) -->
+			<xi:include
+				href="DATA:Includes/CaptureBehavior.xml"
+				xpointer="xmlns(n=uri:ea.com:eala:asset) xpointer(/n:Behaviors/child::*)" />
+			<!-- T-38: hero immunities - NO_BRIBE (bribe / seduction / blow kiss) + IMMUNE_TO_BARK (dog bark, bear roar) on create. Crush immunity = COMMANDO + CrushableLevel (as Yuriko). No build limit. -->
+			<GrantUpgradeCreate
+				id="ModuleTag_MeiImmunityGrant"
+				UpgradeToGrant="Upgrade_MeiHeroImmunity"/>
+			<StatusBitsUpgrade
+				id="ModuleTag_MeiImmunity"
+				StatusToSet="NO_BRIBE IMMUNE_TO_BARK">
+				<TriggeredBy>Upgrade_MeiHeroImmunity</TriggeredBy>
+			</StatusBitsUpgrade>
+ 			<Physics
+				id="ModuleTag_Physics"/>
+				
+			<SlowDeath
+				id="ModuleTag_Death"
+				SinkDelay="7s"
+				SinkRate="2.4"
+				DestructionDelay="8.5s">
+				<DieMuxData
+					DeathTypes="ALL"
+					DeathTypesForbidden="ELECTROCUTED LASERED BURNED IRRADIATED"
+					ExemptStatus="OVER_WATER"/>
+				<Sound Type="INITIAL" List="JapanMei_VoiceDie" />
+			</SlowDeath>
+            
+			<SlowDeath
+				id="ModuleTag_DeathWater"
+        		Fade="true"
+        		FadeDelay="6s"
+        		FadeTime="2s"
+				SinkDelay="0.5s"
+				SinkRate="1.2"
+				DestructionDelay="10.0s">
+				<DieMuxData
+					DeathTypes="ALL"
+					RequiredStatus="OVER_WATER"/>
+				<Sound Type="INITIAL" List="JapanMei_VoiceDie" />
+			</SlowDeath>
+					
+			<SlowDeath
+				id="ModuleTag_TeslaDeath"
+				DeathFlags="DEATH_1"
+				SinkDelay="7s"
+				SinkRate="2.4"
+				DestructionDelay="8.5s">
+				<DieMuxData
+					DeathTypes="ELECTROCUTED"
+					DeathTypesForbidden="LASERED BURNED STABBED IRRADIATED"/>
+				<Sound Type="INITIAL" List="JapanMei_VoiceDie" />
+			</SlowDeath>
+	
+			<SlowDeath
+				id="ModuleTag_LaserDeath"
+				DeathFlags="DEATH_2"
+				SinkDelay="7s"
+				SinkRate="2.4"
+				DestructionDelay="8.5s">
+				<DieMuxData
+					DeathTypes="LASERED"
+					DeathTypesForbidden="ELECTROCUTED BURNED STABBED IRRADIATED"
+					ExemptStatus="OVER_WATER"/>
+				 <Sound Type="INITIAL" List="JapanMei_VoiceDie" />
+			</SlowDeath>
+		
+			<SlowDeath
+				id="ModuleTag_FireDeath"
+				DeathFlags="DEATH_3"
+				SinkDelay="7s"
+				SinkRate="2.4"
+				DestructionDelay="8.5s">
+				<DieMuxData
+					DeathTypes="BURNED"
+					DeathTypesForbidden="ELECTROCUTED LASERED STABBED IRRADIATED"
+					ExemptStatus="OVER_WATER"/>
+                <Sound Type="INITIAL" List="JapanMei_VoiceDie" />
+            </SlowDeath>
+            
+            <SlowDeath
+				id="ModuleTag_RadiationDeath"
+				DeathFlags="DEATH_5"
+				SinkDelay="7s"
+				SinkRate="2.4"
+				DestructionDelay="8.5s">
+				<DieMuxData
+					DeathTypes="IRRADIATED"
+					DeathTypesForbidden="ELECTROCUTED LASERED BURNED STABBED"
+					ExemptStatus="OVER_WATER"/>
+				<Sound Type="INITIAL" List="JapanMei_VoiceDie" />
+			</SlowDeath>
+      
+			<FXListBehavior
+				id="ModuleTag_FXList">
+				<DieMuxData
+					DeathTypes="ALL"/>
+				<Event
+					Index="onDeath"
+					FX="FX_DeathRocketAngel" />
+			</FXListBehavior>
+
+			<LiftObjectUpdate
+				id="ModuleTag_PsyonicCrushLiftUpdate"
+				CrusherModifiesVelocity="false"
+				LiftVelocity="4.0"
+				MaxElevationFromGround="200.0"
+				TimeIncrement="0.5s"
+				MaxTimeLifted="8.0s" 
+				MaxStructureShakeVelocity="0.25"
+                AirplaneCrashWeapon="JapanCommandoTech1AirplaneCrashWeapon"
+				SoftLandingWeapon="JapanCommandoSoftLanding"
+				/>
+			<StatusBitsUpgrade
+				id="ModuleTag_VeterancyUpgrade"
+				StatusToSet="WEAPON_UPGRADED_01">
+				<TriggeredBy>Upgrade_Veterancy_HEROIC</TriggeredBy>
+			</StatusBitsUpgrade>			
+			
+			<SuppressionUpdate
+				id="ModuleTag_SuppressionUpdate"
+				xai:joinAction="Remove"/>	
+
+			<!-- Allied Parachute Behaviors -->
+			<ModelConditionUpgrade
+				id="ModuleTag_JapanFaction"
+				AddConditionFlags="USER_8">
+				<TriggeredBy>Upgrade_AlliesFaction</TriggeredBy>
+			</ModelConditionUpgrade>
+			<ModelConditionUpgrade
+				id="ModuleTag_SovietFaction"
+				AddConditionFlags="USER_9">
+				<TriggeredBy>Upgrade_SovietFaction</TriggeredBy>
+			</ModelConditionUpgrade>			
+
+		<ObjectCreationUpgrade
+			id="ModuleTag_Clone"
+			ThingToSpawn="JapanCommandoTech1">
+			<TriggeredBy>Upgrade_CloneMe</TriggeredBy>
+		</ObjectCreationUpgrade>
+		</Behaviors>
+		<AI>
+			<AIUpdate
+				id="ModuleTag_AI"
+				AutoAcquireEnemiesWhenIdle="YES"
+				StateMachine="UnitAIStateMachine">
+                <UnitAITargetChooserData
+					IdleScanDelay="=$SLOW_IDLE_SCAN_DELAY"/>
+            </AIUpdate>
+		</AI>
+		<Body>
+			<ActiveBody
+				id="ModuleTag_Body"
+				MaxHealth="350" />
+		</Body>
+		<ClientBehaviors>
+			<ModelConditionAudioLoopClientBehavior id="ModuleTag_YurikoVoiceDieFall">
+				<ModelConditionSound Sound="JapanMei_VoiceDie" RequiredFlags="IMPENDING_DOOM" />
+			</ModelConditionAudioLoopClientBehavior>
+			<ModelConditionAudioLoopClientBehavior id="ModuleTag_YurikoVoiceUp">
+				<ModelConditionSound Sound="JapanMei_VoiceUnderFire" RequiredFlags="STUNNED_FLAILING" />
+			</ModelConditionAudioLoopClientBehavior>
+			<AnimationSoundClientBehavior
+				id="AnimationSoundCB" >	
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="JUMEI_DTBA" Frame="45" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="JUMEI_DTFA" Frame="64" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="JUMEI_DTPA" Frame="33" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="JUMEI_LNDA" Frame="4" />
+			</AnimationSoundClientBehavior>	
+		</ClientBehaviors>
+		<Geometry
+			IsSmall="true">
+			<Shape
+				Type="CYLINDER"
+				MajorRadius="7.0"
+				Height="45.0"
+				ContactPointGeneration="SQUAD_MEMBER"/>
+		</Geometry>
+		<AudioArrayVoice>
+			<AudioEntry Sound="JapanMei_VoiceAttack" AudioType="voiceAttack" />
+			<AudioEntry Sound="JapanMei_VoiceCreate" AudioType="voiceCreated" />
+			<AudioEntry Sound="JapanMei_VoiceUnderFire" AudioType="voiceFear" />
+			<AudioEntry Sound="JapanMei_VoiceSelect" AudioType="voiceGarrison" />
+			<AudioEntry Sound="JapanMei_VoiceMove" AudioType="voiceMove" />
+			<AudioEntry Sound="JapanMei_VoiceAttack" AudioType="voiceAttackAfterMoving" />
+			<AudioEntry Sound="JapanMei_VoiceSelect" AudioType="voiceSelect" />
+			<AudioEntry Sound="JapanMei_VoiceSelect" AudioType="voiceSelectBattle" />
+			<AudioEntry Sound="JapanMei_VoiceUnderFire" AudioType="voiceSelectUnderFire" />
+			<NamedEntry Sound="JapanMei_VoiceSeduction" Name="VoiceMeiSeduction" />
+		</AudioArrayVoice>
+		<AudioArraySound>
+			<AudioEntry Sound="JAP_YurikoOmega_MoveStart" AudioType="soundMoveStart" />
+		</AudioArraySound>
+
+		<EvaEventArray>
+						<EvaEntry EvaEvent="EnemyCommandoDetected" EvaType="enemyObjectSighted" />
+		</EvaEventArray>
+		
+		<ShadowInfo
+			Type="DECAL"
+			SizeX="14"
+			SizeY="14"
+			Texture="ShadowI" />
+		<VisionInfo
+			VisionRange="175"
+			ShroudClearingRange="500" />
+		<CrusherInfo
+			id="id_CrusherInfo"
+			CrusherLevel="0"
+			CrushableLevel="50" />		
+	</GameObject>
+</AssetDeclaration>

@@ -6,6 +6,30 @@
 		<Include type="all" source="ART:JURIKO_SKN.w3x" />
 		<Include type="all" source="ART:JURIKO_RUNA.w3x" />
 		<Include type="all" source="ART:JURIKO_SPCA.w3x" />
+		<Include type="all" source="ART:JURIKO_ABTA.w3x" />
+		<Include type="all" source="ART:JURIKO_ABTB.w3x" />
+		<Include type="all" source="ART:JURIKO_AIDA.w3x" />
+		<Include type="all" source="ART:JURIKO_ATKI.w3x" />
+		<Include type="all" source="ART:JURIKO_ATKS.w3x" />
+		<Include type="all" source="ART:JURIKO_ATKV.w3x" />
+		<Include type="all" source="ART:JURIKO_BATA.w3x" />
+		<Include type="all" source="ART:JURIKO_BIDA.w3x" />
+		<Include type="all" source="ART:JURIKO_BIFA.w3x" />
+		<Include type="all" source="ART:JURIKO_BIFB.w3x" />
+		<Include type="all" source="ART:JURIKO_BIFC.w3x" />
+		<Include type="all" source="ART:JURIKO_DTBA.w3x" />
+		<Include type="all" source="ART:JURIKO_DTBW.w3x" />
+		<Include type="all" source="ART:JURIKO_DTFA.w3x" />
+		<Include type="all" source="ART:JURIKO_DTPA.w3x" />
+		<Include type="all" source="ART:JURIKO_FLYA.w3x" />
+		<Include type="all" source="ART:JURIKO_LNDA.w3x" />
+		<Include type="all" source="ART:JURIKO_MCNA.w3x" />
+		<Include type="all" source="ART:JURIKO_MCNB.w3x" />
+		<Include type="all" source="ART:JURIKO_MCNC.w3x" />
+		<Include type="all" source="ART:JURIKO_MCND.w3x" />
+		<Include type="all" source="ART:JURIKO_RNDA.w3x" />
+		<Include type="all" source="ART:JURIKO_SPCB.w3x" />
+		<Include type="all" source="ART:JURIKO_WLNDA.w3x" />
 		<!-- Base Object -->
 		<Include type="instance" source="DATA:BaseObjects/BaseInfantry.xml" />
 	</Includes>
@@ -13,7 +37,7 @@
 	<!-- r20q40 (T-37): Riko - Japan Instant Dojo hero, copy of the mod Yuriko (HP/armour/attack/voice = Yuriko), speed 75 land+water, unlimited count -->
 	<GameObject
 		id="JapanRiko"
-		inheritFrom="BaseInfantry"
+		inheritFrom="BaseInfantry" Scale="1.2035"
 		SelectPortrait="Portrait_JapanRiko"
 		ButtonImage="Button_JapanRiko"
 		Side="Japan"
@@ -63,8 +87,7 @@
 				InitialRecoilSpeed="0.1"
 				MaxRecoilDistance="0.1"
 				RecoilDamping="2.0"
-				RecoilSettleSpeed="3.0"
-				ExtraPublicBone="B_WEAPONA_FX">
+				RecoilSettleSpeed="3.0">
 				<ModelConditionState
 					ParseCondStateType="PARSE_DEFAULT">
 					<Model
@@ -126,22 +149,22 @@
 					Flags="RESTART_ANIM_WHEN_COMPLETE"
 					StateName="STATE_bored">
 					<Animation
-						AnimationName="JUCommandoTech1_BIDA"
+						AnimationName="JURIKO_BIDA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="10"
 						AnimationPriority="75" />
 						<Animation
-						AnimationName="JUCommandoTech1_BIFA"
+						AnimationName="JURIKO_BIFA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="10"
 						AnimationPriority="20" />
 						<Animation
-						AnimationName="JUCommandoTech1_BIFB"
+						AnimationName="JURIKO_BIFB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="10"
 						AnimationPriority="20" />
 						<Animation
-						AnimationName="JUCommandoTech1_BIFC"
+						AnimationName="JURIKO_BIFC"
 						AnimationMode="ONCE"
 						AnimationBlendTime="10"
 						AnimationPriority="5" />
@@ -161,7 +184,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING SPLATTED OVER_WATER">
 					<Animation
-						AnimationName="JUCommandoTech1_WLNDA"
+						AnimationName="JURIKO_WLNDA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15" />
 						<ParticleSysBone
@@ -192,7 +215,7 @@
 					ConditionsYes="STUNNED_FLAILING"
 					StateName="STATE_stunned_flailing">
 					<Animation
-						AnimationName="JUCommandoTech1_FLYA"
+						AnimationName="JURIKO_FLYA"
 						AnimationMode="LOOP" />
 				</AnimationState>
 				
@@ -200,7 +223,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING SPLATTED">
 					<Animation
-						AnimationName="JUCommandoTech1_LNDA"
+						AnimationName="JURIKO_LNDA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15" />
 				</AnimationState>
@@ -209,7 +232,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STUNNED">
 					<Animation
-						AnimationName="JUCommandoTech1_LNDA"
+						AnimationName="JURIKO_LNDA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -219,7 +242,7 @@
 					ConditionsYes="LAUNCHED"
 					StateName="STATE_ParachuteLaunch">
 					<Animation
-						AnimationName="JUCommandoTech1_MCNA"
+						AnimationName="JURIKO_MCNA"
 						AnimationMode="LOOP" />
 				</AnimationState>
 				<AnimationState
@@ -227,7 +250,7 @@
 					ConditionsYes="PARACHUTING"
 					StateName="STATE_Parachuting">
 					<Animation
-						AnimationName="JUCommandoTech1_MCNC"
+						AnimationName="JURIKO_MCNC"
 						AnimationMode="LOOP" />
 					<Script>
 						Prev = CurDrawablePrevAnimationState()
@@ -240,14 +263,14 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_toParachuting" >
 					<Animation
-						AnimationName="JUCommandoTech1_MCNB"
+						AnimationName="JURIKO_MCNB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_fromParachuting" >
 					<Animation
-						AnimationName="JUCommandoTech1_MCND"
+						AnimationName="JURIKO_MCND"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -263,7 +286,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="PACKING">
                     <Animation
-						AnimationName="JUCommandoTech1_SPCB"
+						AnimationName="JURIKO_SPCB"
 						AnimationMode="ONCE"
 						AnimationAbsoluteTime="8s"/>
                 </AnimationState-->
@@ -272,7 +295,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING OVER_WATER DYING_WASMOVING">
 					<Animation
-						AnimationName="JUCommandoTech1_DTBW"
+						AnimationName="JURIKO_DTBW"
 						AnimationMode="ONCE" />
 					<ParticleSysBone
             			BoneName="None"
@@ -287,7 +310,7 @@
 						AnimationName="JURIKO_RUNA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="0"
-						Distance="100" />
+						Distance="45" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
@@ -296,13 +319,13 @@
 					<Animation
 						AnimationName="JURIKO_RUNA"
 						AnimationMode="LOOP"
-						Distance="100" />
+						Distance="45" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="FIRING_A REACT_1">					
 					<Animation
-						AnimationName="JUCommandoTech1_ATKI"
+						AnimationName="JURIKO_ATKI"
 						AnimationMode="LOOP" />					
 					<ParticleSysBone
 						BoneName="BONE_HEAD"
@@ -313,7 +336,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="FIRING_A REACT_2">
                     <Animation
-						AnimationName="JUCommandoTech1_ATKV"
+						AnimationName="JURIKO_ATKV"
 						AnimationMode="LOOP" />                    
                     <ParticleSysBone
 						BoneName="BONE_HEAD"
@@ -324,7 +347,7 @@
                    ParseCondStateType="PARSE_NORMAL"
                    ConditionsYes="FIRING_A REACT_3">
                     <Animation
-						AnimationName="JUCommandoTech1_ATKS"
+						AnimationName="JURIKO_ATKS"
 						AnimationMode="LOOP" />
                     <ParticleSysBone
 						BoneName="BONE_HEAD"
@@ -335,7 +358,7 @@
                    ParseCondStateType="PARSE_NORMAL"
                    ConditionsYes="FIRING_A">
                     <Animation
-						AnimationName="JUCommandoTech1_ATKI"
+						AnimationName="JURIKO_ATKI"
 						AnimationMode="LOOP" />
                     <ParticleSysBone
 						BoneName="BONE_HEAD"
@@ -349,7 +372,7 @@
 					Flags="RESTART_ANIM_WHEN_COMPLETE"
 					StateName="STATE_SelectedPose">
 					<Animation
-						AnimationName="JUCommandoTech1_AIDA"
+						AnimationName="JURIKO_AIDA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="10" />
 					<Script>
@@ -367,7 +390,7 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_IdleToSelected">
 					<Animation
-						AnimationName="JUCommandoTech1_BATA"
+						AnimationName="JURIKO_BATA"
 						AnimationMode="ONCE"
 						AnimationSpeedFactorMin="0.9"
 						AnimationSpeedFactorMax="1.1" />
@@ -399,7 +422,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING OVER_WATER">
 					<Animation
-						AnimationName="JUCommandoTech1_DTBW"
+						AnimationName="JURIKO_DTBW"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -421,7 +444,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING DEATH_2">
 					<Animation
-						AnimationName="JUCommandoTech1_DTPA"
+						AnimationName="JURIKO_DTPA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -430,7 +453,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING DEATH_3">
 					<Animation
-						AnimationName="JUCommandoTech1_DTFA"
+						AnimationName="JURIKO_DTFA"
 						AnimationMode="ONCE" />
 					<ParticleSysBone
 						BoneName="Spine1"
@@ -451,7 +474,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING_WASMOVING">
 					<Animation
-						AnimationName="JUCommandoTech1_RNDA"
+						AnimationName="JURIKO_RNDA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 
@@ -461,7 +484,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING">
 					<Animation
-						AnimationName="JUCommandoTech1_DTBA"
+						AnimationName="JURIKO_DTBA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 			
@@ -469,13 +492,13 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_SelectedToIdle">
 					<Animation
-						AnimationName="JUCommandoTech1_ABTB"
+						AnimationName="JURIKO_ABTB"
 						AnimationMode="ONCE"
 						AnimationSpeedFactorMin="0.9"
 						AnimationSpeedFactorMax="1.1"
 						AnimationPriority="80" />
 					<Animation
-						AnimationName="JUCommandoTech1_ABTA"
+						AnimationName="JURIKO_ABTA"
 						AnimationMode="ONCE"
 						AnimationSpeedFactorMin="0.9"
 						AnimationSpeedFactorMax="1.1"
@@ -591,7 +614,7 @@
 					DeathTypes="ALL"
 					DeathTypesForbidden="ELECTROCUTED LASERED BURNED IRRADIATED"
 					ExemptStatus="OVER_WATER"/>
-				<Sound Type="INITIAL" List="JAP_Yuriko_VoiceDie" />
+				<Sound Type="INITIAL" List="JapanRiko_VoiceDie" />
 			</SlowDeath>
             
 			<SlowDeath
@@ -605,7 +628,7 @@
 				<DieMuxData
 					DeathTypes="ALL"
 					RequiredStatus="OVER_WATER"/>
-				<Sound Type="INITIAL" List="JAP_Yuriko_VoiceDie" />
+				<Sound Type="INITIAL" List="JapanRiko_VoiceDie" />
 			</SlowDeath>
 					
 			<SlowDeath
@@ -617,7 +640,7 @@
 				<DieMuxData
 					DeathTypes="ELECTROCUTED"
 					DeathTypesForbidden="LASERED BURNED STABBED IRRADIATED"/>
-				<Sound Type="INITIAL" List="JAP_Yuriko_VoiceDieShock" />
+				<Sound Type="INITIAL" List="JapanRiko_VoiceDie" />
 			</SlowDeath>
 	
 			<SlowDeath
@@ -630,7 +653,7 @@
 					DeathTypes="LASERED"
 					DeathTypesForbidden="ELECTROCUTED BURNED STABBED IRRADIATED"
 					ExemptStatus="OVER_WATER"/>
-				 <Sound Type="INITIAL" List="JAP_Yuriko_VoiceDie" />
+				 <Sound Type="INITIAL" List="JapanRiko_VoiceDie" />
 			</SlowDeath>
 		
 			<SlowDeath
@@ -643,7 +666,7 @@
 					DeathTypes="BURNED"
 					DeathTypesForbidden="ELECTROCUTED LASERED STABBED IRRADIATED"
 					ExemptStatus="OVER_WATER"/>
-                <Sound Type="INITIAL" List="JAP_Yuriko_VoiceDieFire" />
+                <Sound Type="INITIAL" List="JapanRiko_VoiceDie" />
             </SlowDeath>
             
             <SlowDeath
@@ -656,7 +679,7 @@
 					DeathTypes="IRRADIATED"
 					DeathTypesForbidden="ELECTROCUTED LASERED BURNED STABBED"
 					ExemptStatus="OVER_WATER"/>
-				<Sound Type="INITIAL" List="JAP_Yuriko_VoiceDie" />
+				<Sound Type="INITIAL" List="JapanRiko_VoiceDie" />
 			</SlowDeath>
       
 			<FXListBehavior
@@ -723,19 +746,17 @@
 		</Body>
 		<ClientBehaviors>
 			<ModelConditionAudioLoopClientBehavior id="ModuleTag_YurikoVoiceDieFall">
-				<ModelConditionSound Sound="JAP_Yuriko_VoiceDieYurikoFall" RequiredFlags="IMPENDING_DOOM" />
+				<ModelConditionSound Sound="JapanRiko_VoiceDie" RequiredFlags="IMPENDING_DOOM" />
 			</ModelConditionAudioLoopClientBehavior>
 			<ModelConditionAudioLoopClientBehavior id="ModuleTag_YurikoVoiceUp">
-				<ModelConditionSound Sound="JAP_Yuriko_VoiceDieYurikoUp" RequiredFlags="STUNNED_FLAILING" />
+				<ModelConditionSound Sound="JapanRiko_VoiceUnderFire" RequiredFlags="STUNNED_FLAILING" />
 			</ModelConditionAudioLoopClientBehavior>
 			<AnimationSoundClientBehavior
 				id="AnimationSoundCB" >	
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="JUCommandoTech1_DTBA" Frame="45" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="JUCommandoTech1_DTBB" Frame="40" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="JUCommandoTech1_DTFA" Frame="64" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="JUCommandoTech1_DTPA" Frame="33" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="JUCommandoTech1_LNDA" Frame="4" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="JUCommandoTech1_RNDB" Frame="49" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="JURIKO_DTBA" Frame="45" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="JURIKO_DTFA" Frame="64" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="JURIKO_DTPA" Frame="33" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="JURIKO_LNDA" Frame="4" />
 			</AnimationSoundClientBehavior>	
 		</ClientBehaviors>
 		<Geometry
@@ -747,16 +768,16 @@
 				ContactPointGeneration="SQUAD_MEMBER"/>
 		</Geometry>
 		<AudioArrayVoice>
-			<AudioEntry Sound="JAP_Yuriko_VoiceAttack" AudioType="voiceAttack" />
-			<AudioEntry Sound="JAP_Yuriko_VoiceCreate" AudioType="voiceCreated" />
-			<AudioEntry Sound="JAP_Yuriko_VoiceFear" AudioType="voiceFear" />
-			<AudioEntry Sound="JAP_Yuriko_VoiceGarrison" AudioType="voiceGarrison" />
-			<AudioEntry Sound="JAP_Yuriko_VoiceMove" AudioType="voiceMove" />
-			<AudioEntry Sound="JAP_Yuriko_VoiceMoveAttack" AudioType="voiceAttackAfterMoving" />
-			<AudioEntry Sound="JAP_Yuriko_VoiceSelectMS" AudioType="voiceSelect" />
-			<AudioEntry Sound="JAP_Yuriko_VoiceSelectBattleMS" AudioType="voiceSelectBattle" />
-			<AudioEntry Sound="JAP_Yuriko_VoiceSelectUnderFireMS" AudioType="voiceSelectUnderFire" />
-			<NamedEntry Sound="JAP_Yuriko_VoicePsyonicBlastMS" Name="VoiceRikoSeduction" />
+			<AudioEntry Sound="JapanRiko_VoiceAttack" AudioType="voiceAttack" />
+			<AudioEntry Sound="JapanRiko_VoiceCreate" AudioType="voiceCreated" />
+			<AudioEntry Sound="JapanRiko_VoiceUnderFire" AudioType="voiceFear" />
+			<AudioEntry Sound="JapanRiko_VoiceSelect" AudioType="voiceGarrison" />
+			<AudioEntry Sound="JapanRiko_VoiceMove" AudioType="voiceMove" />
+			<AudioEntry Sound="JapanRiko_VoiceAttack" AudioType="voiceAttackAfterMoving" />
+			<AudioEntry Sound="JapanRiko_VoiceSelect" AudioType="voiceSelect" />
+			<AudioEntry Sound="JapanRiko_VoiceSelect" AudioType="voiceSelectBattle" />
+			<AudioEntry Sound="JapanRiko_VoiceUnderFire" AudioType="voiceSelectUnderFire" />
+			<NamedEntry Sound="JapanRiko_VoiceSeduction" Name="VoiceRikoSeduction" />
 		</AudioArrayVoice>
 		<AudioArraySound>
 			<AudioEntry Sound="JAP_YurikoOmega_MoveStart" AudioType="soundMoveStart" />

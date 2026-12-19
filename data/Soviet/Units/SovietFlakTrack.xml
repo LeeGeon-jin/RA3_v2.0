@@ -18,6 +18,7 @@
 	<GameObject
 		id="SovietFlakTrack"
 		inheritFrom="BaseVehicle"
+		Scale="1.0"
 		SelectPortrait="Portrait_SovietFlakTrack"
 		ButtonImage="Button_SovietFlakTrack"
 		Side="Soviet"
@@ -34,7 +35,7 @@
 		EditorName="SovietFlakTrack"
 		Description="Desc:SovietFlakTrack"
 		TypeDescription="Type:SovietAntiAirShip"
-		HealthBoxHeightOffset="20"
+		HealthBoxHeightOffset="10"
 		>
 		<DisplayName
 			xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">Name:SovietFlakTrack</DisplayName>
@@ -229,12 +230,15 @@
 			</ModelConditionAudioLoopClientBehavior>
 		</ClientBehaviors>
 		<Geometry>
-			<Shape 
+			<Shape
 				Type="BOX"
-				MajorRadius="34.0"
-				MinorRadius="12.0"
-				Height="38.0"
-				ContactPointGeneration="VEHICLE" />
+				MajorRadius="34.2"
+				MinorRadius="11.98"
+				Height="38.31"
+				ContactPointGeneration="VEHICLE">
+				<Offset
+					x="-0.65" />
+			</Shape>
 		</Geometry>
 		<AudioArrayVoice>
 			<AudioEntry Sound="RA2FlakTrack_VoiceAttack" AudioType="voiceAttack" />

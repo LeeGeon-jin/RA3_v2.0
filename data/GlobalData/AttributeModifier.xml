@@ -1010,8 +1010,21 @@
 		Category="LEVEL"
 		Duration="0s"
 		ModelConditionsSet="USER_6"
-		ObjectStatusToSet="IMMOBILE_ALLOW_ROTATE" >
+		ObjectStatusToSet="IMMOBILE_ALLOW_ROTATE RIOT_SHIELDED" >
 		<Modifier Type="SPEED" Value="0"/>
+		<Modifier Type="SUPPRESSABILITY" Value="99999"/>
+	</AttributeModifier>
+
+	<!-- Allied Sniper inside: vision raised to 360 only while Uprade_IFV_Sniper is present (IFV / Battle Fortress vision 200, Multigunner Turret vision 310) -->
+	<AttributeModifier
+		id="AttributeModifier_AlliedSniperRiderVision200"
+		Category="NONE" >
+		<Modifier Type="VISION" Value="160"/>
+	</AttributeModifier>
+	<AttributeModifier
+		id="AttributeModifier_AlliedSniperRiderVision310"
+		Category="NONE" >
+		<Modifier Type="VISION" Value="50"/>
 	</AttributeModifier>
 
 	<!-- please add new modifiers before these handicaps -->

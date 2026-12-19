@@ -311,6 +311,13 @@
 		<Object>JapanRoboticsLabBuildable</Object>
 	</LogicCommand>
 
+	<!-- Special Dojo (2026-12-13): direct placement from the Construction Yard (copy of the Robotics Lab wiring) -->
+	<LogicCommand
+		id="Command_ConstructJapanSpecialDojo"
+		Type="CONSTRUCTION_YARD_CONSTRUCT">
+		<Object>JapanSpecialDojoBuildable</Object>
+	</LogicCommand>
+
 	<LogicCommand
 		id="Command_ConstructAlliedObservationPostTechStructure"
 		Type="CONSTRUCTION_YARD_CONSTRUCT">
@@ -502,6 +509,17 @@
 		id="Command_RikoSeduction"
 		Type="SPECIAL_POWER">
 		<SpecialPower>SpecialPower_RikoSeduction</SpecialPower>
+	</LogicCommand>
+	<!-- T-38: Mei -->
+	<LogicCommand
+		Type="UNIT_BUILD"
+		id="Command_ConstructJapanMei">
+		<Object>JapanMei</Object>
+	</LogicCommand>
+	<LogicCommand
+		id="Command_MeiSeduction"
+		Type="SPECIAL_POWER">
+		<SpecialPower>SpecialPower_MeiSeduction</SpecialPower>
 	</LogicCommand>
 	<!-- r50 (T-31/33/35) -->
 	<LogicCommand

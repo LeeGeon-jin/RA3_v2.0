@@ -15,6 +15,7 @@
 	<GameObject
 		id="SovietSeaScorpion"
 		inheritFrom="BaseVehicle"
+		Scale="0.75"
 		SelectPortrait="Portrait_SovietSeaScorpion"
 		ButtonImage="Button_SovietSeaScorpion"
 		Side="Soviet"
@@ -32,7 +33,7 @@
 		EditorName="SovietSeaScorpion"
 		Description="Desc:SovietSeaScorpion"
 		TypeDescription="Type:SovietAntiAirShip"
-		HealthBoxHeightOffset="20"
+		HealthBoxHeightOffset="10"
 		>
 		<DisplayName
 			xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">Name:SovietSeaScorpion</DisplayName>
@@ -183,12 +184,24 @@
 			</ModelConditionAudioLoopClientBehavior>
 		</ClientBehaviors>
 		<Geometry>
-			<Shape 
+			<Shape
 				Type="BOX"
-				MajorRadius="30.0"
-				MinorRadius="9.0"
-				Height="14.0"
-				ContactPointGeneration="VEHICLE" />
+				MajorRadius="61.077"
+				MinorRadius="15"
+				Height="16.5"
+				ContactPointGeneration="VEHICLE">
+				<Offset
+					x="-2.683" />
+			</Shape>
+			<Shape
+				Type="BOX"
+				MajorRadius="43.95"
+				MinorRadius="8.475"
+				Height="59.43"
+				ContactPointGeneration="VEHICLE">
+				<Offset
+					x="-1.9" />
+			</Shape>
 		</Geometry>
 		<AudioArrayVoice>
 			<AudioEntry Sound="RA2SeaScorpion_VoiceAttack" AudioType="voiceAttack" />

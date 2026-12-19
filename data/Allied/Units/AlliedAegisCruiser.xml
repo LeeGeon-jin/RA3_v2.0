@@ -15,6 +15,7 @@
 	<GameObject
 		id="AlliedAegisCruiser"
 		inheritFrom="BaseVehicle"
+		Scale="0.54"
 		SelectPortrait="Portrait_AlliedAegisCruiser"
 		ButtonImage="Button_AlliedAegisCruiser"
 		Side="Allies"
@@ -32,7 +33,7 @@
 		EditorName="AlliedAegisCruiser"
 		Description="Desc:AlliedAegisCruiser"
 		TypeDescription="Type:JapanAntiVehicleShip"
-		HealthBoxHeightOffset="20"
+		HealthBoxHeightOffset="10"
 		>
 		<DisplayName
 			xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">Name:AlliedAegisCruiser</DisplayName>
@@ -253,20 +254,32 @@
 			</ModelConditionAudioLoopClientBehavior>
 		</ClientBehaviors>
 		<Geometry>
-			<Shape 
-				Type= "BOX"
-				MajorRadius = "48.319"
-				MinorRadius = "8.07535"
-				Height = "12.1645"
-				ContactPointGeneration = "VEHICLE" />
-			<Shape 
-				Type= "BOX"
-				MajorRadius = "8.2234"
-				MinorRadius = "22.7547"
-				Height = "10.8556"
-				ContactPointGeneration = "VEHICLE" >
+			<Shape
+				Type="BOX"
+				MajorRadius="65.502"
+				MinorRadius="11.88"
+				Height="12.96"
+				ContactPointGeneration="VEHICLE">
 				<Offset
-					x = "-20.0" />
+					x="13.15" />
+			</Shape>
+			<Shape
+				Type="BOX"
+				MajorRadius="15.12"
+				MinorRadius="11.88"
+				Height="44.928"
+				ContactPointGeneration="VEHICLE">
+				<Offset
+					x="-19" />
+			</Shape>
+			<Shape
+				Type="BOX"
+				MajorRadius="14.04"
+				MinorRadius="18.8568"
+				Height="29.322"
+				ContactPointGeneration="VEHICLE">
+				<Offset
+					x="9" />
 			</Shape>
 		</Geometry>
 		<AudioArrayVoice>

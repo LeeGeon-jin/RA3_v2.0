@@ -8,6 +8,94 @@
 		<Include type="all" source="ART:AUGGI_DEP_SKN.w3x" />
 		<!-- Base Object -->
 		<Include type="instance" source="DATA:BaseObjects/BaseInfantry.xml" />
+			<Include type="all" source="ART:AUGGI_SKL.w3x" />
+		<Include type="all" source="ART:AUGGI_ABTA.w3x" />
+		<Include type="all" source="ART:AUGGI_ABTB.w3x" />
+		<Include type="all" source="ART:AUGGI_AIDA.w3x" />
+		<Include type="all" source="ART:AUGGI_AIDX.w3x" />
+		<Include type="all" source="ART:AUGGI_AIDZ.w3x" />
+		<Include type="all" source="ART:AUGGI_AIFA.w3x" />
+		<Include type="all" source="ART:AUGGI_AIFB.w3x" />
+		<Include type="all" source="ART:AUGGI_AIFC.w3x" />
+		<Include type="all" source="ART:AUGGI_AIFD.w3x" />
+		<Include type="all" source="ART:AUGGI_AIFW.w3x" />
+		<Include type="all" source="ART:AUGGI_AIFX.w3x" />
+		<Include type="all" source="ART:AUGGI_AIFY.w3x" />
+		<Include type="all" source="ART:AUGGI_AIFZ.w3x" />
+		<Include type="all" source="ART:AUGGI_ATKA.w3x" />
+		<Include type="all" source="ART:AUGGI_ATRA.w3x" />
+		<Include type="all" source="ART:AUGGI_BATA.w3x" />
+		<Include type="all" source="ART:AUGGI_BATB.w3x" />
+		<Include type="all" source="ART:AUGGI_BIDA.w3x" />
+		<Include type="all" source="ART:AUGGI_BIDB.w3x" />
+		<Include type="all" source="ART:AUGGI_BIDC.w3x" />
+		<Include type="all" source="ART:AUGGI_BIDX.w3x" />
+		<Include type="all" source="ART:AUGGI_BIDZ.w3x" />
+		<Include type="all" source="ART:AUGGI_BIFA.w3x" />
+		<Include type="all" source="ART:AUGGI_BIFB.w3x" />
+		<Include type="all" source="ART:AUGGI_BIFC.w3x" />
+		<Include type="all" source="ART:AUGGI_BIFD.w3x" />
+		<Include type="all" source="ART:AUGGI_BIFW.w3x" />
+		<Include type="all" source="ART:AUGGI_BIFX.w3x" />
+		<Include type="all" source="ART:AUGGI_BIFY.w3x" />
+		<Include type="all" source="ART:AUGGI_BIFZ.w3x" />
+		<Include type="all" source="ART:AUGGI_CDTA.w3x" />
+		<Include type="all" source="ART:AUGGI_CDTB.w3x" />
+		<Include type="all" source="ART:AUGGI_CHRA.w3x" />
+		<Include type="all" source="ART:AUGGI_CHRB.w3x" />
+		<Include type="all" source="ART:AUGGI_CHRC.w3x" />
+		<Include type="all" source="ART:AUGGI_CWRY.w3x" />
+		<Include type="all" source="ART:AUGGI_CWRZ.w3x" />
+		<Include type="all" source="ART:AUGGI_DTBA.w3x" />
+		<Include type="all" source="ART:AUGGI_DTBB.w3x" />
+		<Include type="all" source="ART:AUGGI_DTFA.w3x" />
+		<Include type="all" source="ART:AUGGI_DTFB.w3x" />
+		<Include type="all" source="ART:AUGGI_DTKA.w3x" />
+		<Include type="all" source="ART:AUGGI_DTKB.w3x" />
+		<Include type="all" source="ART:AUGGI_DTPA.w3x" />
+		<Include type="all" source="ART:AUGGI_DTPB.w3x" />
+		<Include type="all" source="ART:AUGGI_FLYA.w3x" />
+		<Include type="all" source="ART:AUGGI_GTPA.w3x" />
+		<Include type="all" source="ART:AUGGI_LNDA.w3x" />
+		<Include type="all" source="ART:AUGGI_MCNA.w3x" />
+		<Include type="all" source="ART:AUGGI_MCNB.w3x" />
+		<Include type="all" source="ART:AUGGI_MCNC.w3x" />
+		<Include type="all" source="ART:AUGGI_MCND.w3x" />
+		<Include type="all" source="ART:AUGGI_RNDA.w3x" />
+		<Include type="all" source="ART:AUGGI_RNDB.w3x" />
+		<Include type="all" source="ART:AUGGI_RUNA.w3x" />
+		<Include type="all" source="ART:AUGGI_RUNB.w3x" />
+		<Include type="all" source="ART:AUGGI_RUNC.w3x" />
+		<Include type="all" source="ART:AUGGI_SAIDA.w3x" />
+		<Include type="all" source="ART:AUGGI_SATA.w3x" />
+		<Include type="all" source="ART:AUGGI_SCDTA.w3x" />
+		<Include type="all" source="ART:AUGGI_SCDTB.w3x" />
+		<Include type="all" source="ART:AUGGI_SCWRY.w3x" />
+		<Include type="all" source="ART:AUGGI_SCWRZ.w3x" />
+		<Include type="all" source="ART:AUGGI_SDIA.w3x" />
+		<Include type="all" source="ART:AUGGI_SDTBA.w3x" />
+		<Include type="all" source="ART:AUGGI_SDTFA.w3x" />
+		<Include type="all" source="ART:AUGGI_SDTKA.w3x" />
+		<Include type="all" source="ART:AUGGI_SDTPA.w3x" />
+		<Include type="all" source="ART:AUGGI_SDVA.w3x" />
+		<Include type="all" source="ART:AUGGI_SFLYA.w3x" />
+		<Include type="all" source="ART:AUGGI_SGTA.w3x" />
+		<Include type="all" source="ART:AUGGI_SGTPA.w3x" />
+		<Include type="all" source="ART:AUGGI_SIDA.w3x" />
+		<Include type="all" source="ART:AUGGI_SLNDA.w3x" />
+		<Include type="all" source="ART:AUGGI_SLNDB.w3x" />
+		<Include type="all" source="ART:AUGGI_SMCNA.w3x" />
+		<Include type="all" source="ART:AUGGI_SMCNB.w3x" />
+		<Include type="all" source="ART:AUGGI_SMCNC.w3x" />
+		<Include type="all" source="ART:AUGGI_SMCND.w3x" />
+		<Include type="all" source="ART:AUGGI_SMVA.w3x" />
+		<Include type="all" source="ART:AUGGI_SRNDA.w3x" />
+		<Include type="all" source="ART:AUGGI_SWMA.w3x" />
+		<Include type="all" source="ART:AUGGI_SWMB.w3x" />
+		<Include type="all" source="ART:AUGGI_SWMC.w3x" />
+		<Include type="all" source="ART:AUGGI_SWPA.w3x" />
+		<Include type="all" source="ART:AUGGI_SWPB.w3x" />
+		<Include type="all" source="ART:AUGGI_WADA.w3x" />
 	</Includes>
 	<!-- r20q40 (T-30): Allied Guardian GI (RA2 YR). Copy of the r20q39 AlliedGI with the Guardian GI model (AUGGI_SKN / AUGGI_DEP_SKN), GI burst SMG,
 	     Rocket Launcher Mode toggle (F: immobile, can rotate, AlliedGGIRocketLauncher = Striker-VX x2 range / half volley interval, air + ground),
@@ -15,6 +103,7 @@
 	<GameObject
 		id="AlliedGuardianGI"
 		inheritFrom="BaseInfantry"
+		Scale="1.330"
 		SelectPortrait="Portrait_AlliedGuardianGI"
 		ButtonImage="Button_AlliedGuardianGI"
 		Side="Allies"
@@ -150,15 +239,37 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="FRONTCRUSHED USER_6">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SCDTA"
+						AnimationName="AUGGI_SCDTA"
 						AnimationMode="ONCE" />
+					<Script>
+						CurDrawableHideSubObjectPermanently("GGISHIELDS")
+					</Script>
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="FXDebrisLandDustSmall"
+						FollowBone="false" />
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="Soviet_ImpactMed_Sparks"
+						FollowBone="false" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="BACKCRUSHED USER_6">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SCDTB"
+						AnimationName="AUGGI_SCDTB"
 						AnimationMode="ONCE" />
+					<Script>
+						CurDrawableHideSubObjectPermanently("GGISHIELDS")
+					</Script>
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="FXDebrisLandDustSmall"
+						FollowBone="false" />
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="Soviet_ImpactMed_Sparks"
+						FollowBone="false" />
 				</AnimationState>
 
                 <!-- meta impact anims w/ riot shield -->
@@ -167,21 +278,21 @@
 					ConditionsYes="STUNNED_FLAILING USER_6"
 					StateName="STATE_stunned_flailing">
                     <Animation
-						AnimationName="AUAntiInfantryInfantry_SFLYA"
+						AnimationName="AUGGI_SFLYA"
 						AnimationMode="LOOP" />
                 </AnimationState>
                 <AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STUNNED_STANDING_UP USER_6">
                     <Animation
-						AnimationName="AUAntiInfantryInfantry_SGTPA"
+						AnimationName="AUGGI_SGTPA"
 						AnimationMode="ONCE" />
                 </AnimationState>
                 <AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STUNNED USER_6">
                     <Animation
-						AnimationName="AUAntiInfantryInfantry_SLNDA"
+						AnimationName="AUGGI_SLNDA"
 						AnimationMode="ONCE" />
                 </AnimationState>
 
@@ -191,21 +302,21 @@
 					ConditionsYes="STUNNED_FLAILING"
 					StateName="STATE_stunned_flailing">
                     <Animation
-						AnimationName="AUAntiInfantryInfantry_FLYA"
+						AnimationName="AUGGI_FLYA"
 						AnimationMode="LOOP" />
                 </AnimationState>
                 <AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STUNNED_STANDING_UP">
                     <Animation
-						AnimationName="AUAntiInfantryInfantry_GTPA"
+						AnimationName="AUGGI_GTPA"
 						AnimationMode="ONCE" />
                 </AnimationState>
                 <AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STUNNED">
                     <Animation
-						AnimationName="AUAntiInfantryInfantry_LNDA"
+						AnimationName="AUGGI_LNDA"
 						AnimationMode="ONCE" />
                 </AnimationState>
 
@@ -213,9 +324,20 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING SPLATTED USER_6">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SLNDA"
+						AnimationName="AUGGI_SLNDB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15" />
+					<Script>
+						CurDrawableHideSubObjectPermanently("GGISHIELDS")
+					</Script>
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="FXDebrisLandDustSmall"
+						FollowBone="false" />
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="Soviet_ImpactMed_Sparks"
+						FollowBone="false" />
 				</AnimationState>
 				
 				<!-- radiation death -->
@@ -225,6 +347,17 @@
 					<Animation
 						AnimationName="NPRadiation_WDIEA"
 						AnimationMode="ONCE" />
+					<Script>
+						CurDrawableHideSubObjectPermanently("GGISHIELDS")
+					</Script>
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="FXDebrisLandDustSmall"
+						FollowBone="false" />
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="Soviet_ImpactMed_Sparks"
+						FollowBone="false" />
 				</AnimationState>
 
 				<!-- radiation death -->
@@ -234,6 +367,17 @@
 					<Animation
 						AnimationName="NPRadiation_DIEA"
 						AnimationMode="ONCE" />
+					<Script>
+						CurDrawableHideSubObjectPermanently("GGISHIELDS")
+					</Script>
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="FXDebrisLandDustSmall"
+						FollowBone="false" />
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="Soviet_ImpactMed_Sparks"
+						FollowBone="false" />
 				</AnimationState>
 
 				<!-- sword death -->
@@ -241,8 +385,19 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING DEATH_4 USER_6">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SDTKA"
+						AnimationName="AUGGI_SDTKA"
 						AnimationMode="ONCE" />
+					<Script>
+						CurDrawableHideSubObjectPermanently("GGISHIELDS")
+					</Script>
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="FXDebrisLandDustSmall"
+						FollowBone="false" />
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="Soviet_ImpactMed_Sparks"
+						FollowBone="false" />
 				</AnimationState>		
 						
 				<!-- burning death. -->
@@ -250,12 +405,23 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING DEATH_3 USER_6">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SDTFA"
+						AnimationName="AUGGI_SDTFA"
 						AnimationMode="ONCE" />
+					<Script>
+						CurDrawableHideSubObjectPermanently("GGISHIELDS")
+					</Script>
 					<ParticleSysBone
 						BoneName="HIPS"
 						FXParticleSystemTemplate="InfantryFireDeath"
 						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="FXDebrisLandDustSmall"
+						FollowBone="false" />
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="Soviet_ImpactMed_Sparks"
+						FollowBone="false" />
 				</AnimationState>
 				
 				<!-- prism/laser death -->
@@ -263,8 +429,19 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING DEATH_2 USER_6">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SDTPA"
+						AnimationName="AUGGI_SDTPA"
 						AnimationMode="ONCE" />
+					<Script>
+						CurDrawableHideSubObjectPermanently("GGISHIELDS")
+					</Script>
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="FXDebrisLandDustSmall"
+						FollowBone="false" />
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="Soviet_ImpactMed_Sparks"
+						FollowBone="false" />
 				</AnimationState>
 
 				<!-- tesla death -->
@@ -274,10 +451,21 @@
 					<Animation
 						AnimationName="NPSkeleton_DIEA"
 						AnimationMode="ONCE" />
+					<Script>
+						CurDrawableHideSubObjectPermanently("GGISHIELDS")
+					</Script>
 						<ParticleSysBone
 						BoneName="HIPS"
 						FXParticleSystemTemplate="Soviet_TeslaDeath_Spark"
 						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="FXDebrisLandDustSmall"
+						FollowBone="false" />
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="Soviet_ImpactMed_Sparks"
+						FollowBone="false" />
 				</AnimationState>
 				
 				
@@ -286,8 +474,19 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING USER_6">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SDTBA"
+						AnimationName="AUGGI_SDTBA"
 						AnimationMode="ONCE" />
+					<Script>
+						CurDrawableHideSubObjectPermanently("GGISHIELDS")
+					</Script>
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="FXDebrisLandDustSmall"
+						FollowBone="false" />
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="Soviet_ImpactMed_Sparks"
+						FollowBone="false" />
 				</AnimationState>
 
 				<!-- dying when running -->
@@ -295,18 +494,29 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING_WASMOVING USER_6">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SRNDA"
+						AnimationName="AUGGI_SRNDA"
 						AnimationMode="ONCE" />
+					<Script>
+						CurDrawableHideSubObjectPermanently("GGISHIELDS")
+					</Script>
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="FXDebrisLandDustSmall"
+						FollowBone="false" />
+					<ParticleSysBone
+						BoneName="SHIELD"
+						FXParticleSystemTemplate="Soviet_ImpactMed_Sparks"
+						FollowBone="false" />
 				</AnimationState>
 				
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="AFFECTED_BY_EMP USER_6">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SCWRY"
+						AnimationName="AUGGI_SCWRY"
 						AnimationMode="LOOP" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SCWRZ"
+						AnimationName="AUGGI_SCWRZ"
 						AnimationMode="LOOP" />
 					<ParticleSysBone
 							BoneName="NONE"
@@ -324,7 +534,7 @@
 					ConditionsYes="LAUNCHED USER_6"
 					StateName="STATE_ParachuteLaunchShield">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SMCNA"
+						AnimationName="AUGGI_SMCNA"
 						AnimationMode="LOOP" />
 				</AnimationState>
 				<AnimationState
@@ -332,7 +542,7 @@
 					ConditionsYes="PARACHUTING USER_6"
 					StateName="STATE_Parachuting">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SMCNC"
+						AnimationName="AUGGI_SMCNC"
 						AnimationMode="LOOP" />
 					<Script>
 						Prev = CurDrawablePrevAnimationState()
@@ -345,14 +555,14 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_toParachutingShield" >
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SMCNB"
+						AnimationName="AUGGI_SMCNB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_fromParachutingShield" >
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SMCND"
+						AnimationName="AUGGI_SMCND"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -362,7 +572,7 @@
 					ConditionsYes="LAUNCHED"
 					StateName="STATE_ParachuteLaunch">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_MCNA"
+						AnimationName="AUGGI_MCNA"
 						AnimationMode="LOOP" />
 				</AnimationState>
 				<AnimationState
@@ -370,7 +580,7 @@
 					ConditionsYes="PARACHUTING"
 					StateName="STATE_Parachuting">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_MCNC"
+						AnimationName="AUGGI_MCNC"
 						AnimationMode="LOOP" />
 					<Script>
 						Prev = CurDrawablePrevAnimationState()
@@ -383,14 +593,14 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_toParachuting" >
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_MCNB"
+						AnimationName="AUGGI_MCNB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_fromParachuting" >
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_MCND"
+						AnimationName="AUGGI_MCND"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -405,162 +615,420 @@
 					ConditionsYes="MOVING FIRING_A USER_6"
 					StateName="STATE_GIDeployed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUGGI_SAIDA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="5" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_bored"
+						or Prev == "STATE_SelectedPose"
+						or Prev == "STATE_Suppressed"
+						or Prev == "STATE_GIMoving"
+						or Prev == "STATE_GIMovingFiring"
+						or Prev == "STATE_GIFiring"
+						or Prev == "STATE_GICelebrating"
+						or Prev == "STATE_OverWater"
+						or Prev == "STATE_GIWaterEngaged" then
+						CurDrawableSetTransitionAnimState("TRANS_SelectedToShieldSelected")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="MOVING FIRING_B USER_6"
 					StateName="STATE_GIDeployed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUGGI_SAIDA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="5" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_bored"
+						or Prev == "STATE_SelectedPose"
+						or Prev == "STATE_Suppressed"
+						or Prev == "STATE_GIMoving"
+						or Prev == "STATE_GIMovingFiring"
+						or Prev == "STATE_GIFiring"
+						or Prev == "STATE_GICelebrating"
+						or Prev == "STATE_OverWater"
+						or Prev == "STATE_GIWaterEngaged" then
+						CurDrawableSetTransitionAnimState("TRANS_SelectedToShieldSelected")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SUPPRESSED MOVING USER_6"
 					StateName="STATE_GIDeployed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUGGI_SAIDA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="5" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_bored"
+						or Prev == "STATE_SelectedPose"
+						or Prev == "STATE_Suppressed"
+						or Prev == "STATE_GIMoving"
+						or Prev == "STATE_GIMovingFiring"
+						or Prev == "STATE_GIFiring"
+						or Prev == "STATE_GICelebrating"
+						or Prev == "STATE_OverWater"
+						or Prev == "STATE_GIWaterEngaged" then
+						CurDrawableSetTransitionAnimState("TRANS_SelectedToShieldSelected")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SUPPRESSED USING_WEAPON_A USER_6"
 					StateName="STATE_GIDeployed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUGGI_SAIDA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="5" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_bored"
+						or Prev == "STATE_SelectedPose"
+						or Prev == "STATE_Suppressed"
+						or Prev == "STATE_GIMoving"
+						or Prev == "STATE_GIMovingFiring"
+						or Prev == "STATE_GIFiring"
+						or Prev == "STATE_GICelebrating"
+						or Prev == "STATE_OverWater"
+						or Prev == "STATE_GIWaterEngaged" then
+						CurDrawableSetTransitionAnimState("TRANS_SelectedToShieldSelected")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SUPPRESSED USING_WEAPON_B USER_6"
 					StateName="STATE_GIDeployed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUGGI_SAIDA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="5" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_bored"
+						or Prev == "STATE_SelectedPose"
+						or Prev == "STATE_Suppressed"
+						or Prev == "STATE_GIMoving"
+						or Prev == "STATE_GIMovingFiring"
+						or Prev == "STATE_GIFiring"
+						or Prev == "STATE_GICelebrating"
+						or Prev == "STATE_OverWater"
+						or Prev == "STATE_GIWaterEngaged" then
+						CurDrawableSetTransitionAnimState("TRANS_SelectedToShieldSelected")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SUPPRESSED USER_6"
 					StateName="STATE_GIDeployed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUGGI_SAIDA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="5" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_bored"
+						or Prev == "STATE_SelectedPose"
+						or Prev == "STATE_Suppressed"
+						or Prev == "STATE_GIMoving"
+						or Prev == "STATE_GIMovingFiring"
+						or Prev == "STATE_GIFiring"
+						or Prev == "STATE_GICelebrating"
+						or Prev == "STATE_OverWater"
+						or Prev == "STATE_GIWaterEngaged" then
+						CurDrawableSetTransitionAnimState("TRANS_SelectedToShieldSelected")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="FIRING_A USER_6"
 					StateName="STATE_GIDeployed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUGGI_SAIDA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="5" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_bored"
+						or Prev == "STATE_SelectedPose"
+						or Prev == "STATE_Suppressed"
+						or Prev == "STATE_GIMoving"
+						or Prev == "STATE_GIMovingFiring"
+						or Prev == "STATE_GIFiring"
+						or Prev == "STATE_GICelebrating"
+						or Prev == "STATE_OverWater"
+						or Prev == "STATE_GIWaterEngaged" then
+						CurDrawableSetTransitionAnimState("TRANS_SelectedToShieldSelected")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="FIRING_B USER_6"
 					StateName="STATE_GIDeployed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUGGI_SAIDA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="5" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_bored"
+						or Prev == "STATE_SelectedPose"
+						or Prev == "STATE_Suppressed"
+						or Prev == "STATE_GIMoving"
+						or Prev == "STATE_GIMovingFiring"
+						or Prev == "STATE_GIFiring"
+						or Prev == "STATE_GICelebrating"
+						or Prev == "STATE_OverWater"
+						or Prev == "STATE_GIWaterEngaged" then
+						CurDrawableSetTransitionAnimState("TRANS_SelectedToShieldSelected")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="PREATTACK_A USER_6"
 					StateName="STATE_GIDeployed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUGGI_SAIDA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="5" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_bored"
+						or Prev == "STATE_SelectedPose"
+						or Prev == "STATE_Suppressed"
+						or Prev == "STATE_GIMoving"
+						or Prev == "STATE_GIMovingFiring"
+						or Prev == "STATE_GIFiring"
+						or Prev == "STATE_GICelebrating"
+						or Prev == "STATE_OverWater"
+						or Prev == "STATE_GIWaterEngaged" then
+						CurDrawableSetTransitionAnimState("TRANS_SelectedToShieldSelected")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="PREATTACK_B USER_6"
 					StateName="STATE_GIDeployed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUGGI_SAIDA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="5" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_bored"
+						or Prev == "STATE_SelectedPose"
+						or Prev == "STATE_Suppressed"
+						or Prev == "STATE_GIMoving"
+						or Prev == "STATE_GIMovingFiring"
+						or Prev == "STATE_GIFiring"
+						or Prev == "STATE_GICelebrating"
+						or Prev == "STATE_OverWater"
+						or Prev == "STATE_GIWaterEngaged" then
+						CurDrawableSetTransitionAnimState("TRANS_SelectedToShieldSelected")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="RELOADING_A USER_6"
 					StateName="STATE_GIDeployed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUGGI_SAIDA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="5" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_bored"
+						or Prev == "STATE_SelectedPose"
+						or Prev == "STATE_Suppressed"
+						or Prev == "STATE_GIMoving"
+						or Prev == "STATE_GIMovingFiring"
+						or Prev == "STATE_GIFiring"
+						or Prev == "STATE_GICelebrating"
+						or Prev == "STATE_OverWater"
+						or Prev == "STATE_GIWaterEngaged" then
+						CurDrawableSetTransitionAnimState("TRANS_SelectedToShieldSelected")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="RELOADING_B USER_6"
 					StateName="STATE_GIDeployed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUGGI_SAIDA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="5" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_bored"
+						or Prev == "STATE_SelectedPose"
+						or Prev == "STATE_Suppressed"
+						or Prev == "STATE_GIMoving"
+						or Prev == "STATE_GIMovingFiring"
+						or Prev == "STATE_GIFiring"
+						or Prev == "STATE_GICelebrating"
+						or Prev == "STATE_OverWater"
+						or Prev == "STATE_GIWaterEngaged" then
+						CurDrawableSetTransitionAnimState("TRANS_SelectedToShieldSelected")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="ATTACKING USER_6"
 					StateName="STATE_GIDeployed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUGGI_SAIDA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="5" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_bored"
+						or Prev == "STATE_SelectedPose"
+						or Prev == "STATE_Suppressed"
+						or Prev == "STATE_GIMoving"
+						or Prev == "STATE_GIMovingFiring"
+						or Prev == "STATE_GIFiring"
+						or Prev == "STATE_GICelebrating"
+						or Prev == "STATE_OverWater"
+						or Prev == "STATE_GIWaterEngaged" then
+						CurDrawableSetTransitionAnimState("TRANS_SelectedToShieldSelected")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="MOVING USER_6"
 					StateName="STATE_GIDeployed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUGGI_SAIDA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="5" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_bored"
+						or Prev == "STATE_SelectedPose"
+						or Prev == "STATE_Suppressed"
+						or Prev == "STATE_GIMoving"
+						or Prev == "STATE_GIMovingFiring"
+						or Prev == "STATE_GIFiring"
+						or Prev == "STATE_GICelebrating"
+						or Prev == "STATE_OverWater"
+						or Prev == "STATE_GIWaterEngaged" then
+						CurDrawableSetTransitionAnimState("TRANS_SelectedToShieldSelected")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="HIT_REACTION USER_6"
 					StateName="STATE_GIDeployed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUGGI_SAIDA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="5" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_bored"
+						or Prev == "STATE_SelectedPose"
+						or Prev == "STATE_Suppressed"
+						or Prev == "STATE_GIMoving"
+						or Prev == "STATE_GIMovingFiring"
+						or Prev == "STATE_GIFiring"
+						or Prev == "STATE_GICelebrating"
+						or Prev == "STATE_OverWater"
+						or Prev == "STATE_GIWaterEngaged" then
+						CurDrawableSetTransitionAnimState("TRANS_SelectedToShieldSelected")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="EMOTION_CELEBRATING USER_6"
 					StateName="STATE_GIDeployed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUGGI_SAIDA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="5" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_bored"
+						or Prev == "STATE_SelectedPose"
+						or Prev == "STATE_Suppressed"
+						or Prev == "STATE_GIMoving"
+						or Prev == "STATE_GIMovingFiring"
+						or Prev == "STATE_GIFiring"
+						or Prev == "STATE_GICelebrating"
+						or Prev == "STATE_OverWater"
+						or Prev == "STATE_GIWaterEngaged" then
+						CurDrawableSetTransitionAnimState("TRANS_SelectedToShieldSelected")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SELECTED USER_6"
 					StateName="STATE_GIDeployed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUGGI_SAIDA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="5" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_Parachuting" then
+						CurDrawableSetTransitionAnimState("TRANS_fromParachutingShield")
+						end
+						if Prev == "STATE_bored"
+						or Prev == "STATE_SelectedPose"
+						or Prev == "STATE_Suppressed"
+						or Prev == "STATE_GIMoving"
+						or Prev == "STATE_GIMovingFiring"
+						or Prev == "STATE_GIFiring"
+						or Prev == "STATE_GICelebrating"
+						or Prev == "STATE_OverWater"
+						or Prev == "STATE_GIWaterEngaged" then
+						CurDrawableSetTransitionAnimState("TRANS_SelectedToShieldSelected")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="USER_6"
 					StateName="STATE_GIDeployed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUGGI_SAIDA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="5" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_Parachuting" then
+						CurDrawableSetTransitionAnimState("TRANS_fromParachutingShield")
+						end
+						if Prev == "STATE_bored"
+						or Prev == "STATE_SelectedPose"
+						or Prev == "STATE_Suppressed"
+						or Prev == "STATE_GIMoving"
+						or Prev == "STATE_GIMovingFiring"
+						or Prev == "STATE_GIFiring"
+						or Prev == "STATE_GICelebrating"
+						or Prev == "STATE_OverWater"
+						or Prev == "STATE_GIWaterEngaged" then
+						CurDrawableSetTransitionAnimState("TRANS_SelectedToShieldSelected")
+						end
+					</Script>
 				</AnimationState>
 				
 				
@@ -572,14 +1040,14 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="FRONTCRUSHED">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_CDTA"
+						AnimationName="AUGGI_CDTA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="BACKCRUSHED">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_CDTB"
+						AnimationName="AUGGI_CDTB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -606,10 +1074,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING DEATH_4">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_DTKA"
+						AnimationName="AUGGI_DTKA"
 						AnimationMode="ONCE" />
 						<Animation
-						AnimationName="AUAntiInfantryInfantry_DTKB"
+						AnimationName="AUGGI_DTKB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -618,10 +1086,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING DEATH_3">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_DTFA"
+						AnimationName="AUGGI_DTFA"
 						AnimationMode="ONCE" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_DTFB"
+						AnimationName="AUGGI_DTFB"
 						AnimationMode="ONCE" />
 					<ParticleSysBone
 						BoneName="HIPS"
@@ -634,10 +1102,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING DEATH_2">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_DTPA"
+						AnimationName="AUGGI_DTPA"
 						AnimationMode="ONCE" />
 						<Animation
-						AnimationName="AUAntiInfantryInfantry_DTPB"
+						AnimationName="AUGGI_DTPB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 
@@ -659,10 +1127,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING_WASMOVING">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_RNDA"
+						AnimationName="AUGGI_RNDA"
 						AnimationMode="ONCE" />
 						<Animation
-						AnimationName="AUAntiInfantryInfantry_RNDB"
+						AnimationName="AUGGI_RNDB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 						
@@ -672,91 +1140,91 @@
 					AllowRepeatInRandomPick="true"
 					StateName="STATE_bored">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIDA"
+						AnimationName="AUGGI_BIDA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="7"
 						AnimationPriority="100"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIDB"
+						AnimationName="AUGGI_BIDB"
 						AnimationMode="ONCE"
 						AnimationPriority="100"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIDC"
+						AnimationName="AUGGI_BIDC"
 						AnimationMode="ONCE"
 						AnimationPriority="100"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIFA"
+						AnimationName="AUGGI_BIFA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIFB"
+						AnimationName="AUGGI_BIFB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIFC"
+						AnimationName="AUGGI_BIFC"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIFD"
+						AnimationName="AUGGI_BIFD"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" 
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"/>
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIDX"
+						AnimationName="AUGGI_BIDX"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="100" 
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"/>
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIDZ"
+						AnimationName="AUGGI_BIDZ"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="100" 
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"/>
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIFZ"
+						AnimationName="AUGGI_BIFZ"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" 
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"/>
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIFW"
+						AnimationName="AUGGI_BIFW"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" 
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"/>
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIFX"
+						AnimationName="AUGGI_BIFX"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" 
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"/>
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIFY"
+						AnimationName="AUGGI_BIFY"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" 
@@ -769,11 +1237,12 @@
 							CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
 							elseif Prev == "STATE_SelectedPose" then
 							CurDrawableSetTransitionAnimState("TRANS_SelectedToIdle")
-							elseif Prev == "STATE_stunned_flailing" then
-							CurDrawableSetTransitionAnimState("STATE_stunned_landing")
 							end
 							if Prev == "STATE_Parachuting" then
 							CurDrawableSetTransitionAnimState("TRANS_fromParachuting")
+							end
+							if Prev == "STATE_GIDeployed" then
+							CurDrawableSetTransitionAnimState("TRANS_ShieldSelectedToSelected")
 							end
 						</Script>
 				</AnimationState>
@@ -783,7 +1252,7 @@
 					ConditionsYes="SUPPRESSED DYING"
 					StateName="STATE_Suppressed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SDIA"
+						AnimationName="AUGGI_SDIA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 
@@ -791,7 +1260,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING SPLATTED">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_LNDA"
+						AnimationName="AUGGI_LNDA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15" />
 				</AnimationState>
@@ -799,11 +1268,11 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_DTBA"
+						AnimationName="AUGGI_DTBA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_DTBB"
+						AnimationName="AUGGI_DTBB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15" />
 				</AnimationState>
@@ -812,10 +1281,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="AFFECTED_BY_EMP">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_CWRY"
+						AnimationName="AUGGI_CWRY"
 						AnimationMode="LOOP" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_CWRZ"
+						AnimationName="AUGGI_CWRZ"
 						AnimationMode="LOOP" />
 					<ParticleSysBone
 							BoneName="NONE"
@@ -833,15 +1302,16 @@
 					StateName="STATE_Suppressed"
 					Flags="RANDOMSTART">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SMVA"
-						AnimationMode="LOOP" />
+						AnimationName="AUGGI_SMVA"
+						AnimationMode="LOOP"
+						Distance="16" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SUPPRESSED USING_WEAPON_A"
 					StateName="STATE_Suppressed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SATA"
+						AnimationName="AUGGI_SATA"
 						AnimationMode="LOOP" />
 				</AnimationState>
 				
@@ -851,7 +1321,7 @@
 					Flags="RESTART_ANIM_WHEN_COMPLETE"
 					StateName="STATE_Suppressed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SIDA"
+						AnimationName="AUGGI_SIDA"
 						AnimationMode="ONCE" />
 				
 
@@ -866,7 +1336,7 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_toSuppressed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SDVA"
+						AnimationName="AUGGI_SDVA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
@@ -874,17 +1344,10 @@
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_TRANSITION"
-					StateName="TRANS_fromSuppressed"
-					Flags="START_FRAME_LAST">
+					StateName="TRANS_fromSuppressed">
 					<!-- should this be AUAntiInfantryInfantry_GTA?-->
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_GTPA"
-						AnimationMode="ONCE"
-						AnimationBlendTime="15"
-						AnimationSpeedFactorMin="0.8"
-						AnimationSpeedFactorMax="1.2" />
-					<Animation
-						AnimationName="AUAntiInfantryInfantry_GTPB"
+						AnimationName="AUGGI_SGTA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
@@ -896,27 +1359,28 @@
 					ConditionsYes="MOVING OVER_WATER"
 					StateName="STATE_OverWater">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SWMB"
+						AnimationName="AUGGI_SWMB"
 						AnimationMode="LOOP" />
-          <ParticleSysBone
-            BoneName="None"
-            FXParticleSystemTemplate="InfantryWaterWake"
-            FollowBone="false" />          
 						<Script>
 						Prev = CurDrawablePrevAnimationState()
 						if Prev ~= "STATE_OverWater" and Prev ~= "TRANS_ToWater"  then
 						CurDrawableSetTransitionAnimState("TRANS_ToWater")
 						end
 					</Script>
+          <ParticleSysBone
+            BoneName="None"
+            FXParticleSystemTemplate="InfantryWaterWake"
+            FollowBone="false" />          
 				</AnimationState>
 				
 				
 				
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="ENGAGED OVER_WATER">
+					ConditionsYes="ENGAGED OVER_WATER"
+					StateName="STATE_GIWaterEngaged">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_WADA"
+						AnimationName="AUGGI_WADA"
 						AnimationMode="LOOP" />
           <ParticleSysBone
             BoneName="None"
@@ -930,46 +1394,51 @@
 					Flags="RESTART_ANIM_WHEN_COMPLETE"
 					StateName="STATE_OverWater">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_WADA"
+						AnimationName="AUGGI_WADA"
 						AnimationMode="LOOP" />
           <ParticleSysBone
             BoneName="None"
             FXParticleSystemTemplate="SmallShipWakeIdle"
             FollowBone="false" />          
-					<!--Script>
-						Prev = CurDrawablePrevAnimationState()
-						if Prev == "STATE_WaterBored" then
-						CurDrawableSetTransitionAnimState("TRANS_WaterBoredToSelected")
-						end
-					</Script-->
 				</AnimationState>
 				
 			  <AnimationState
 					  ParseCondStateType="PARSE_NORMAL"
 					  ConditionsYes="MOVING FIRING_A"
+					  StateName="STATE_GIMovingFiring"
 					  Flags="RANDOMSTART">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_ATRA"
+						AnimationName="AUGGI_ATRA"
 						AnimationMode="LOOP"
 						Distance="75" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
+						end
+						if Prev == "STATE_GIDeployed" then
+						CurDrawableSetTransitionAnimState("TRANS_ShieldSelectedToSelected")
+						end
+					</Script>
 				</AnimationState>
 			
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="MOVING"
+					StateName="STATE_GIMoving"
 					Flags="RANDOMSTART">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_RUNA"
+						AnimationName="AUGGI_RUNA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="10"
 						Distance="40" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_RUNB"
+						AnimationName="AUGGI_RUNB"
 						AnimationMode="LOOP"
 						AnimationBlendTime="10"
 						Distance="40" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_RUNC"
+						AnimationName="AUGGI_RUNC"
 						AnimationMode="LOOP"
 						AnimationBlendTime="10"
 						Distance="40" />
@@ -978,59 +1447,85 @@
 						if Prev == "STATE_OverWater" or Prev == "TRANS_ToWater" then
 						CurDrawableSetTransitionAnimState("TRANS_FromWater")
 						end
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
+						end
+						if Prev == "STATE_GIDeployed" then
+						CurDrawableSetTransitionAnimState("TRANS_ShieldSelectedToSelected")
+						end
 					</Script>
 				</AnimationState>
 				<!-- r20q39: Peacekeeper RELOADING_A / PREATTACK_A (shotgun pump RLDA) removed: the GI SMG reloads its 3-round clip every 0.5s -->
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="FIRING_A"
+					StateName="STATE_GIFiring"
 					Flags="RESTART_ANIM_WHEN_COMPLETE">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_ATKA"
+						AnimationName="AUGGI_ATKA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="5" />
 <!--
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_ATKB"
+						AnimationName="AUGGI_ATKB"
 						AnimationMode="ONCE" 
 						AnimationBlendTime="5"/>
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_ATKC"
+						AnimationName="AUGGI_ATKC"
 						AnimationMode="ONCE"
 						AnimationBlendTime="5" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_ATKD"
+						AnimationName="AUGGI_ATKD"
 						AnimationMode="ONCE"
 						AnimationBlendTime="5" />
 -->
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
+						end
+						if Prev == "STATE_GIDeployed" then
+						CurDrawableSetTransitionAnimState("TRANS_ShieldSelectedToSelected")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
         			ParseCondStateType="PARSE_NORMAL"
         			ConditionsYes="ATTACKING"
         			StateName="STATE_SelectedPose">
 					<Animation
-          				AnimationName="AUAntiInfantryInfantry_ATKA"
+          				AnimationName="AUGGI_ATKA"
 						AnimationMode="MANUAL" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
+						end
+						if Prev == "STATE_GIDeployed" then
+						CurDrawableSetTransitionAnimState("TRANS_ShieldSelectedToSelected")
+						end
+					</Script>
 				</AnimationState>
 
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="EMOTION_CELEBRATING"
+					StateName="STATE_GICelebrating"
 					Flags="RESTART_ANIM_WHEN_COMPLETE" >
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_CHRA"
+						AnimationName="AUGGI_CHRA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_CHRB"
+						AnimationName="AUGGI_CHRB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_CHRC"
+						AnimationName="AUGGI_CHRC"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
@@ -1043,7 +1538,7 @@
 					StateName="STATE_SelectedPose"
 					Flags="RESTART_ANIM_WHEN_COMPLETE" >
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUGGI_AIDA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="100"
@@ -1051,70 +1546,70 @@
 						AnimationSpeedFactorMax="1.2" />
 
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIFA"
+						AnimationName="AUGGI_AIFA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIFB"
+						AnimationName="AUGGI_AIFB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15" 
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIFC"
+						AnimationName="AUGGI_AIFC"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIFD"
+						AnimationName="AUGGI_AIFD"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDX"
+						AnimationName="AUGGI_AIDX"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="100"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDZ"
+						AnimationName="AUGGI_AIDZ"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="100"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIFW"
+						AnimationName="AUGGI_AIFW"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIFX"
+						AnimationName="AUGGI_AIFX"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIFY"
+						AnimationName="AUGGI_AIFY"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIFZ"
+						AnimationName="AUGGI_AIFZ"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
@@ -1124,12 +1619,16 @@
 						Prev = CurDrawablePrevAnimationState()
 						if Prev == "STATE_bored" then
 						CurDrawableSetTransitionAnimState("TRANS_IdleToSelected")
-						elseif Prev == "STATE_ShieldSelectedPose" then
-						CurDrawableSetTransitionAnimState("TRANS_ShieldSelectedToSelected")
 						end
 						Prev = CurDrawablePrevAnimationState()
 						if Prev == "STATE_Parachuting" then
 						CurDrawableSetTransitionAnimState("TRANS_fromParachuting")
+						end
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
+						end
+						if Prev == "STATE_GIDeployed" then
+						CurDrawableSetTransitionAnimState("TRANS_ShieldSelectedToSelected")
 						end
 					</Script>
 				</AnimationState>
@@ -1138,13 +1637,13 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_IdleToSelected">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BATA"
+						AnimationName="AUGGI_BATA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.9"
 						AnimationSpeedFactorMax="1.1" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BATB"
+						AnimationName="AUGGI_BATB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.9"
@@ -1154,14 +1653,14 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_SelectedToIdle">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_ABTA"
+						AnimationName="AUGGI_ABTA"
 						AnimationMode="ONCE"
 						AnimationPriority="80"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.9"
 						AnimationSpeedFactorMax="1.1" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_ABTB"
+						AnimationName="AUGGI_ABTB"
 						AnimationMode="ONCE"
 						AnimationPriority="80"
 						AnimationBlendTime="15"
@@ -1173,7 +1672,7 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_ToWater">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SWMA"
+						AnimationName="AUGGI_SWMA"
 						AnimationMode="ONCE" />
 					<Script>
 						CurDrawablePlaySound("SOV_Commando_WaterSplash")
@@ -1184,7 +1683,7 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_FromWater">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SWMC"
+						AnimationName="AUGGI_SWMC"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -1193,7 +1692,7 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_SelectedToShieldSelected">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SWPB"
+						AnimationName="AUGGI_SWPB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="0" />
 				</AnimationState>
@@ -1202,7 +1701,7 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_ShieldSelectedToSelected">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SWPA"
+						AnimationName="AUGGI_SWPA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="0" />
 				</AnimationState>
@@ -1391,32 +1890,33 @@
 			</ModelConditionAudioLoopClientBehavior>
 			<AnimationSoundClientBehavior
 				id="ModuleTag_ASCB">
-				<Sound Sound="SOV_Bear_ParachuteOpen" Animation="AUAntiInfantryInfantry_SMCNB" Frame="3" />
-				<Sound Sound="SOV_Bear_ParachuteOpen" Animation="AUAntiInfantryInfantry_MCNB" Frame="3" />
+				<Sound Sound="SOV_Bear_ParachuteOpen" Animation="AUGGI_SMCNB" Frame="3" />
+				<Sound Sound="SOV_Bear_ParachuteOpen" Animation="AUGGI_MCNB" Frame="3" />
 
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_CDTA" Frame="2" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_CDTB" Frame="1" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTBA" Frame="2" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTBB" Frame="0" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTFA" Frame="11" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTFB" Frame="27" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTKA" Frame="4" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTKB" Frame="3" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTPA" Frame="2" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTPB" Frame="1" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_LNDA" Frame="6" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_MCND" Frame="5" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_RNDA" Frame="3" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_RNDB" Frame="0" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SCDTA" Frame="0" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SCDTB" Frame="3" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SDTBA" Frame="6" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SDTFA" Frame="5" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SDTKA" Frame="8" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SDTPA" Frame="7" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SLNDA" Frame="9" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SMCND" Frame="5" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SRNDA" Frame="4" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_CDTA" Frame="2" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_CDTB" Frame="1" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_DTBA" Frame="2" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_DTBB" Frame="0" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_DTFA" Frame="11" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_DTFB" Frame="27" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_DTKA" Frame="4" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_DTKB" Frame="3" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_DTPA" Frame="2" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_DTPB" Frame="1" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_LNDA" Frame="6" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_MCND" Frame="5" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_RNDA" Frame="3" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_RNDB" Frame="0" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_SCDTA" Frame="10" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_SCDTB" Frame="11" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_SDTBA" Frame="19" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_SDTFA" Frame="147" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_SDTKA" Frame="30" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_SDTPA" Frame="77" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_SLNDA" Frame="9" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_SLNDB" Frame="6" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_SMCND" Frame="5" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUGGI_SRNDA" Frame="37" />
 			</AnimationSoundClientBehavior>
 		</ClientBehaviors>
 		<Geometry

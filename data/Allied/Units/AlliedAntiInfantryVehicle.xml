@@ -670,6 +670,8 @@
 					ID="5"
 					AutoChooseWeapon="false">
 					<Weapon Template="BF_PistolWeapon" Upgrade="Uprade_IFV_GoldenGun" Ordering="PRIMARY_WEAPON"/>
+					<!-- Allied Sniper rider: spy fortress gun with range 360 (own ordering so it can fire alongside a Spy rider) -->
+					<Weapon Template="BF_SniperWeapon" Upgrade="Uprade_IFV_Sniper" Ordering="QUINARY_WEAPON"/>
 					<Weapon Template="BF_CommandoPistolWeapon" Upgrade="Uprade_IFV_Pistol" Ordering="SECONDARY_WEAPON"/>
 					<Weapon Template="BF_SovietCommandoSniperRifle" Upgrade="Uprade_IFV_SovietCommando" Ordering="TERTIARY_WEAPON"/>
 					<Weapon Template="AAAVT1_JapanInfiltrationShiruken" Upgrade="Uprade_IFV_Shuriken" Ordering="QUATERNARY_WEAPON"/>
@@ -756,6 +758,13 @@
 				StatusToSet="REPAIR_ALLIES_WHEN_IDLE">
 				<TriggeredBy>Uprade_IFV_Repair</TriggeredBy>
 			</StatusBitsUpgrade>
+
+			<!-- Allied Sniper inside: vision raised to 360 (only while Uprade_IFV_Sniper is present) -->
+			<AttributeModifierUpgrade
+				id="ModuleTag_SniperRiderVision"
+				AttributeModifier="AttributeModifier_AlliedSniperRiderVision200">
+				<TriggeredBy>Uprade_IFV_Sniper</TriggeredBy>
+			</AttributeModifierUpgrade>
 			<LiftObjectUpdate
 				id="ModuleTag_PsyonicCrushLiftUpdate"
 				CrusherModifiesVelocity="false"

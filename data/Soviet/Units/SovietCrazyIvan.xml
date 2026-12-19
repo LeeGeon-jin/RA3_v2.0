@@ -19,384 +19,6 @@
 			type="all"
 			source="ART:SUCrazyIvan_SKN.w3x" />
 		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_BIDA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_DTBA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_RUNA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_AIDA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_ATKA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_BATA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_ABTB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_ABTA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_AIDB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_AIFA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_AIFB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_AIFC.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_AIFD.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_BATB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_BIDB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_BIDC.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_BIFA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_BIFB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_BIFC.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_BIFD.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_CHRA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_CHRB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_CHRC.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_DTBB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_DTFA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_DTFB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_DTKA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_DTKB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_DTPA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_DTPB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_DTSA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_GTPA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_RUNB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_RUNC.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_SATA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_SDVA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_SGTA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_SIDA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_SMVA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MAIDA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MAIDB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MAIFA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MAIFB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MAIFC.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MAIFD.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MATKA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MBATA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MBIDA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MBIDB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MBIDC.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MBIFA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MBIFB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MBIFC.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MBIFD.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MCHRA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MDTBA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MDTBB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MDTFA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MDTFB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MDTKA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MDTKB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MDTPA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MDTPB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MGTPA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MRUNA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MRUNB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MRUNC.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_SWPA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_SWPB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MCDTA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MCDTB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MFLYA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MLNDA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_CDTA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_CDTB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_FLYA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_LNDA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_SDIA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MCNA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MCNB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MCNC.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MCND.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MMCNA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MMCNB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MMCNC.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MMCND.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_BITD.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_SLTA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_SLTB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_SLTC.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MBITD.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_AIFW.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_AIFX.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_AIFY.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_AIFZ.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_ATKB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_ATKC.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_ATKD.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_BIFW.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_BIFX.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_BIFY.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_BIFZ.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_CWRY.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_CWRZ.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MAIFW.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MAIFX.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MAIFY.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MAIFZ.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MATKB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MBIFW.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MBIFX.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MBIFY.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MBIFZ.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MCWRY.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MCWRZ.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_ATRA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_ATRB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MATRA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MATRB.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_MRNDA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_RNDA.w3x" />
-			<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_SWMA.w3x" />
-						<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_SWMB.w3x" />
-						<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_SWMC.w3x" />
-						<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_WADA.w3x" />
-		<Include
-			type="reference"
-			source="ART:SUAntiInfantryInfantry_RNDB.w3x" />
-		<Include
 			type="all"
 			source="ART:FXTracerHeroic.xml" />
 		<Include
@@ -409,11 +31,138 @@
 		<Include
 			type="instance"
 			source="DATA:BaseObjects/BaseInfantry.xml" />
+			<Include type="all" source="ART:SUCrazyIvan_SKL.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_ABTA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_ABTB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_AIDA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_AIDB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_AIFA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_AIFB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_AIFC.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_AIFD.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_AIFW.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_AIFX.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_AIFY.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_AIFZ.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_ATKA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_ATKB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_ATKC.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_ATKD.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_ATRA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_ATRB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_BATA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_BATB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_BIDA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_BIDB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_BIDC.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_BIFA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_BIFB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_BIFC.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_BIFD.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_BIFW.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_BIFX.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_BIFY.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_BIFZ.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_BITD.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_CDTA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_CDTB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_CHRA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_CHRB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_CHRC.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_CWRY.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_CWRZ.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_DTBA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_DTBB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_DTFA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_DTFB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_DTKA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_DTKB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_DTPA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_DTPB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_DTSA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_FLYA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_GTPA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_LNDA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MAIDA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MAIDB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MAIFA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MAIFB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MAIFC.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MAIFD.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MAIFW.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MAIFX.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MAIFY.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MAIFZ.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MATKA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MATKB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MATRA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MATRB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MBATA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MBIDA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MBIDB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MBIDC.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MBIFA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MBIFB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MBIFC.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MBIFD.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MBIFW.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MBIFX.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MBIFY.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MBIFZ.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MBITD.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MCDTA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MCDTB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MCHRA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MCNA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MCNB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MCNC.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MCND.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MCWRY.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MCWRZ.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MDTBA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MDTBB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MDTFA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MDTFB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MDTKA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MDTKB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MDTPA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MDTPB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MFLYA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MGTPA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MLNDA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MMCNA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MMCNB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MMCNC.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MMCND.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MRNDA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MRUNA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MRUNB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_MRUNC.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_RNDA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_RNDB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_RUNA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_RUNB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_RUNC.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_SATA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_SDIA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_SDVA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_SGTA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_SIDA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_SLTA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_SLTB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_SLTC.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_SMVA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_SWMA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_SWMB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_SWMC.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_SWPA.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_SWPB.w3x" />
+		<Include type="all" source="ART:SUCrazyIvan_WADA.w3x" />
 	</Includes>
 	<GameObject
 		id="SovietCrazyIvan"
 		inheritFrom="BaseInfantry"
-		Scale="1.035"
+		Scale="1.128"
 		SelectPortrait="Portrait_SovietCrazyIvan"
 		ButtonImage="Button_SovietCrazyIvan"
 		Side="Soviet"
@@ -530,41 +279,59 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="FIRING_OR_PREATTACK_A USER_5">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MATKA"
+						AnimationName="SUCrazyIvan_MATKA"
 						AnimationMode="ONCE"
-						AnimationSpeedFactorMin="2.0"
-						AnimationSpeedFactorMax="2.0" />
+						AnimationSpeedFactorMin="7.333"
+						AnimationSpeedFactorMax="7.333" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="MOVING FIRING_A USER_5"
 					Flags="RANDOMSTART">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MRUNA"
+						AnimationName="SUCrazyIvan_MRUNA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="15"
 						Distance="40" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="ATTACKING USER_5">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MAIDA"
+						AnimationName="SUCrazyIvan_MAIDA"
 						AnimationMode="LOOP" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
+						end
+					</Script>
 				</AnimationState>
 <!-- Start Molotov Mode -->
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="FRONTCRUSHED USER_5">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MCDTA"
+						AnimationName="SUCrazyIvan_MCDTA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="BACKCRUSHED USER_5">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MCDTB"
+						AnimationName="SUCrazyIvan_MCDTB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				<!-- Molotov Mauling -->
@@ -573,7 +340,7 @@
 					ConditionsYes="BEING_MAULED USER_5"
 					Flags="MAINTAIN_FRAME_ACROSS_STATES">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MBITD"
+						AnimationName="SUCrazyIvan_MBITD"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				<!-- Regular Mauling -->
@@ -582,14 +349,14 @@
 					ConditionsYes="BEING_MAULED"
 					Flags="MAINTAIN_FRAME_ACROSS_STATES2">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_BITD"
+						AnimationName="SUCrazyIvan_BITD"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SUPPRESSED DYING">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_SDIA"
+						AnimationName="SUCrazyIvan_SDIA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -599,14 +366,14 @@
 					ConditionsYes="STUNNED_FLAILING USER_5"
 					StateName="STATE_stunned_flailing">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MFLYA"
+						AnimationName="SUCrazyIvan_MFLYA"
 						AnimationMode="LOOP" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING SPLATTED USER_5">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MLNDA"
+						AnimationName="SUCrazyIvan_MLNDA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15" />
 				</AnimationState>
@@ -616,7 +383,7 @@
 					ConditionsYes="DYING DEATH_9 USER_5"
 					Flags="MAINTAIN_FRAME_ACROSS_STATES">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MBITD"
+						AnimationName="SUCrazyIvan_MBITD"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -625,14 +392,14 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING STUNNED_STANDING_UP USER_5">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MLNDA"
+						AnimationName="SUCrazyIvan_MLNDA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING STUNNED USER_5">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MLNDA"
+						AnimationName="SUCrazyIvan_MLNDA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -651,10 +418,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING DEATH_4 USER_5">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MDTKA"
+						AnimationName="SUCrazyIvan_MDTKA"
 						AnimationMode="ONCE" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MDTKB"
+						AnimationName="SUCrazyIvan_MDTKB"
 						AnimationMode="ONCE" />
 				</AnimationState>		
 						
@@ -663,10 +430,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING DEATH_3 USER_5">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MDTFA"
+						AnimationName="SUCrazyIvan_MDTFA"
 						AnimationMode="ONCE" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MDTFB"
+						AnimationName="SUCrazyIvan_MDTFB"
 						AnimationMode="ONCE" />
 					<ParticleSysBone
 						BoneName="HIPS"
@@ -679,10 +446,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING DEATH_2 USER_5">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MDTPA"
+						AnimationName="SUCrazyIvan_MDTPA"
 						AnimationMode="ONCE" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MDTPB"
+						AnimationName="SUCrazyIvan_MDTPB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 
@@ -704,10 +471,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING_WASMOVING USER_5">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MRNDA"
+						AnimationName="SUCrazyIvan_MRNDA"
 						AnimationMode="ONCE" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MRNDA"
+						AnimationName="SUCrazyIvan_MRNDA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -715,11 +482,11 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING USER_5">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MDTBA"
+						AnimationName="SUCrazyIvan_MDTBA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MDTBB"
+						AnimationName="SUCrazyIvan_MDTBB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15" />
 				</AnimationState>
@@ -728,14 +495,14 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STUNNED_STANDING_UP USER_5">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MGTPA"
+						AnimationName="SUCrazyIvan_MGTPA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STUNNED USER_5">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MLNDA"
+						AnimationName="SUCrazyIvan_MLNDA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -745,7 +512,7 @@
 					ConditionsYes="LAUNCHED USER_5"
 					StateName="STATE_ShieldParachuteLaunch">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MMCNA"
+						AnimationName="SUCrazyIvan_MMCNA"
 						AnimationMode="LOOP" />
 				</AnimationState>
 				<AnimationState
@@ -753,7 +520,7 @@
 					ConditionsYes="PARACHUTING USER_5"
 					StateName="STATE_ShieldParachuting">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MMCNC"
+						AnimationName="SUCrazyIvan_MMCNC"
 						AnimationMode="LOOP" />
 					<Script>
 						Prev = CurDrawablePrevAnimationState()
@@ -766,14 +533,14 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_ShieldtoParachuting" >
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MMCNB"
+						AnimationName="SUCrazyIvan_MMCNB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_ShieldfromParachuting" >
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MMCND"
+						AnimationName="SUCrazyIvan_MMCND"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -781,10 +548,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="AFFECTED_BY_EMP USER_5">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MCWRY"
+						AnimationName="SUCrazyIvan_MCWRY"
 						AnimationMode="LOOP" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MCWRZ"
+						AnimationName="SUCrazyIvan_MCWRZ"
 						AnimationMode="LOOP" />
 					<ParticleSysBone
 							BoneName="NONE"
@@ -801,7 +568,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="PACKING USER_5">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_SWPA"
+						AnimationName="SUCrazyIvan_SWPA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="1" />
 				</AnimationState>
@@ -811,11 +578,11 @@
 					  ConditionsYes="MOVING FIRING_B USER_5"
 					  Flags="RANDOMSTART">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MATRA"
+						AnimationName="SUCrazyIvan_MATRA"
 						AnimationMode="LOOP"
 						Distance="75" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MATRB"
+						AnimationName="SUCrazyIvan_MATRB"
 						AnimationMode="LOOP"
 						Distance="75" />
 				</AnimationState>
@@ -825,27 +592,33 @@
 					ConditionsYes="MOVING USER_5"
 					Flags="RANDOMSTART">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MRUNA"
+						AnimationName="SUCrazyIvan_MRUNA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="10"
 						Distance="40" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MRUNB"
+						AnimationName="SUCrazyIvan_MRUNB"
 						AnimationMode="LOOP"
 						AnimationBlendTime="10"
 						Distance="40" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MRUNC"
+						AnimationName="SUCrazyIvan_MRUNC"
 						AnimationMode="LOOP"
 						AnimationBlendTime="10"
 						Distance="40" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
+						end
+					</Script>
 				</AnimationState>
 
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="RELOADING_B USER_5">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MATKA"
+						AnimationName="SUCrazyIvan_MATKA"
 						AnimationMode="MANUAL" />
 				</AnimationState>
 				<AnimationState
@@ -853,12 +626,12 @@
 					ConditionsYes="FIRING_OR_PREATTACK_B USER_5"
 					FrameForPristineBonePositions="4">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MATKA"
+						AnimationName="SUCrazyIvan_MATKA"
 						AnimationMode="ONCE"
 						AnimationSpeedFactorMin="4.0"
 						AnimationSpeedFactorMax="4.0" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MATKB"
+						AnimationName="SUCrazyIvan_MATKB"
 						AnimationMode="ONCE"
 						AnimationSpeedFactorMin="4.0"
 						AnimationSpeedFactorMax="4.0" />
@@ -869,7 +642,7 @@
 					ConditionsYes="EMOTION_CELEBRATING USER_5"
 					Flags="RESTART_ANIM_WHEN_COMPLETE" >
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MCHRA"
+						AnimationName="SUCrazyIvan_MCHRA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
@@ -882,70 +655,70 @@
 					StateName="STATE_ShieldSelectedPose"
 					Flags="RESTART_ANIM_WHEN_COMPLETE" >
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MAIDA"
+						AnimationName="SUCrazyIvan_MAIDA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"
 						AnimationPriority="100" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MAIFA"
+						AnimationName="SUCrazyIvan_MAIFA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"
 						AnimationPriority="10" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MAIFB"
+						AnimationName="SUCrazyIvan_MAIFB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"
 						AnimationPriority="10" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MAIFC"
+						AnimationName="SUCrazyIvan_MAIFC"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"
 						AnimationPriority="10" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MAIFD"
+						AnimationName="SUCrazyIvan_MAIFD"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"
 						AnimationPriority="10" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MAIDB"
+						AnimationName="SUCrazyIvan_MAIDB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"
 						AnimationPriority="100" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MAIFW"
+						AnimationName="SUCrazyIvan_MAIFW"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"
 						AnimationPriority="10" />
 					  <Animation
-						AnimationName="SUAntiInfantryInfantry_MAIFX"
+						AnimationName="SUCrazyIvan_MAIFX"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"
 						AnimationPriority="10" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MAIFY"
+						AnimationName="SUCrazyIvan_MAIFY"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"
 						AnimationPriority="10" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MAIFZ"
+						AnimationName="SUCrazyIvan_MAIFZ"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
@@ -957,8 +730,11 @@
 						if Prev == "STATE_ShieldBored" then
 						CurDrawableSetTransitionAnimState("TRANS_ShieldIdleToSelected")
 						end
-						if Prev == "STATE_Parachuting" then
+						if Prev == "STATE_Parachuting" or Prev == "STATE_ShieldParachuting" then
 						CurDrawableSetTransitionAnimState("TRANS_ShieldfromParachuting")
+						end
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
 						end
 					</Script>
 				</AnimationState>
@@ -968,77 +744,77 @@
 					ConditionsYes="USER_5"
 					StateName="STATE_ShieldBored">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MBIDA"
+						AnimationName="SUCrazyIvan_MBIDA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"
 						AnimationPriority="10" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MBIDB"
+						AnimationName="SUCrazyIvan_MBIDB"
 						AnimationMode="LOOP"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"
 						AnimationPriority="10" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MBIDC"
+						AnimationName="SUCrazyIvan_MBIDC"
 						AnimationMode="LOOP"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"
 						AnimationPriority="10" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MBIFA"
+						AnimationName="SUCrazyIvan_MBIFA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"
 						AnimationPriority="1" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MBIFB"
+						AnimationName="SUCrazyIvan_MBIFB"
 						AnimationMode="LOOP"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"
 						AnimationPriority="1" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MBIFC"
+						AnimationName="SUCrazyIvan_MBIFC"
 						AnimationMode="LOOP"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"
 						AnimationPriority="1" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MBIFD"
+						AnimationName="SUCrazyIvan_MBIFD"
 						AnimationMode="LOOP"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"
 						AnimationPriority="1" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MBIFW"
+						AnimationName="SUCrazyIvan_MBIFW"
 						AnimationMode="LOOP"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"
 						AnimationPriority="1" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MBIFX"
+						AnimationName="SUCrazyIvan_MBIFX"
 						AnimationMode="LOOP"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"
 						AnimationPriority="1" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MBIFY"
+						AnimationName="SUCrazyIvan_MBIFY"
 						AnimationMode="LOOP"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"
 						AnimationPriority="1" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_MBIFZ"
+						AnimationName="SUCrazyIvan_MBIFZ"
 						AnimationMode="LOOP"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
@@ -1046,8 +822,8 @@
 						AnimationPriority="1" />
 					<Script>
 						Prev = CurDrawablePrevAnimationState()
-						if Prev == "STATE_ShieldSuppressed" then
-						CurDrawableSetTransitionAnimState("TRANS_ShieldfromSuppressed")
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
 						elseif Prev == "STATE_ShieldParachuting" then
 						CurDrawableSetTransitionAnimState("TRANS_ShieldfromParachuting")
 						elseif Prev == "STATE_ShieldSelectedPose" then
@@ -1060,7 +836,7 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_ShieldIdleToSelected" >
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MBATA"
+						AnimationName="SUCrazyIvan_MBATA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.9"
@@ -1071,7 +847,7 @@
 					StateName="TRANS_ShieldSelectedToIdle"
 					Flags="START_FRAME_LAST" >
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MBATA"
+						AnimationName="SUCrazyIvan_MBATA"
 						AnimationMode="ONCE_BACKWARDS"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.9"
@@ -1087,7 +863,7 @@
 					AllowRepeatInRandomPick="true"
 					StateName="STATE_bored">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_BIDA"
+						AnimationName="SUCrazyIvan_BIDA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="100"
@@ -1095,56 +871,56 @@
 						AnimationSpeedFactorMax="1.2" />
 					
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_BIDB"
+						AnimationName="SUCrazyIvan_BIDB"
 						AnimationMode="ONCE"
 						AnimationPriority="100"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_BIDC"
+						AnimationName="SUCrazyIvan_BIDC"
 						AnimationMode="ONCE"
 						AnimationPriority="100"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_BIFA"
+						AnimationName="SUCrazyIvan_BIFA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_BIFB"
+						AnimationName="SUCrazyIvan_BIFB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_BIFC"
+						AnimationName="SUCrazyIvan_BIFC"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_BIFD"
+						AnimationName="SUCrazyIvan_BIFD"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_BIFW"
+						AnimationName="SUCrazyIvan_BIFW"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_BIFX"
+						AnimationName="SUCrazyIvan_BIFX"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_BIFY"
+						AnimationName="SUCrazyIvan_BIFY"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_BIFZ"
+						AnimationName="SUCrazyIvan_BIFZ"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" />
@@ -1170,7 +946,7 @@
 					ConditionsYes="STUNNED_FLAILING"
 					StateName="STATE_stunned_flailing">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_FLYA"
+						AnimationName="SUCrazyIvan_FLYA"
 						AnimationMode="LOOP" />
 				</AnimationState>
 						
@@ -1178,7 +954,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING SPLATTED">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_LNDA"
+						AnimationName="SUCrazyIvan_LNDA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15" />
 				</AnimationState>
@@ -1186,28 +962,28 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="FRONTCRUSHED">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_CDTA"
+						AnimationName="SUCrazyIvan_CDTA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="BACKCRUSHED">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_CDTB"
+						AnimationName="SUCrazyIvan_CDTB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING STUNNED_STANDING_UP">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_LNDA"
+						AnimationName="SUCrazyIvan_LNDA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING STUNNED">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_LNDA"
+						AnimationName="SUCrazyIvan_LNDA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				<!-- all other deaths -->
@@ -1218,7 +994,7 @@
 					ConditionsYes="DYING DEATH_9 "
 					Flags="MAINTAIN_FRAME_ACROSS_STATES2">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_BITD"
+						AnimationName="SUCrazyIvan_BITD"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -1236,10 +1012,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING DEATH_4">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_DTKA"
+						AnimationName="SUCrazyIvan_DTKA"
 						AnimationMode="ONCE" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_DTKB"
+						AnimationName="SUCrazyIvan_DTKB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -1248,10 +1024,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING DEATH_3">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_DTFA"
+						AnimationName="SUCrazyIvan_DTFA"
 						AnimationMode="ONCE" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_DTFB"
+						AnimationName="SUCrazyIvan_DTFB"
 						AnimationMode="ONCE" />
 					<ParticleSysBone
 						BoneName="HIPS"
@@ -1264,10 +1040,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING DEATH_2">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_DTPA"
+						AnimationName="SUCrazyIvan_DTPA"
 						AnimationMode="ONCE" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_DTPB"
+						AnimationName="SUCrazyIvan_DTPB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 
@@ -1289,10 +1065,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING_WASMOVING">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_RNDA"
+						AnimationName="SUCrazyIvan_RNDA"
 						AnimationMode="ONCE" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_RNDB"
+						AnimationName="SUCrazyIvan_RNDB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -1300,11 +1076,11 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_DTBA"
+						AnimationName="SUCrazyIvan_DTBA"
 						AnimationMode="ONCE" />
 
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_DTBB"
+						AnimationName="SUCrazyIvan_DTBB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -1314,7 +1090,7 @@
 					ConditionsYes="USER_2"
 					StateName="STATE_Saluting">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_SLTB"
+						AnimationName="SUCrazyIvan_SLTB"
 						AnimationMode="ONCE"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"/>
@@ -1329,7 +1105,7 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_ToSaluting" >
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_SLTA"
+						AnimationName="SUCrazyIvan_SLTA"
 						AnimationMode="ONCE"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"/>
@@ -1338,7 +1114,7 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_FromSaluting" >
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_SLTC"
+						AnimationName="SUCrazyIvan_SLTC"
 						AnimationMode="ONCE"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"/>
@@ -1350,7 +1126,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STUNNED_STANDING_UP">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_GTPA"
+						AnimationName="SUCrazyIvan_GTPA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -1358,7 +1134,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STUNNED">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_LNDA"
+						AnimationName="SUCrazyIvan_LNDA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -1368,7 +1144,7 @@
 					ConditionsYes="LAUNCHED"
 					StateName="STATE_ParachuteLaunch">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MCNA"
+						AnimationName="SUCrazyIvan_MCNA"
 						AnimationMode="LOOP" />
 				</AnimationState>
 				<AnimationState
@@ -1376,7 +1152,7 @@
 					ConditionsYes="PARACHUTING"
 					StateName="STATE_Parachuting">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MCNC"
+						AnimationName="SUCrazyIvan_MCNC"
 						AnimationMode="LOOP" />
 					<Script>
 						Prev = CurDrawablePrevAnimationState()
@@ -1389,14 +1165,14 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_toParachuting" >
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MCNB"
+						AnimationName="SUCrazyIvan_MCNB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_fromParachuting" >
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_MCND"
+						AnimationName="SUCrazyIvan_MCND"
 						AnimationMode="ONCE" />
 				</AnimationState>
 						
@@ -1406,7 +1182,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					StateName="STATE_stunned_landing">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_DTSA"
+						AnimationName="SUCrazyIvan_DTSA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 					
@@ -1414,10 +1190,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="AFFECTED_BY_EMP">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_CWRZ"
+						AnimationName="SUCrazyIvan_CWRZ"
 						AnimationMode="LOOP" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_CWRY"
+						AnimationName="SUCrazyIvan_CWRY"
 						AnimationMode="LOOP" />
 					<ParticleSysBone
 							BoneName="NONE"
@@ -1434,7 +1210,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="PACKING">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_SWPB"
+						AnimationName="SUCrazyIvan_SWPB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="1" />
 					<Script>
@@ -1447,15 +1223,16 @@
 					StateName="STATE_Suppressed"
 					Flags="RANDOMSTART">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_SMVA"
-						AnimationMode="LOOP" />
+						AnimationName="SUCrazyIvan_SMVA"
+						AnimationMode="LOOP"
+						Distance="16" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SUPPRESSED USING_WEAPON_A"
 					StateName="STATE_Suppressed">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_SATA"
+						AnimationName="SUCrazyIvan_SATA"
 						AnimationMode="LOOP" />
 				</AnimationState>
 				<AnimationState
@@ -1464,7 +1241,7 @@
 					Flags="RESTART_ANIM_WHEN_COMPLETE"
 					StateName="STATE_Suppressed">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_SIDA"
+						AnimationName="SUCrazyIvan_SIDA"
 						AnimationMode="ONCE" />
 					
 					<Script>
@@ -1478,7 +1255,7 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_toSuppressed">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_SDVA"
+						AnimationName="SUCrazyIvan_SDVA"
 						AnimationMode="ONCE"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
@@ -1489,7 +1266,7 @@
 					StateName="TRANS_fromSuppressed"
 					Flags="RESTART_ANIM_WHEN_COMPLETE">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_SGTA"
+						AnimationName="SUCrazyIvan_SGTA"
 						AnimationMode="ONCE"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
@@ -1501,25 +1278,25 @@
 					ConditionsYes="MOVING OVER_WATER"
 					StateName="STATE_OverWater">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_SWMB"
+						AnimationName="SUCrazyIvan_SWMB"
 						AnimationMode="LOOP" />
-          <ParticleSysBone
-            BoneName="None"
-            FXParticleSystemTemplate="InfantryWaterWake"
-            FollowBone="false" />          
 					<Script>
 						Prev = CurDrawablePrevAnimationState()
 						if Prev ~= "STATE_OverWater" and Prev ~= "TRANS_ToWater" then
 						CurDrawableSetTransitionAnimState("TRANS_ToWater")
 						end
 					</Script>
+          <ParticleSysBone
+            BoneName="None"
+            FXParticleSystemTemplate="InfantryWaterWake"
+            FollowBone="false" />          
 				</AnimationState>
 <!--
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="MOVING USING_WEAPON_A">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_ATRA"
+						AnimationName="SUCrazyIvan_ATRA"
 						AnimationMode="LOOP" />
 				</AnimationState>
 -->						
@@ -1528,19 +1305,25 @@
 					ConditionsYes="FIRING_OR_PREATTACK_A"
 					FrameForPristineBonePositions="4">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_ATKA"
+						AnimationName="SUCrazyIvan_ATKA"
 						AnimationMode="ONCE" />
 <!-- 
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_ATKB"
+						AnimationName="SUCrazyIvan_ATKB"
 						AnimationMode="ONCE" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_ATKC"
+						AnimationName="SUCrazyIvan_ATKC"
 						AnimationMode="ONCE" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_ATKD"
+						AnimationName="SUCrazyIvan_ATKD"
 						AnimationMode="ONCE" />
 -->
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
+						end
+					</Script>
 				</AnimationState>
 				
 				<AnimationState
@@ -1548,13 +1331,19 @@
 					  ConditionsYes="MOVING FIRING_A"
 					  Flags="RANDOMSTART">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_ATRA"
+						AnimationName="SUCrazyIvan_ATRA"
 						AnimationMode="LOOP"
 						Distance="75" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_ATRB"
+						AnimationName="SUCrazyIvan_ATRB"
 						AnimationMode="LOOP"
 						Distance="75" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
+						end
+					</Script>
 				</AnimationState>
 				
 				<!-- idle in water -->
@@ -1564,7 +1353,7 @@
 					Flags="RESTART_ANIM_WHEN_COMPLETE"
 					StateName="STATE_OverWater">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_WADA"
+						AnimationName="SUCrazyIvan_WADA"
 						AnimationMode="ONCE" 
 						AnimationBlendTime="15" />
           <ParticleSysBone
@@ -1578,17 +1367,17 @@
 					ConditionsYes="MOVING"
 					Flags="RANDOMSTART">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_RUNA"
+						AnimationName="SUCrazyIvan_RUNA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="15"
 						Distance="40" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_RUNB"
+						AnimationName="SUCrazyIvan_RUNB"
 						AnimationMode="LOOP"
 						AnimationBlendTime="15"
 						Distance="80" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_RUNC"
+						AnimationName="SUCrazyIvan_RUNC"
 						AnimationMode="LOOP"
 						AnimationBlendTime="15"
 						Distance="40" />
@@ -1596,6 +1385,9 @@
 						Prev = CurDrawablePrevAnimationState()
 						if Prev == "STATE_OverWater" or Prev == "TRANS_ToWater" then
 						CurDrawableSetTransitionAnimState("TRANS_FromWater")
+						end
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
 						end
 					</Script>					
 				</AnimationState>
@@ -1605,14 +1397,20 @@
                     ConditionsYes="ATTACKING"
                     StateName="STATE_SelectedPose">
                     <Animation
-                        AnimationName="SUAntiInfantryInfantry_ATKA"
+                        AnimationName="SUCrazyIvan_ATKA"
                         AnimationMode="MANUAL" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
+						end
+					</Script>
                 </AnimationState>
                 <AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="ENGAGED">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_AIDA"
+						AnimationName="SUCrazyIvan_AIDA"
 						AnimationMode="LOOP" />
 				</AnimationState>
 			
@@ -1621,19 +1419,19 @@
 					ConditionsYes="EMOTION_CELEBRATING"
 					Flags="RESTART_ANIM_WHEN_COMPLETE" >
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_CHRA"
+						AnimationName="SUCrazyIvan_CHRA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_CHRB"
+						AnimationName="SUCrazyIvan_CHRB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_CHRC"
+						AnimationName="SUCrazyIvan_CHRC"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
@@ -1647,7 +1445,7 @@
 					StateName="STATE_SelectedPose"
 					Flags="RESTART_ANIM_WHEN_COMPLETE" >
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_AIDA"
+						AnimationName="SUCrazyIvan_AIDA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" 
@@ -1655,49 +1453,49 @@
 						AnimationSpeedFactorMax="1.2" />
 					
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_AIDB"
+						AnimationName="SUCrazyIvan_AIDB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" 
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_AIFA"
+						AnimationName="SUCrazyIvan_AIFA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="1" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_AIFB"
+						AnimationName="SUCrazyIvan_AIFB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="1" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_AIFC"
+						AnimationName="SUCrazyIvan_AIFC"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="1" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_AIFD"
+						AnimationName="SUCrazyIvan_AIFD"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="1" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_AIFW"
+						AnimationName="SUCrazyIvan_AIFW"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="1" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_AIFX"
+						AnimationName="SUCrazyIvan_AIFX"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="1" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_AIFY"
+						AnimationName="SUCrazyIvan_AIFY"
 						AnimationMode="ONCE"
 						AnimationBlendTime="5"
 						AnimationPriority="1" />
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_AIFZ"
+						AnimationName="SUCrazyIvan_AIFZ"
 						AnimationMode="ONCE"
 						AnimationBlendTime="5"
 						AnimationPriority="1" />
@@ -1710,6 +1508,9 @@
 						if Prev == "STATE_Parachuting" then
             CurDrawableSetTransitionAnimState("TRANS_fromParachuting")
             end
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
+						end
 					</Script>
 				</AnimationState>
 				<!-- TRANSITIONS -->
@@ -1717,14 +1518,14 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_IdleToSelected">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_BATA"
+						AnimationName="SUCrazyIvan_BATA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="5"
 						AnimationSpeedFactorMin="0.9"
 						AnimationSpeedFactorMax="1.1" />
 					
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_BATB"
+						AnimationName="SUCrazyIvan_BATB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="5"
 						AnimationSpeedFactorMin="0.9"
@@ -1735,13 +1536,13 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_SelectedToIdle">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_ABTA"
+						AnimationName="SUCrazyIvan_ABTA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.9"
 						AnimationSpeedFactorMax="1.1" />
 						<Animation
-						AnimationName="SUAntiInfantryInfantry_ABTB"
+						AnimationName="SUCrazyIvan_ABTB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.9"
@@ -1752,7 +1553,7 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_ToWater">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_SWMA"
+						AnimationName="SUCrazyIvan_SWMA"
 						AnimationMode="ONCE" />
 					<Script>
 						CurDrawablePlaySound("SOV_Commando_WaterSplash")
@@ -1763,7 +1564,7 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_FromWater">
 					<Animation
-						AnimationName="SUAntiInfantryInfantry_SWMC"
+						AnimationName="SUCrazyIvan_SWMC"
 						AnimationMode="ONCE" />
 				</AnimationState>
 			</ScriptedModelDraw>
@@ -1959,47 +1760,45 @@
 		</Body>
 		<ClientBehaviors>
 			<AnimationSoundClientBehavior id="ModuleTag_ASCB">
-				<Sound Sound="SOV_Bear_ParachuteOpen" Animation="SUAntiInfantryInfantry_MMCNB" Frame="3" />
-				<Sound Sound="SOV_Bear_ParachuteOpen" Animation="SUAntiInfantryInfantry_MCNB" Frame="3" />
-				<Sound Sound="FootstepDirt" Animation="SUAntiInfantryInfantry_RUNA" Frame="1 14" />
-				<Sound Sound="FootstepDirt" Animation="SUAntiInfantryInfantry_RUNB" Frame="1 14" />
-				<Sound Sound="FootstepDirt" Animation="SUAntiInfantryInfantry_RUNC" Frame="1 14" />
-				<Sound Sound="FootstepDirt" Animation="SUAntiInfantryInfantry_MRUNA" Frame="1 13" />
-				<Sound Sound="FootstepDirt" Animation="SUAntiInfantryInfantry_MRUNB" Frame="1 13" />
-				<Sound Sound="FootstepDirt" Animation="SUAntiInfantryInfantry_MRUNC" Frame="1 13" />
+				<Sound Sound="SOV_Bear_ParachuteOpen" Animation="SUCrazyIvan_MMCNB" Frame="3" />
+				<Sound Sound="SOV_Bear_ParachuteOpen" Animation="SUCrazyIvan_MCNB" Frame="3" />
+				<Sound Sound="FootstepDirt" Animation="SUCrazyIvan_RUNA" Frame="1 14" />
+				<Sound Sound="FootstepDirt" Animation="SUCrazyIvan_RUNB" Frame="1 14 27 41" />
+				<Sound Sound="FootstepDirt" Animation="SUCrazyIvan_RUNC" Frame="1 14" />
+				<Sound Sound="FootstepDirt" Animation="SUCrazyIvan_MRUNA" Frame="1 13" />
+				<Sound Sound="FootstepDirt" Animation="SUCrazyIvan_MRUNB" Frame="1 13" />
+				<Sound Sound="FootstepDirt" Animation="SUCrazyIvan_MRUNC" Frame="1 13" />
 				
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_BITD" Frame="32" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_CDTA" Frame="6" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_CDTB" Frame="6" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_DTBA" Frame="33" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_DTBB" Frame="59" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_DTFA" Frame="118" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_DTFB" Frame="31" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_DTKA" Frame="39" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_DTKB" Frame="45" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_DTPA" Frame="76" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_DTPB" Frame="84" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_DTSA" Frame="19" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_LNDA" Frame="6" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_MBITD" Frame="23" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_MCDTA" Frame="7" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_MCDTB" Frame="5" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_MCND" Frame="4" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_MDTBA" Frame="24" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_MDTBB" Frame="30" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_MDTFA" Frame="36" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_MDTFB" Frame="92" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_MDTKA" Frame="36" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_MDTKB" Frame="46" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_MDTPA" Frame="68" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_MDTPB" Frame="62" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_MDTSA" Frame="19" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_MLNDA" Frame="9" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_MMCND" Frame="3" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_MRNDA" Frame="25" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_MRNDB" Frame="28" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_RNDA" Frame="24" />
-				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUAntiInfantryInfantry_RNDB" Frame="33" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_BITD" Frame="30" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_CDTA" Frame="12" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_CDTB" Frame="11" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_DTBA" Frame="57" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_DTBB" Frame="42" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_DTFA" Frame="221" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_DTFB" Frame="209" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_DTKA" Frame="38" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_DTKB" Frame="34" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_DTPA" Frame="80" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_DTPB" Frame="83" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_DTSA" Frame="6" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_LNDA" Frame="6" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_MBITD" Frame="29" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_MCDTA" Frame="12" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_MCDTB" Frame="11" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_MCND" Frame="8" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_MDTBA" Frame="41" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_MDTBB" Frame="42" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_MDTFA" Frame="67" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_MDTFB" Frame="125" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_MDTKA" Frame="38" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_MDTKB" Frame="34" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_MDTPA" Frame="80" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_MDTPB" Frame="83" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_MLNDA" Frame="6" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_MMCND" Frame="8" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_MRNDA" Frame="54" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_RNDA" Frame="54" />
+				<Sound Sound="BodyfallGenericDirt" ExcludedMC="OVER_WATER" Animation="SUCrazyIvan_RNDB" Frame="37" />
 			</AnimationSoundClientBehavior>
 		</ClientBehaviors>
 		<Geometry
@@ -2060,14 +1859,14 @@
 		Flags="IGNORE_TARGET_AS_OBSTACLE NOT_ATTRACTED_BY_MAGNETS"
 		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER">
 		<PreAttackDelay
-			MinSeconds="0.5s"
-			MaxSeconds="0.5s" />
+			MinSeconds="0.0s"
+			MaxSeconds="0.0s" />
 		<FiringDuration
 			MinSeconds="0.5s"
 			MaxSeconds="0.5s" />
 		<ClipReloadTime
-			MinSeconds="3.0s"
-			MaxSeconds="3.0s" />
+			MinSeconds="0.0s"
+			MaxSeconds="0.0s" />
 		<Nuggets>
 			<WeaponOCLNugget
 				WeaponOCL="OCL_SovietCrazyIvanBomb"
@@ -2097,7 +1896,7 @@
 		FireSound="RA2CrazyIvan_BombExplosion"
 		WeaponSpeed="999999.0"
 		FireFX="FX_TimeBombExplosionLvl1"
-		RadiusDamageAffects="ENEMIES NEUTRALS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
 		AcceptableAimDelta="180d"
 		CanFireWhileMoving="true"
 		Flags="NOT_ATTRACTED_BY_MAGNETS"

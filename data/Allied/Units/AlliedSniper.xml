@@ -7,6 +7,74 @@
 		<Include type="all" source="ART:AUSNP_SKN.w3x" />
 		<!-- Base Object -->
 		<Include type="instance" source="DATA:BaseObjects/BaseInfantry.xml" />
+			<Include type="all" source="ART:AUSNP_SKL.w3x" />
+		<Include type="all" source="ART:AUSNP_ABTA.w3x" />
+		<Include type="all" source="ART:AUSNP_ABTB.w3x" />
+		<Include type="all" source="ART:AUSNP_AIDA.w3x" />
+		<Include type="all" source="ART:AUSNP_AIDX.w3x" />
+		<Include type="all" source="ART:AUSNP_AIDZ.w3x" />
+		<Include type="all" source="ART:AUSNP_AIFA.w3x" />
+		<Include type="all" source="ART:AUSNP_AIFB.w3x" />
+		<Include type="all" source="ART:AUSNP_AIFC.w3x" />
+		<Include type="all" source="ART:AUSNP_AIFD.w3x" />
+		<Include type="all" source="ART:AUSNP_AIFW.w3x" />
+		<Include type="all" source="ART:AUSNP_AIFX.w3x" />
+		<Include type="all" source="ART:AUSNP_AIFY.w3x" />
+		<Include type="all" source="ART:AUSNP_AIFZ.w3x" />
+		<Include type="all" source="ART:AUSNP_ATKA.w3x" />
+		<Include type="all" source="ART:AUSNP_ATRA.w3x" />
+		<Include type="all" source="ART:AUSNP_BATA.w3x" />
+		<Include type="all" source="ART:AUSNP_BATB.w3x" />
+		<Include type="all" source="ART:AUSNP_BIDA.w3x" />
+		<Include type="all" source="ART:AUSNP_BIDB.w3x" />
+		<Include type="all" source="ART:AUSNP_BIDC.w3x" />
+		<Include type="all" source="ART:AUSNP_BIDX.w3x" />
+		<Include type="all" source="ART:AUSNP_BIDZ.w3x" />
+		<Include type="all" source="ART:AUSNP_BIFA.w3x" />
+		<Include type="all" source="ART:AUSNP_BIFB.w3x" />
+		<Include type="all" source="ART:AUSNP_BIFC.w3x" />
+		<Include type="all" source="ART:AUSNP_BIFD.w3x" />
+		<Include type="all" source="ART:AUSNP_BIFW.w3x" />
+		<Include type="all" source="ART:AUSNP_BIFX.w3x" />
+		<Include type="all" source="ART:AUSNP_BIFY.w3x" />
+		<Include type="all" source="ART:AUSNP_BIFZ.w3x" />
+		<Include type="all" source="ART:AUSNP_CDTA.w3x" />
+		<Include type="all" source="ART:AUSNP_CDTB.w3x" />
+		<Include type="all" source="ART:AUSNP_CHRA.w3x" />
+		<Include type="all" source="ART:AUSNP_CHRB.w3x" />
+		<Include type="all" source="ART:AUSNP_CHRC.w3x" />
+		<Include type="all" source="ART:AUSNP_CWRY.w3x" />
+		<Include type="all" source="ART:AUSNP_CWRZ.w3x" />
+		<Include type="all" source="ART:AUSNP_DTBA.w3x" />
+		<Include type="all" source="ART:AUSNP_DTBB.w3x" />
+		<Include type="all" source="ART:AUSNP_DTFA.w3x" />
+		<Include type="all" source="ART:AUSNP_DTFB.w3x" />
+		<Include type="all" source="ART:AUSNP_DTKA.w3x" />
+		<Include type="all" source="ART:AUSNP_DTKB.w3x" />
+		<Include type="all" source="ART:AUSNP_DTPA.w3x" />
+		<Include type="all" source="ART:AUSNP_DTPB.w3x" />
+		<Include type="all" source="ART:AUSNP_FLYA.w3x" />
+		<Include type="all" source="ART:AUSNP_GTPA.w3x" />
+		<Include type="all" source="ART:AUSNP_LNDA.w3x" />
+		<Include type="all" source="ART:AUSNP_MCNA.w3x" />
+		<Include type="all" source="ART:AUSNP_MCNB.w3x" />
+		<Include type="all" source="ART:AUSNP_MCNC.w3x" />
+		<Include type="all" source="ART:AUSNP_MCND.w3x" />
+		<Include type="all" source="ART:AUSNP_RNDA.w3x" />
+		<Include type="all" source="ART:AUSNP_RNDB.w3x" />
+		<Include type="all" source="ART:AUSNP_RUNA.w3x" />
+		<Include type="all" source="ART:AUSNP_RUNB.w3x" />
+		<Include type="all" source="ART:AUSNP_RUNC.w3x" />
+		<Include type="all" source="ART:AUSNP_SATA.w3x" />
+		<Include type="all" source="ART:AUSNP_SDIA.w3x" />
+		<Include type="all" source="ART:AUSNP_SDVA.w3x" />
+		<Include type="all" source="ART:AUSNP_SIDA.w3x" />
+		<Include type="all" source="ART:AUSNP_SGTA.w3x" />
+		<Include type="all" source="ART:AUSNP_SMVA.w3x" />
+		<Include type="all" source="ART:AUSNP_SWMA.w3x" />
+		<Include type="all" source="ART:AUSNP_SWMB.w3x" />
+		<Include type="all" source="ART:AUSNP_SWMC.w3x" />
+		<Include type="all" source="ART:AUSNP_WADA.w3x" />
 	</Includes>
 	<!-- r50 (T-31): Allied Sniper (RA2 YR). Copy of the r20q40 AlliedGuardianGI layout (Peacekeeper skeleton/animations, gun rigid on SHOTGUN) with the Sniper model AUSNP_SKN.
 	     Allied Barracks 9th button (after Guardian GI), cost 600, build 4 s, speed 57, HP 150 + armour = AlliedGI (Peacekeeper armour).
@@ -16,6 +84,7 @@
 	<GameObject
 		id="AlliedSniper"
 		inheritFrom="BaseInfantry"
+		Scale="1.377"
 		SelectPortrait="Portrait_AlliedSniper"
 		ButtonImage="Button_AlliedSniper"
 		Side="Allies"
@@ -137,21 +206,21 @@
 					ConditionsYes="STUNNED_FLAILING"
 					StateName="STATE_stunned_flailing">
                     <Animation
-						AnimationName="AUAntiInfantryInfantry_FLYA"
+						AnimationName="AUSNP_FLYA"
 						AnimationMode="LOOP" />
                 </AnimationState>
                 <AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STUNNED_STANDING_UP">
                     <Animation
-						AnimationName="AUAntiInfantryInfantry_GTPA"
+						AnimationName="AUSNP_GTPA"
 						AnimationMode="ONCE" />
                 </AnimationState>
                 <AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STUNNED">
                     <Animation
-						AnimationName="AUAntiInfantryInfantry_LNDA"
+						AnimationName="AUSNP_LNDA"
 						AnimationMode="ONCE" />
                 </AnimationState>
 
@@ -174,21 +243,6 @@
 				<!-- dying when running -->
 				
 												
-				<!-- parachuting anims shield-->
-				<AnimationState
-					ParseCondStateType="PARSE_TRANSITION"
-					StateName="TRANS_toParachutingShield" >
-					<Animation
-						AnimationName="AUAntiInfantryInfantry_SMCNB"
-						AnimationMode="ONCE" />
-				</AnimationState>
-				<AnimationState
-					ParseCondStateType="PARSE_TRANSITION"
-					StateName="TRANS_fromParachutingShield" >
-					<Animation
-						AnimationName="AUAntiInfantryInfantry_SMCND"
-						AnimationMode="ONCE" />
-				</AnimationState>
 				
 				<!-- parachuting anims -->
 				<AnimationState
@@ -196,7 +250,7 @@
 					ConditionsYes="LAUNCHED"
 					StateName="STATE_ParachuteLaunch">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_MCNA"
+						AnimationName="AUSNP_MCNA"
 						AnimationMode="LOOP" />
 				</AnimationState>
 				<AnimationState
@@ -204,7 +258,7 @@
 					ConditionsYes="PARACHUTING"
 					StateName="STATE_Parachuting">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_MCNC"
+						AnimationName="AUSNP_MCNC"
 						AnimationMode="LOOP" />
 					<Script>
 						Prev = CurDrawablePrevAnimationState()
@@ -217,14 +271,14 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_toParachuting" >
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_MCNB"
+						AnimationName="AUSNP_MCNB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_fromParachuting" >
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_MCND"
+						AnimationName="AUSNP_MCND"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -244,14 +298,14 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="FRONTCRUSHED">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_CDTA"
+						AnimationName="AUSNP_CDTA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="BACKCRUSHED">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_CDTB"
+						AnimationName="AUSNP_CDTB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -278,10 +332,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING DEATH_4">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_DTKA"
+						AnimationName="AUSNP_DTKA"
 						AnimationMode="ONCE" />
 						<Animation
-						AnimationName="AUAntiInfantryInfantry_DTKB"
+						AnimationName="AUSNP_DTKB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
@@ -290,10 +344,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING DEATH_3">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_DTFA"
+						AnimationName="AUSNP_DTFA"
 						AnimationMode="ONCE" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_DTFB"
+						AnimationName="AUSNP_DTFB"
 						AnimationMode="ONCE" />
 					<ParticleSysBone
 						BoneName="HIPS"
@@ -306,10 +360,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING DEATH_2">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_DTPA"
+						AnimationName="AUSNP_DTPA"
 						AnimationMode="ONCE" />
 						<Animation
-						AnimationName="AUAntiInfantryInfantry_DTPB"
+						AnimationName="AUSNP_DTPB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 
@@ -331,10 +385,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING_WASMOVING">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_RNDA"
+						AnimationName="AUSNP_RNDA"
 						AnimationMode="ONCE" />
 						<Animation
-						AnimationName="AUAntiInfantryInfantry_RNDB"
+						AnimationName="AUSNP_RNDB"
 						AnimationMode="ONCE" />
 				</AnimationState>
 						
@@ -344,91 +398,91 @@
 					AllowRepeatInRandomPick="true"
 					StateName="STATE_bored">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIDA"
+						AnimationName="AUSNP_BIDA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="7"
 						AnimationPriority="100"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIDB"
+						AnimationName="AUSNP_BIDB"
 						AnimationMode="ONCE"
 						AnimationPriority="100"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIDC"
+						AnimationName="AUSNP_BIDC"
 						AnimationMode="ONCE"
 						AnimationPriority="100"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIFA"
+						AnimationName="AUSNP_BIFA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIFB"
+						AnimationName="AUSNP_BIFB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIFC"
+						AnimationName="AUSNP_BIFC"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIFD"
+						AnimationName="AUSNP_BIFD"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" 
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"/>
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIDX"
+						AnimationName="AUSNP_BIDX"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="100" 
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"/>
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIDZ"
+						AnimationName="AUSNP_BIDZ"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="100" 
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"/>
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIFZ"
+						AnimationName="AUSNP_BIFZ"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" 
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"/>
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIFW"
+						AnimationName="AUSNP_BIFW"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" 
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"/>
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIFX"
+						AnimationName="AUSNP_BIFX"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" 
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2"/>
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BIFY"
+						AnimationName="AUSNP_BIFY"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10" 
@@ -441,8 +495,6 @@
 							CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
 							elseif Prev == "STATE_SelectedPose" then
 							CurDrawableSetTransitionAnimState("TRANS_SelectedToIdle")
-							elseif Prev == "STATE_stunned_flailing" then
-							CurDrawableSetTransitionAnimState("STATE_stunned_landing")
 							end
 							if Prev == "STATE_Parachuting" then
 							CurDrawableSetTransitionAnimState("TRANS_fromParachuting")
@@ -455,7 +507,7 @@
 					ConditionsYes="SUPPRESSED DYING"
 					StateName="STATE_Suppressed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SDIA"
+						AnimationName="AUSNP_SDIA"
 						AnimationMode="ONCE" />
 				</AnimationState>
 
@@ -463,7 +515,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING SPLATTED">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_LNDA"
+						AnimationName="AUSNP_LNDA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15" />
 				</AnimationState>
@@ -471,11 +523,11 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_DTBA"
+						AnimationName="AUSNP_DTBA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_DTBB"
+						AnimationName="AUSNP_DTBB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15" />
 				</AnimationState>
@@ -484,10 +536,10 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="AFFECTED_BY_EMP">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_CWRY"
+						AnimationName="AUSNP_CWRY"
 						AnimationMode="LOOP" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_CWRZ"
+						AnimationName="AUSNP_CWRZ"
 						AnimationMode="LOOP" />
 					<ParticleSysBone
 							BoneName="NONE"
@@ -505,15 +557,16 @@
 					StateName="STATE_Suppressed"
 					Flags="RANDOMSTART">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SMVA"
-						AnimationMode="LOOP" />
+						AnimationName="AUSNP_SMVA"
+						AnimationMode="LOOP"
+						Distance="16" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SUPPRESSED USING_WEAPON_A"
 					StateName="STATE_Suppressed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SATA"
+						AnimationName="AUSNP_SATA"
 						AnimationMode="LOOP" />
 				</AnimationState>
 				
@@ -523,7 +576,7 @@
 					Flags="RESTART_ANIM_WHEN_COMPLETE"
 					StateName="STATE_Suppressed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SIDA"
+						AnimationName="AUSNP_SIDA"
 						AnimationMode="ONCE" />
 				
 
@@ -538,7 +591,7 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_toSuppressed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SDVA"
+						AnimationName="AUSNP_SDVA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
@@ -546,17 +599,9 @@
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_TRANSITION"
-					StateName="TRANS_fromSuppressed"
-					Flags="START_FRAME_LAST">
-					<!-- should this be AUAntiInfantryInfantry_GTA?-->
+					StateName="TRANS_fromSuppressed">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_GTPA"
-						AnimationMode="ONCE"
-						AnimationBlendTime="15"
-						AnimationSpeedFactorMin="0.8"
-						AnimationSpeedFactorMax="1.2" />
-					<Animation
-						AnimationName="AUAntiInfantryInfantry_GTPB"
+						AnimationName="AUSNP_SGTA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
@@ -568,18 +613,18 @@
 					ConditionsYes="MOVING OVER_WATER"
 					StateName="STATE_OverWater">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SWMB"
+						AnimationName="AUSNP_SWMB"
 						AnimationMode="LOOP" />
-          <ParticleSysBone
-            BoneName="None"
-            FXParticleSystemTemplate="InfantryWaterWake"
-            FollowBone="false" />          
 						<Script>
 						Prev = CurDrawablePrevAnimationState()
 						if Prev ~= "STATE_OverWater" and Prev ~= "TRANS_ToWater"  then
 						CurDrawableSetTransitionAnimState("TRANS_ToWater")
 						end
 					</Script>
+          <ParticleSysBone
+            BoneName="None"
+            FXParticleSystemTemplate="InfantryWaterWake"
+            FollowBone="false" />          
 				</AnimationState>
 				
 				
@@ -588,7 +633,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="ENGAGED OVER_WATER">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_WADA"
+						AnimationName="AUSNP_WADA"
 						AnimationMode="LOOP" />
           <ParticleSysBone
             BoneName="None"
@@ -602,18 +647,12 @@
 					Flags="RESTART_ANIM_WHEN_COMPLETE"
 					StateName="STATE_OverWater">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_WADA"
+						AnimationName="AUSNP_WADA"
 						AnimationMode="LOOP" />
           <ParticleSysBone
             BoneName="None"
             FXParticleSystemTemplate="SmallShipWakeIdle"
             FollowBone="false" />          
-					<!--Script>
-						Prev = CurDrawablePrevAnimationState()
-						if Prev == "STATE_WaterBored" then
-						CurDrawableSetTransitionAnimState("TRANS_WaterBoredToSelected")
-						end
-					</Script-->
 				</AnimationState>
 				
 			  <AnimationState
@@ -621,9 +660,15 @@
 					  ConditionsYes="MOVING FIRING_A"
 					  Flags="RANDOMSTART">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_ATRA"
+						AnimationName="AUSNP_ATRA"
 						AnimationMode="LOOP"
 						Distance="75" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
+						end
+					</Script>
 				</AnimationState>
 			
 				<AnimationState
@@ -631,17 +676,17 @@
 					ConditionsYes="MOVING"
 					Flags="RANDOMSTART">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_RUNA"
+						AnimationName="AUSNP_RUNA"
 						AnimationMode="LOOP"
 						AnimationBlendTime="10"
 						Distance="40" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_RUNB"
+						AnimationName="AUSNP_RUNB"
 						AnimationMode="LOOP"
 						AnimationBlendTime="10"
 						Distance="40" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_RUNC"
+						AnimationName="AUSNP_RUNC"
 						AnimationMode="LOOP"
 						AnimationBlendTime="10"
 						Distance="40" />
@@ -649,6 +694,9 @@
 						Prev = CurDrawablePrevAnimationState()
 						if Prev == "STATE_OverWater" or Prev == "TRANS_ToWater" then
 						CurDrawableSetTransitionAnimState("TRANS_FromWater")
+						end
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
 						end
 					</Script>
 				</AnimationState>
@@ -658,31 +706,43 @@
 					ConditionsYes="FIRING_A"
 					Flags="RESTART_ANIM_WHEN_COMPLETE">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_ATKA"
+						AnimationName="AUSNP_ATKA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="5" />
 <!--
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_ATKB"
+						AnimationName="AUSNP_ATKB"
 						AnimationMode="ONCE" 
 						AnimationBlendTime="5"/>
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_ATKC"
+						AnimationName="AUSNP_ATKC"
 						AnimationMode="ONCE"
 						AnimationBlendTime="5" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_ATKD"
+						AnimationName="AUSNP_ATKD"
 						AnimationMode="ONCE"
 						AnimationBlendTime="5" />
 -->
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
+						end
+					</Script>
 				</AnimationState>
 				<AnimationState
         			ParseCondStateType="PARSE_NORMAL"
         			ConditionsYes="ATTACKING"
         			StateName="STATE_SelectedPose">
 					<Animation
-          				AnimationName="AUAntiInfantryInfantry_ATKA"
+          				AnimationName="AUSNP_ATKA"
 						AnimationMode="MANUAL" />
+					<Script>
+						Prev = CurDrawablePrevAnimationState()
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
+						end
+					</Script>
 				</AnimationState>
 
 				<AnimationState
@@ -690,19 +750,19 @@
 					ConditionsYes="EMOTION_CELEBRATING"
 					Flags="RESTART_ANIM_WHEN_COMPLETE" >
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_CHRA"
+						AnimationName="AUSNP_CHRA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_CHRB"
+						AnimationName="AUSNP_CHRB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_CHRC"
+						AnimationName="AUSNP_CHRC"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.8"
@@ -715,7 +775,7 @@
 					StateName="STATE_SelectedPose"
 					Flags="RESTART_ANIM_WHEN_COMPLETE" >
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDA"
+						AnimationName="AUSNP_AIDA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="100"
@@ -723,70 +783,70 @@
 						AnimationSpeedFactorMax="1.2" />
 
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIFA"
+						AnimationName="AUSNP_AIFA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIFB"
+						AnimationName="AUSNP_AIFB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15" 
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIFC"
+						AnimationName="AUSNP_AIFC"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIFD"
+						AnimationName="AUSNP_AIFD"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDX"
+						AnimationName="AUSNP_AIDX"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="100"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIDZ"
+						AnimationName="AUSNP_AIDZ"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="100"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIFW"
+						AnimationName="AUSNP_AIFW"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIFX"
+						AnimationName="AUSNP_AIFX"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIFY"
+						AnimationName="AUSNP_AIFY"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
 						AnimationSpeedFactorMin="0.8"
 						AnimationSpeedFactorMax="1.2" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_AIFZ"
+						AnimationName="AUSNP_AIFZ"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationPriority="10"
@@ -796,12 +856,13 @@
 						Prev = CurDrawablePrevAnimationState()
 						if Prev == "STATE_bored" then
 						CurDrawableSetTransitionAnimState("TRANS_IdleToSelected")
-						elseif Prev == "STATE_ShieldSelectedPose" then
-						CurDrawableSetTransitionAnimState("TRANS_ShieldSelectedToSelected")
 						end
 						Prev = CurDrawablePrevAnimationState()
 						if Prev == "STATE_Parachuting" then
 						CurDrawableSetTransitionAnimState("TRANS_fromParachuting")
+						end
+						if Prev == "STATE_Suppressed" then
+						CurDrawableSetTransitionAnimState("TRANS_fromSuppressed")
 						end
 					</Script>
 				</AnimationState>
@@ -810,13 +871,13 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_IdleToSelected">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BATA"
+						AnimationName="AUSNP_BATA"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.9"
 						AnimationSpeedFactorMax="1.1" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_BATB"
+						AnimationName="AUSNP_BATB"
 						AnimationMode="ONCE"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.9"
@@ -826,14 +887,14 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_SelectedToIdle">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_ABTA"
+						AnimationName="AUSNP_ABTA"
 						AnimationMode="ONCE"
 						AnimationPriority="80"
 						AnimationBlendTime="15"
 						AnimationSpeedFactorMin="0.9"
 						AnimationSpeedFactorMax="1.1" />
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_ABTB"
+						AnimationName="AUSNP_ABTB"
 						AnimationMode="ONCE"
 						AnimationPriority="80"
 						AnimationBlendTime="15"
@@ -845,7 +906,7 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_ToWater">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SWMA"
+						AnimationName="AUSNP_SWMA"
 						AnimationMode="ONCE" />
 					<Script>
 						CurDrawablePlaySound("SOV_Commando_WaterSplash")
@@ -856,28 +917,10 @@
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_FromWater">
 					<Animation
-						AnimationName="AUAntiInfantryInfantry_SWMC"
+						AnimationName="AUSNP_SWMC"
 						AnimationMode="ONCE" />
 				</AnimationState>
 				
-				<!-- swapping to shield -->
-				<AnimationState
-					ParseCondStateType="PARSE_TRANSITION"
-					StateName="TRANS_SelectedToShieldSelected">
-					<Animation
-						AnimationName="AUAntiInfantryInfantry_SWPB"
-						AnimationMode="ONCE"
-						AnimationBlendTime="0" />
-				</AnimationState>
-				<!-- swapping to gun -->
-				<AnimationState
-					ParseCondStateType="PARSE_TRANSITION"
-					StateName="TRANS_ShieldSelectedToSelected">
-					<Animation
-						AnimationName="AUAntiInfantryInfantry_SWPA"
-						AnimationMode="ONCE"
-						AnimationBlendTime="0" />
-				</AnimationState>
 
 			</ScriptedModelDraw>
 
@@ -1059,32 +1102,22 @@
 			</ModelConditionAudioLoopClientBehavior>
 			<AnimationSoundClientBehavior
 				id="ModuleTag_ASCB">
-				<Sound Sound="SOV_Bear_ParachuteOpen" Animation="AUAntiInfantryInfantry_SMCNB" Frame="3" />
-				<Sound Sound="SOV_Bear_ParachuteOpen" Animation="AUAntiInfantryInfantry_MCNB" Frame="3" />
+				<Sound Sound="SOV_Bear_ParachuteOpen" Animation="AUSNP_MCNB" Frame="3" />
 
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_CDTA" Frame="2" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_CDTB" Frame="1" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTBA" Frame="2" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTBB" Frame="0" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTFA" Frame="11" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTFB" Frame="27" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTKA" Frame="4" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTKB" Frame="3" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTPA" Frame="2" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_DTPB" Frame="1" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_LNDA" Frame="6" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_MCND" Frame="5" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_RNDA" Frame="3" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_RNDB" Frame="0" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SCDTA" Frame="0" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SCDTB" Frame="3" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SDTBA" Frame="6" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SDTFA" Frame="5" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SDTKA" Frame="8" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SDTPA" Frame="7" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SLNDA" Frame="9" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SMCND" Frame="5" />
-				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUAntiInfantryInfantry_SRNDA" Frame="4" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUSNP_CDTA" Frame="2" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUSNP_CDTB" Frame="1" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUSNP_DTBA" Frame="2" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUSNP_DTBB" Frame="0" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUSNP_DTFA" Frame="11" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUSNP_DTFB" Frame="27" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUSNP_DTKA" Frame="4" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUSNP_DTKB" Frame="3" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUSNP_DTPA" Frame="2" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUSNP_DTPB" Frame="1" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUSNP_LNDA" Frame="6" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUSNP_MCND" Frame="5" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUSNP_RNDA" Frame="3" />
+				<Sound Sound="BodyfallGenericArmorMS" ExcludedMC="OVER_WATER" Animation="AUSNP_RNDB" Frame="0" />
 			</AnimationSoundClientBehavior>
 		</ClientBehaviors>
 		<Geometry
@@ -1120,7 +1153,7 @@
 			SizeY="14"
 			Texture="ShadowI" />
 		<VisionInfo
-			VisionRange="200"
+			VisionRange="360"
 			ShroudClearingRange="=$STANDARD_SHROUD_CLEAR"/>
 	</GameObject>
 </AssetDeclaration>

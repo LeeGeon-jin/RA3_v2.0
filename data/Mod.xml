@@ -88,6 +88,8 @@
 	<Include type="all" source="DATA:Soviet/Units/SovietAntiVehicleVehicleTech1.xml" />
 	<Include type="all" source="DATA:Soviet/Units/SovietAntiVehicleVehicleTech2.xml" />
 	<Include type="all" source="DATA:Sounds/RA2DemoTruckVoice.xml" />
+	<Include type="all" source="ART:su/Portrait_SovietDemolitionTruck_big.xml" />
+	<Include type="all" source="ART:su/Button_SovietDemolitionTruck.xml" />
 	<Include type="all" source="DATA:Soviet/Units/SovietDemolitionTruck.xml" />
 	<Include type="all" source="DATA:Soviet/Props/SovietDemolitionTruckBomb.xml" />
 	<Include type="all" source="DATA:Sounds/RA2TerroristVoice.xml" />
@@ -146,6 +148,10 @@
 	<Include type="all" source="ART:ju/Button_JapanRiko.xml" />
 	<Include type="all" source="ART:ju/JUA_Riko_Seduction.xml" />
 	<Include type="all" source="DATA:Japan/Units/JapanRiko.xml" />
+	<!-- T-38: Mei -->
+	<Include type="all" source="ART:ju/Portrait_JapanMei.xml" />
+	<Include type="all" source="ART:ju/Button_JapanMei.xml" />
+	<Include type="all" source="DATA:Japan/Units/JapanMei.xml" />
 	<Include type="all" source="DATA:Soviet/Units/SovietAntiAirShip.xml" />
 		<Include type="all" source="DATA:Soviet/Units/SovietAntiNavyShipTech1.xml" />
 		<Include type="all" source="DATA:Soviet/Units/SovietAntiNavyShipTech2.xml" />
@@ -208,6 +214,7 @@
 		<Include type="all" source="DATA:Japan/Structures/JapanStatueGuard02.xml" />
 		<Include type="all" source="DATA:Japan/Structures/JapanMtFujiViewingTower.xml" />
 		<Include type="all" source="DATA:Japan/Structures/JapanRoboticsLab.xml" />
+		<Include type="all" source="DATA:Japan/Structures/JapanSpecialDojo.xml" />
 		<Include type="all" source="DATA:Japan/Structures/JapanTechStructure.xml" />
 		<Include type="all" source="DATA:Japan/Structures/JapanStatueGuard01.xml" />
 		<Include type="all" source="DATA:Japan/Units/JapanAntiStructureVehicle.xml" />
@@ -274,5 +281,9 @@
 		<Include type="all" source="DATA:Soviet/Units/SovietFighterAircraft.xml" />
 		<Include type="all" source="DATA:Soviet/Units_Campaign/RussianTrain.xml" />
 		<Include type="all" source="DATA:Soviet/Units_Campaign/S09_Car.xml" />
-	</Includes>
+		<Include type="all" source="DATA:FXParticleSystems/SmallShipWakeIdle_Half.xml" />
+	<Include type="all" source="DATA:FXParticleSystems/LargeShipWakeIdle_Half.xml" />
+	<Include type="all" source="DATA:FXParticleSystems/JapanCapitalShipWake_Half.xml" />
+	<Include type="all" source="DATA:Sounds/JapanSistersVoice.xml" />
+</Includes>
 </AssetDeclaration>

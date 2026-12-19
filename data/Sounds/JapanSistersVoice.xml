@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- 2026-12-18: Custom Mandarin Chinese voices for JapanRiko (Kore) and JapanMei (Leda).
+	     45 WAV files (22050 Hz mono 16-bit PCM) placed under RA3ModSDK\Audio\JapanSistersVoice\. -->
+	<Tags />
+	<Includes>
+		<Include type="instance" source="DATA:Sounds/BaseSoundEffect.xml" />
+	</Includes>
+
+	<AudioFile id="JapanSisters_riko_create_1" File="AUDIO:JapanSistersVoice\riko_create_1.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_create_2" File="AUDIO:JapanSistersVoice\riko_create_2.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_create_3" File="AUDIO:JapanSistersVoice\riko_create_3.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_select_1" File="AUDIO:JapanSistersVoice\riko_select_1.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_select_2" File="AUDIO:JapanSistersVoice\riko_select_2.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_select_3" File="AUDIO:JapanSistersVoice\riko_select_3.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_move_1" File="AUDIO:JapanSistersVoice\riko_move_1.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_move_2" File="AUDIO:JapanSistersVoice\riko_move_2.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_move_3" File="AUDIO:JapanSistersVoice\riko_move_3.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_attack_1" File="AUDIO:JapanSistersVoice\riko_attack_1.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_attack_2" File="AUDIO:JapanSistersVoice\riko_attack_2.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_attack_3" File="AUDIO:JapanSistersVoice\riko_attack_3.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_f_1" File="AUDIO:JapanSistersVoice\riko_f_1.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_f_2" File="AUDIO:JapanSistersVoice\riko_f_2.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_f_3" File="AUDIO:JapanSistersVoice\riko_f_3.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_f_4" File="AUDIO:JapanSistersVoice\riko_f_4.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_underfire_1" File="AUDIO:JapanSistersVoice\riko_underfire_1.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_underfire_2" File="AUDIO:JapanSistersVoice\riko_underfire_2.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_underfire_3" File="AUDIO:JapanSistersVoice\riko_underfire_3.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_die_1" File="AUDIO:JapanSistersVoice\riko_die_1.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_die_2" File="AUDIO:JapanSistersVoice\riko_die_2.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_riko_die_3" File="AUDIO:JapanSistersVoice\riko_die_3.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_create_1" File="AUDIO:JapanSistersVoice\mei_create_1.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_create_2" File="AUDIO:JapanSistersVoice\mei_create_2.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_create_3" File="AUDIO:JapanSistersVoice\mei_create_3.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_select_1" File="AUDIO:JapanSistersVoice\mei_select_1.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_select_2" File="AUDIO:JapanSistersVoice\mei_select_2.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_select_3" File="AUDIO:JapanSistersVoice\mei_select_3.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_move_1" File="AUDIO:JapanSistersVoice\mei_move_1.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_move_2" File="AUDIO:JapanSistersVoice\mei_move_2.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_move_3" File="AUDIO:JapanSistersVoice\mei_move_3.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_attack_1" File="AUDIO:JapanSistersVoice\mei_attack_1.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_attack_2" File="AUDIO:JapanSistersVoice\mei_attack_2.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_attack_3" File="AUDIO:JapanSistersVoice\mei_attack_3.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_attack_4" File="AUDIO:JapanSistersVoice\mei_attack_4.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_f_1" File="AUDIO:JapanSistersVoice\mei_f_1.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_f_2" File="AUDIO:JapanSistersVoice\mei_f_2.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_f_3" File="AUDIO:JapanSistersVoice\mei_f_3.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_f_4" File="AUDIO:JapanSistersVoice\mei_f_4.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_underfire_1" File="AUDIO:JapanSistersVoice\mei_underfire_1.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_underfire_2" File="AUDIO:JapanSistersVoice\mei_underfire_2.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_underfire_3" File="AUDIO:JapanSistersVoice\mei_underfire_3.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_die_1" File="AUDIO:JapanSistersVoice\mei_die_1.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_die_2" File="AUDIO:JapanSistersVoice\mei_die_2.wav" PCSampleRate="22050" PCCompression="XAS" />
+	<AudioFile id="JapanSisters_mei_die_3" File="AUDIO:JapanSistersVoice\mei_die_3.wav" PCSampleRate="22050" PCCompression="XAS" />
+
+	<AudioEvent id="JapanRiko_VoiceCreate" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>JapanSisters_riko_create_1</Sound>
+		<Sound>JapanSisters_riko_create_2</Sound>
+		<Sound>JapanSisters_riko_create_3</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="JapanRiko_VoiceSelect" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>JapanSisters_riko_select_1</Sound>
+		<Sound>JapanSisters_riko_select_2</Sound>
+		<Sound>JapanSisters_riko_select_3</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="JapanRiko_VoiceMove" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>JapanSisters_riko_move_1</Sound>
+		<Sound>JapanSisters_riko_move_2</Sound>
+		<Sound>JapanSisters_riko_move_3</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="JapanRiko_VoiceAttack" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>JapanSisters_riko_attack_1</Sound>
+		<Sound>JapanSisters_riko_attack_2</Sound>
+		<Sound>JapanSisters_riko_attack_3</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="JapanRiko_VoiceSeduction" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>JapanSisters_riko_f_1</Sound>
+		<Sound>JapanSisters_riko_f_2</Sound>
+		<Sound>JapanSisters_riko_f_3</Sound>
+		<Sound>JapanSisters_riko_f_4</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="JapanRiko_VoiceUnderFire" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>JapanSisters_riko_underfire_1</Sound>
+		<Sound>JapanSisters_riko_underfire_2</Sound>
+		<Sound>JapanSisters_riko_underfire_3</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="JapanRiko_VoiceDie" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>JapanSisters_riko_die_1</Sound>
+		<Sound>JapanSisters_riko_die_2</Sound>
+		<Sound>JapanSisters_riko_die_3</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="JapanMei_VoiceCreate" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>JapanSisters_mei_create_1</Sound>
+		<Sound>JapanSisters_mei_create_2</Sound>
+		<Sound>JapanSisters_mei_create_3</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="JapanMei_VoiceSelect" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>JapanSisters_mei_select_1</Sound>
+		<Sound>JapanSisters_mei_select_2</Sound>
+		<Sound>JapanSisters_mei_select_3</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="JapanMei_VoiceMove" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>JapanSisters_mei_move_1</Sound>
+		<Sound>JapanSisters_mei_move_2</Sound>
+		<Sound>JapanSisters_mei_move_3</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="JapanMei_VoiceAttack" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>JapanSisters_mei_attack_1</Sound>
+		<Sound>JapanSisters_mei_attack_2</Sound>
+		<Sound>JapanSisters_mei_attack_3</Sound>
+		<Sound>JapanSisters_mei_attack_4</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="JapanMei_VoiceSeduction" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>JapanSisters_mei_f_1</Sound>
+		<Sound>JapanSisters_mei_f_2</Sound>
+		<Sound>JapanSisters_mei_f_3</Sound>
+		<Sound>JapanSisters_mei_f_4</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="JapanMei_VoiceUnderFire" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>JapanSisters_mei_underfire_1</Sound>
+		<Sound>JapanSisters_mei_underfire_2</Sound>
+		<Sound>JapanSisters_mei_underfire_3</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="JapanMei_VoiceDie" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "100"
+		MinVolume = "95"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>JapanSisters_mei_die_1</Sound>
+		<Sound>JapanSisters_mei_die_2</Sound>
+		<Sound>JapanSisters_mei_die_3</Sound>
+	</AudioEvent>
+
+</AssetDeclaration>

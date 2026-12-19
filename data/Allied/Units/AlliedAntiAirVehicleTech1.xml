@@ -622,6 +622,11 @@
             Template="AAAVT1_PistolWeapon"
             Upgrade="Uprade_IFV_GoldenGun"
             Ordering="PRIMARY_WEAPON"/>
+          <!-- Allied Sniper rider: spy gun with range 360 -->
+          <Weapon
+            Template="AAAVT1_SniperWeapon"
+            Upgrade="Uprade_IFV_Sniper"
+            Ordering="PRIMARY_WEAPON"/>
         </WeaponSlotHardpoint>
         <WeaponSlotHardpoint
 					ID="5"
@@ -720,6 +725,31 @@
 					HideSubObjectsOnRemove="true"
 					UnHideSubObjectsOnRemove="true" />
       </SubObjectsUpgrade>
+
+      <!-- Allied Sniper inside = Spy look (same subobjects as the vanilla Uprade_IFV_GoldenGun nuggets of IF_SubObjectsUpgrade) -->
+      <SubObjectsUpgrade
+				id="ModuleTag_SniperSubObjects">
+        <TriggeredBy>Uprade_IFV_Sniper</TriggeredBy>
+        <Nugget
+					Upgrade="Uprade_IFV_Sniper"
+					ShowSubObjects="Upgrade_GoldenGun"
+					HideSubObjects="Upgrade_Default_Missile"
+					HideSubObjectsOnRemove="true"
+					UnHideSubObjectsOnRemove="true"/>
+        <Nugget
+					Upgrade="Uprade_IFV_Sniper"
+					ShowSubObjects="Upgrade_Turret"
+					HideSubObjects="Upgrade_Default_Missile"
+					HideSubObjectsOnRemove="true"
+					UnHideSubObjectsOnRemove="true"/>
+      </SubObjectsUpgrade>
+
+      <!-- Allied Sniper inside: vision raised to 360 (only while Uprade_IFV_Sniper is present) -->
+      <AttributeModifierUpgrade
+      	id="ModuleTag_SniperRiderVision"
+      	AttributeModifier="AttributeModifier_AlliedSniperRiderVision200">
+      	<TriggeredBy>Uprade_IFV_Sniper</TriggeredBy>
+      </AttributeModifierUpgrade>
 
       <!-- For the Allied IFV Auto Repair Allies -->
       <StatusBitsUpgrade

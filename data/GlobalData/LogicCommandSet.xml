@@ -119,6 +119,7 @@
 		<Cmd>Command_ConstructJapanNavalYardEgg</Cmd>
 		<Cmd>Command_ConstructJapanTechStructureEgg</Cmd>
 		<Cmd>Command_ConstructJapanRoboticsLab</Cmd>
+		<Cmd>Command_ConstructJapanSpecialDojo</Cmd>
 		<Cmd>Command_ConstructJapanBaseDefenseEgg</Cmd>
 		<Cmd>Command_ConstructJapanBaseDefenseAdvancedEgg</Cmd>
 		<Cmd>Command_ConstructJapanSpySatellite</Cmd>
@@ -257,6 +258,12 @@
 		id="JapanRoboticsLabCommandSet">
 		<Cmd>Command_ConstructJapanMechaKingCore</Cmd>
 		<Cmd>Command_ConstructJapanEmperorMecha</Cmd>
+	</LogicCommandSet>
+	<!-- Special Dojo: its own 9-slot infantry page (Riko + Mei) -->
+	<LogicCommandSet
+		id="JapanSpecialDojoCommandSet">
+		<Cmd>Command_ConstructJapanRiko</Cmd>
+		<Cmd>Command_ConstructJapanMei</Cmd>
 	</LogicCommandSet>
 	<LogicCommandSet
 		id="AlliedTechStructureCommandSet">
@@ -461,7 +468,7 @@
 		<Cmd>Command_AegisSpeedBoost</Cmd>
 		<Cmd>Command_AttackMove</Cmd>
 	</LogicCommandSet>
-	<!-- r20q40 (T-37): Instant Dojo base list (vanilla) + Riko -->
+	<!-- Instant Dojo base list (vanilla). Riko and Mei moved to JapanSpecialDojoCommandSet (2026-12-13) -->
 	<LogicCommandSet
 		id="JapanBarracksCommandSetBase">
 		<Cmd>Command_ConstructJapanScoutInfantry</Cmd>
@@ -471,11 +478,18 @@
 		<Cmd>Command_ConstructJapanInfiltrationInfantry</Cmd>
 		<Cmd>Command_ConstructJapanAntiVehicleInfantryTech3</Cmd>
 		<Cmd>Command_ConstructJapanCommandoTech1</Cmd>
-		<Cmd>Command_ConstructJapanRiko</Cmd>
 	</LogicCommandSet>
 	<LogicCommandSet
 		id="JapanRikoCommandSet">
 		<Cmd>Command_RikoSeduction</Cmd>
+		<Cmd>Command_AttackMove</Cmd>
+		<Cmd>Command_MoveToPositionAndCollect</Cmd>
+	</LogicCommandSet>
+	<!-- T-38: Mei - Seduction (F) + engineer-style building capture -->
+	<LogicCommandSet
+		id="JapanMeiCommandSet">
+		<Cmd>Command_MeiSeduction</Cmd>
+		<Cmd>Command_CaptureBuilding</Cmd>
 		<Cmd>Command_AttackMove</Cmd>
 		<Cmd>Command_MoveToPositionAndCollect</Cmd>
 	</LogicCommandSet>

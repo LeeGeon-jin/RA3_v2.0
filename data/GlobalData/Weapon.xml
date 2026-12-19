@@ -365,6 +365,39 @@
 		</Nuggets>
 
 	</WeaponTemplate>
+	<!-- T-38: Mei left-hand blow kiss (range = Yuriko 150): fires SpecialPower_MeiBlowKiss at the target (permanent conversion of non-hero infantry / vehicles / aircraft / ships) -->
+	<WeaponTemplate
+		id="JapanMeiBlowKiss"
+		AttackRange="150.0"
+		AcceptableAimDelta="15d"
+		ClipSize="1"		
+		AutoReloadsClip="AUTO"
+		PreAttackType="PER_TARGET"
+		CanFireWhileMoving="false"		
+		RequiredAntiMask="ANTI_GROUND ANTI_LIFTED_GROUND_UNIT ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY ANTI_WATER"
+		RadiusDamageAffects="ENEMIES"
+        Flags="NOT_ATTRACTED_BY_MAGNETS">
+		<PreAttackDelay
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<FiringDuration
+			MinSeconds="1.0s"
+			MaxSeconds="1.0s" />
+		<WeaponAiHintInfo
+			UseLongLockOnTimeCode="true" />
+		<Nuggets>
+			<SpecialPowerNugget
+				SpecialPowerTemplate="SpecialPower_MeiBlowKiss">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Relationship="ENEMIES NEUTRAL"
+					Include="INFANTRY VEHICLE AIRCRAFT SHIP"
+					Exclude="STRUCTURE COMMANDO"
+					StatusBitFlagsExclude="NO_BRIBE"/>
+			</SpecialPowerNugget>
+		</Nuggets>
+
+	</WeaponTemplate>
 
     <WeaponTemplate
 		id="JapanCommandoTech1AirborneKiller"
@@ -4617,6 +4650,7 @@ Flags="NOT_ATTRACTED_BY_MAGNETS"
                     <ExcludeThing>SovietCommandoTech1</ExcludeThing>
                     <ExcludeThing>JapanCommandoTech1</ExcludeThing>
                     <ExcludeThing>JapanRiko</ExcludeThing>
+                    <ExcludeThing>JapanMei</ExcludeThing>
                 </SpecialObjectFilter>
                 <ForbiddenUpgrade>Upgrade_AlliedHighTechnology</ForbiddenUpgrade>
             </ParalyzeNugget>
@@ -4639,6 +4673,7 @@ Flags="NOT_ATTRACTED_BY_MAGNETS"
                     <ExcludeThing>SovietCommandoTech1</ExcludeThing>
                     <ExcludeThing>JapanCommandoTech1</ExcludeThing>
                     <ExcludeThing>JapanRiko</ExcludeThing>
+                    <ExcludeThing>JapanMei</ExcludeThing>
                 </SpecialObjectFilter>
                 <RequiredUpgrade>Upgrade_AlliedHighTechnology</RequiredUpgrade>
             </ParalyzeNugget>
@@ -4671,7 +4706,8 @@ Flags="NOT_ATTRACTED_BY_MAGNETS"
 					<ExcludeThing>AlliedCommandoTech1</ExcludeThing>		
 					<ExcludeThing>SovietCommandoTech1</ExcludeThing>		
 					<ExcludeThing>JapanCommandoTech1</ExcludeThing>
-					<ExcludeThing>JapanRiko</ExcludeThing>					
+					<ExcludeThing>JapanRiko</ExcludeThing>
+					<ExcludeThing>JapanMei</ExcludeThing>					
 				</SpecialObjectFilter>
 			</ParalyzeNugget>
 		</Nuggets>
@@ -5679,6 +5715,7 @@ Flags="NOT_ATTRACTED_BY_MAGNETS"
 					<ExcludeThing>SovietCommandoTech1</ExcludeThing>
 					<ExcludeThing>JapanCommandoTech1</ExcludeThing>
 					<ExcludeThing>JapanRiko</ExcludeThing>
+					<ExcludeThing>JapanMei</ExcludeThing>
 				</SpecialObjectFilter>
             </ParalyzeNugget>
         </Nuggets>
@@ -9547,8 +9584,7 @@ Flags="NOT_ATTRACTED_BY_MAGNETS"
 		FireVeteranFX="FX_SovietPistolFire_Vet"
 		AcceptableAimDelta="10d"
 		CanFireWhileMoving="true"
-		RequiredAntiMask="ANTI_WATER ANTI_GROUND"
-		ForbiddenAntiMask="ANTI_STRUCTURE">
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER">
 		<PreAttackDelay
 			MinSeconds="0.0s"
 			MaxSeconds="0.0s" />
@@ -9785,8 +9821,25 @@ Flags="NOT_ATTRACTED_BY_MAGNETS"
 	<!-- r50 (T-31): Allied Sniper rifle = the Spy-in-Multigunner-IFV weapon (AAAVT1_PistolWeapon: AAGA_PistolWeapon 30 SNIPER, x1000000% vs infantry, range 200, 0.25 s fire / reload) -->
 	<WeaponTemplate
 		id="AlliedSniperRifle"
-		inheritFrom="AAAVT1_PistolWeapon">
+		inheritFrom="AAAVT1_PistolWeapon"
+		AttackRange="360.0">
 	</WeaponTemplate>
+
+	<!-- Allied Sniper inside the Multigunner IFV: spy gun AAAVT1_PistolWeapon, range 360 -->
+	<WeaponTemplate
+		id="AAAVT1_SniperWeapon"
+		inheritFrom="AAAVT1_PistolWeapon"
+		AttackRange="360.0" />
+	<!-- Allied Sniper inside the Multigunner Turret: spy gun ABD_SpyPistolWeapon, range 360 -->
+	<WeaponTemplate
+		id="ABD_SniperPistolWeapon"
+		inheritFrom="ABD_SpyPistolWeapon"
+		AttackRange="360.0" />
+	<!-- Allied Sniper inside the Battle Fortress: spy gun BF_PistolWeapon, range 360 (user: no 150 cap for the sniper) -->
+	<WeaponTemplate
+		id="BF_SniperWeapon"
+		inheritFrom="BF_PistolWeapon"
+		AttackRange="360.0" />
 
 	<!-- r50 (T-33): Rhino Tank cannon = Hammer Tank cannon (SovietAntiVehicleVehicleTech1CannonWeapon: range 150, fire 0.2 s, reload 0.4-0.667 s, fires while moving)
 	     firing a warhead with the Guardian Tank shell damage (AlliedAntiVehicleVehicleTech1Warhead: 60 CANNON + suppression) -->

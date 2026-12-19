@@ -811,6 +811,7 @@
 			
 			<ExcludeThing>AlliedCommandoTech1</ExcludeThing>
 			<ExcludeThing>JapanRiko</ExcludeThing>
+			<ExcludeThing>JapanMei</ExcludeThing>
 			<ExcludeThing>AlliedInfiltrationInfantry</ExcludeThing>
             <ExcludeThing>AlliedScoutInfantry</ExcludeThing>
             <ExcludeThing>AlliedAntiNavalScout</ExcludeThing>
@@ -1788,6 +1789,79 @@
 			
 			<ExcludeThing>AlliedCommandoTech1</ExcludeThing>
 			<ExcludeThing>JapanRiko</ExcludeThing>
+			<ExcludeThing>JapanMei</ExcludeThing>
+			<ExcludeThing>AlliedInfiltrationInfantry</ExcludeThing>
+            <ExcludeThing>AlliedScoutInfantry</ExcludeThing>
+            <ExcludeThing>AlliedAntiNavalScout</ExcludeThing>
+			
+			<ExcludeThing>SovietCommandoTech1</ExcludeThing>
+			<ExcludeThing>SovietInfiltrationInfantry</ExcludeThing>
+            <ExcludeThing>SovietSurveyor</ExcludeThing>	         		
+            <ExcludeThing>SovietScoutInfantry</ExcludeThing>	
+            <ExcludeThing>SovietScoutVehicle</ExcludeThing>   
+
+			<ExcludeThing>JapanCommandoTech1</ExcludeThing>
+			<ExcludeThing>JapanInfiltrationInfantry</ExcludeThing>
+			<ExcludeThing>JapanScoutInfantry</ExcludeThing>
+			
+		</ObjectFilter>
+	</SpecialPowerTemplate>
+	<!-- T-38: Mei Seduction - $0, 20 s cooldown, instant, radius 195 (module); converts non-hero infantry/vehicles/aircraft/ships (AIRBORNE_TARGET no longer excluded) -->
+	<SpecialPowerTemplate
+		id="SpecialPower_MeiSeduction"
+		ReloadTime="20s"
+		TargetType="NONE"
+		InitiateSound="ALL_Spy_Bribe"
+		NameOfVoiceNameToUseAsInitiateIntendToDoVoice="VoiceMeiSeduction"
+		Flags="NEEDS_OBJECT_FILTER" 
+		WaypointModeTerminal="false">
+		
+		<!-- Heroic units are excluded from bribes by setting the NO_BRIBE flag on them when they turn heroic -->
+		<ObjectFilter
+			Rule="ANY"
+			Relationship="ENEMIES NEUTRAL"
+			Include="INFANTRY AIRCRAFT VEHICLE SHIP"
+			Exclude="EGG MCV STRUCTURE HARVESTER COMMANDO"
+			StatusBitFlagsExclude="SUBMERGED NO_BRIBE">
+			
+			<ExcludeThing>AlliedCommandoTech1</ExcludeThing>
+			<ExcludeThing>JapanRiko</ExcludeThing>
+			<ExcludeThing>JapanMei</ExcludeThing>
+			<ExcludeThing>AlliedInfiltrationInfantry</ExcludeThing>
+            <ExcludeThing>AlliedScoutInfantry</ExcludeThing>
+            <ExcludeThing>AlliedAntiNavalScout</ExcludeThing>
+			
+			<ExcludeThing>SovietCommandoTech1</ExcludeThing>
+			<ExcludeThing>SovietInfiltrationInfantry</ExcludeThing>
+            <ExcludeThing>SovietSurveyor</ExcludeThing>	         		
+            <ExcludeThing>SovietScoutInfantry</ExcludeThing>	
+            <ExcludeThing>SovietScoutVehicle</ExcludeThing>   
+
+			<ExcludeThing>JapanCommandoTech1</ExcludeThing>
+			<ExcludeThing>JapanInfiltrationInfantry</ExcludeThing>
+			<ExcludeThing>JapanScoutInfantry</ExcludeThing>
+			
+		</ObjectFilter>
+	</SpecialPowerTemplate>
+	<!-- T-38: Mei blow kiss - fired by the JapanMeiBlowKiss weapon (SpecialPowerNugget), no cost, no cooldown -->
+	<SpecialPowerTemplate
+		id="SpecialPower_MeiBlowKiss"
+		ReloadTime="0s"
+		TargetType="OBJECT"
+		Flags="NEEDS_OBJECT_FILTER" 
+		WaypointModeTerminal="false">
+		
+		<!-- Heroic units are excluded from bribes by setting the NO_BRIBE flag on them when they turn heroic -->
+		<ObjectFilter
+			Rule="ANY"
+			Relationship="ENEMIES NEUTRAL"
+			Include="INFANTRY AIRCRAFT VEHICLE SHIP"
+			Exclude="EGG MCV STRUCTURE HARVESTER COMMANDO"
+			StatusBitFlagsExclude="SUBMERGED NO_BRIBE">
+			
+			<ExcludeThing>AlliedCommandoTech1</ExcludeThing>
+			<ExcludeThing>JapanRiko</ExcludeThing>
+			<ExcludeThing>JapanMei</ExcludeThing>
 			<ExcludeThing>AlliedInfiltrationInfantry</ExcludeThing>
             <ExcludeThing>AlliedScoutInfantry</ExcludeThing>
             <ExcludeThing>AlliedAntiNavalScout</ExcludeThing>
